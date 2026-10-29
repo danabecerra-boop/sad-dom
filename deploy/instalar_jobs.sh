@@ -7,7 +7,16 @@
 set -u
 # La ruta del proyecto se deriva de la ubicación de ESTE archivo, no se escribe a mano:
 # clavarla en C:/Users/danaa/... rompe la migración al VPS, donde esa ruta no existe.
-SAD_DOM="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# OJO: si alguien corre este archivo con `sh` (dash), BASH_SOURCE no existe y la ruta se resolvía
+# como `/`, con dos consecuencias mudas: los jobs quedaban con Workdir `/` —donde `bin/py` y
+# `scripts/` no existen— y las copias de los scripts fallaban, así que los jobs --no-agent
+# (ingesta, vigía, diario) nunca se creaban. Paso medido el 29-10-2026 en el contenedor.
+_ORIGEN="${BASH_SOURCE[0]:-$0}"
+SAD_DOM="$(cd "$(dirname "$_ORIGEN")/.." && pwd)"
+if [ "$SAD_DOM" = "/" ] || [ ! -d "$SAD_DOM/scripts" ]; then
+  echo "  ✗ no pude resolver la ruta del proyecto (¿se corrió con sh en vez de bash?)" >&2
+  exit 1
+fi
 
 crear() {
   local nombre="$1" horario="$2" prompt="$3"; shift 3

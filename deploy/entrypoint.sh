@@ -75,7 +75,9 @@ for s in sad-dom-blog sad-dom-auditor; do
 done
 
 if command -v hermes >/dev/null 2>&1; then
-    if sh "$SAD_DOM_HOME/deploy/instalar_jobs.sh" >/tmp/jobs.log 2>&1; then
+    # bash, no sh: el instalador usa BASH_SOURCE para ubicar el proyecto. Con `sh` (dash) la ruta
+    # se resolvía como `/` y los jobs se creaban sin Workdir y sin los scripts --no-agent.
+    if bash "$SAD_DOM_HOME/deploy/instalar_jobs.sh" >/tmp/jobs.log 2>&1; then
         log "jobs verificados: $(grep -c '^  +' /tmp/jobs.log || true) nuevo(s), $(grep -c '^  =' /tmp/jobs.log || true) ya existían"
     else
         log "AVISO: el instalador de jobs falló — revisar /tmp/jobs.log"
