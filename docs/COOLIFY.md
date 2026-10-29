@@ -30,7 +30,7 @@ gh api repos/danabecerra-boop/sad-dom/keys -X POST \
   -f title="coolify-sad-dom-$(date +%Y%m%d)" \
   -f key="$(cat coolify_sad_dom.pub)" -F read_only=true
 
-# Probar ANTES de seguir: si esto no devuelve el SHA de master, el problema es la llave.
+# Probar ANTES de seguir: si esto no devuelve el SHA de main, el problema es la llave.
 GIT_SSH_COMMAND="ssh -i coolify_sad_dom -o IdentitiesOnly=yes -o StrictHostKeyChecking=no \
   -o UserKnownHostsFile=/dev/null" \
   git ls-remote git@github.com:danabecerra-boop/sad-dom.git refs/heads/main
