@@ -1,7 +1,7 @@
 # Desplegar SAD DOM en Coolify
 
 Objetivo: el pipeline corre sin depender de la PC ni de una sesión abierta. Repo
-`danabecerra-boop/sad-dom` (privado, rama `master`), Build Pack **Dockerfile**, **sin puertos y sin
+`danabecerra-boop/sad-dom` (privado, rama `main`), Build Pack **Dockerfile**, **sin puertos y sin
 dominio** (no atiende peticiones: corre cron), volumen para el estado de trabajo.
 
 > Estado: el `Dockerfile` y `deploy/entrypoint.sh` están escritos contra la documentación de la
@@ -33,7 +33,7 @@ gh api repos/danabecerra-boop/sad-dom/keys -X POST \
 # Probar ANTES de seguir: si esto no devuelve el SHA de master, el problema es la llave.
 GIT_SSH_COMMAND="ssh -i coolify_sad_dom -o IdentitiesOnly=yes -o StrictHostKeyChecking=no \
   -o UserKnownHostsFile=/dev/null" \
-  git ls-remote git@github.com:danabecerra-boop/sad-dom.git refs/heads/master
+  git ls-remote git@github.com:danabecerra-boop/sad-dom.git refs/heads/main
 ```
 
 Si GitHub responde `key is already in use`, esa llave ya está registrada en otro repo: se genera un
@@ -49,7 +49,7 @@ par nuevo, no se reutiliza.
   Server          agentes-autoservicio
   Private Key     ← el selector de la llave privada (¡solo aparece al CREAR!)
   Repository URL  git@github.com:danabecerra-boop/sad-dom.git
-  Branch          master
+  Branch          main
   Build Pack      Dockerfile
 ```
 
