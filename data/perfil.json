@@ -1,0 +1,76 @@
+{
+  "_leeme": "Fuente única de verdad del destino SAD DOM. Todo lo de acá se midió con HTTP real el 2026-10-29. Si el pipeline contradice este archivo, manda el archivo.",
+  "sitio": {
+    "nombre": "Siempre Al Día República Dominicana (SAD DOM)",
+    "url": "https://siemprealdia.co/republica-dominicana",
+    "wp_rest": "https://siemprealdia.co/republica-dominicana/wp-json/wp/v2",
+    "mcp": "https://siemprealdia.co/republica-dominicana/wp-json/mcp/mcp-adapter-default-server",
+    "sitemap": "https://siemprealdia.co/republica-dominicana/sitemap_index.xml",
+    "sitemap_posts": "https://siemprealdia.co/republica-dominicana/post-sitemap.xml",
+    "tipo": "subsitio de un WordPress multisitio (red siemprealdia.co)",
+    "hermanos": {
+      "colombia": "https://siemprealdia.co/colombia/",
+      "mexico": "https://siemprealdia.co/mexico/",
+      "costa-rica": "https://siemprealdia.co/costa-rica/"
+    },
+    "no_confundir_con": "https://blog.alegra.com/republica-dominicana — es el blog Inteligencia Empresarial (IE DOM), otro pipeline"
+  },
+  "wp": {
+    "auth": "Application Password + Basic (usuario danabecerra, rol administrator)",
+    "cloudflare": "devuelve 403 Error 1010 a clientes sin User-Agent de navegador",
+    "rank_math": "Rank Math PRO. Los meta_* se escriben en el payload del post o por la ruta rankmath/v1/updateMeta de la RAÍZ del sitio",
+    "indice": "Easy Table of Contents genera el índice al renderizar; NO se escribe en el contenido",
+    "categorias": {
+      "impuestos": 1,
+      "contabilidad": 19,
+      "derecho-laboral": 31,
+      "finanzas": 20,
+      "estudiantes": 33,
+      "administracion": 17,
+      "derecho-comercial": 32
+    }
+  },
+  "universo_medido": {
+    "fecha": "2026-10-29",
+    "posts": 506,
+    "por_mes_2026": {
+      "2026-01": 16,
+      "2026-02": 16,
+      "2026-03": 17,
+      "2026-04": 13,
+      "2026-05": 22,
+      "2026-06": 38,
+      "2026-07": 28,
+      "2026-08": 18,
+      "2026-09": 21,
+      "2026-10": 27
+    },
+    "cadencia": "27 posts en octubre de 2026 (≈1 por día hábil, con días de 3-4)",
+    "categorias_dominantes": "impuestos 381 · contabilidad 69 · derecho-laboral 23 · finanzas 18",
+    "tags_top": [
+      "DGII (63)",
+      "Ley 32-23 (31)",
+      "Ley 30-26 (21)",
+      "facturación electrónica (17)"
+    ]
+  },
+  "estandar_medido": {
+    "palabras_p25": 2715,
+    "palabras_mediana": 3648,
+    "palabras_p75": 4302,
+    "rango_aceptado": "2.200–6.000 palabras",
+    "h2": "10–16 (mediana 14)",
+    "h3": "~17 por artículo",
+    "tablas": "95 % de los posts",
+    "fuentes_oficiales": "100 % de los posts, último H2 antes de la conclusión",
+    "cierre": "p.tip-entrada con «Conclusión:» como último párrafo",
+    "voz": "tuteo: 306 marcas frente a 8 de usted en 60 posts",
+    "imagenes": "infografía de marca vertical 960×1200 (paso humano) + imagen destacada generada",
+    "componentes": "wrapper CSS propio sad-<clave>26 + componentes sc-panel/sc-light/sc-dark/sc-grid/sc-card/sc-tag/sc-scroll/sc-note/sc-btn/sc-stage/details"
+  },
+  "seo": {
+    "gsc": "sc-domain:siemprealdia.co (service account de ~/ga4-credentials.json), filtrar por prefijo /republica-dominicana/",
+    "ga4": "propiedad de siemprealdia.co; filtrar por prefijo de URL",
+    "canibalizacion": "506 URLs vivas — el planificador debe comprobar cada tema contra data/interlinks.json antes de crear"
+  }
+}

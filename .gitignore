@@ -1,0 +1,99 @@
+# --- Secretos: NUNCA viajan en el repositorio -------------------------------
+# Se copian a mano en el VPS (ver deploy/DEPLOY.md sección 3).
+.env
+.env.*
+!.env.example
+*.pem
+*-credentials.json
+*service-account*.json
+
+# --- Estado y cachés que se regeneran ---------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+# Token cacheado de Google (caduca solo y no debe versionarse).
+# OJO: el comentario va en su PROPIA línea. En .gitignore un comentario al final del renglón
+# NO es un comentario: se lee como parte del patrón y el archivo deja de estar excluido.
+# Ese error casi sube este token al repositorio (14-10-2026).
+data/.gsc_token.json
+logs/
+*.log
+
+# --- Estado de trabajo -------------------------------------------------------
+# Este es el estado REAL del sistema (plan, borradores, investigaciones). No es
+# basura, pero tampoco es código: si se quiere respaldar, va aparte y cifrado.
+# Descomentar para versionarlo a propósito, nunca por accidente.
+# data/drafts/
+# data/investigacion/
+# data/plan_*.json
+# data/radar_*.json*
+# data/estado.json
+
+# --- Imágenes generadas ------------------------------------------------------
+data/img-*.png
+
+# --- Reclamos efimeros de tareas (se liberan solos a las 6 h) ---
+data/reclamos/
+
+# --- Temporales del agente (el prompt manda los scratch aca, no a data/) ---
+tmp/
+
+# --- Restos de pruebas y temporales sueltos en la raiz ----------------------
+# El agente deja archivos con «_» cuando investiga, y alguna corrida dejo HTML raspado de
+# otros sitios (con claves de terceros adentro). Nada de eso es parte del pipeline.
+_incoming/
+/_*.py
+/data/_*
+/tmp/
+/scripts/_*
+
+# --- ESTADO DE TRABAJO: lo escribe el pipeline, NO se versiona -----------------
+# El servidor es el único que escribe estos archivos. Tenerlos en git hizo que un
+# `git checkout -- .` (o un pull con cambios locales) revirtiera el registro de
+# publicaciones con la versión vieja del repositorio: el 15-10-2026 el registro de la
+# corrida de esa mañana desapareció así. Lo que se versiona es el CÓDIGO y los datos de
+# REFERENCIA (regulatory-facts.md, fuentes.yaml, keywords, investigaciones, el Excel de
+# paretos); lo que produce cada corrida vive en el servidor y se respalda aparte.
+data/estado.json
+data/radar_latest.json
+data/radar_history.jsonl
+data/plan_editorial.json
+data/plan_del_dia.json
+data/plan_paretos.json
+data/imagenes_usadas.json
+data/escenas_imagen.json
+data/drafts/
+data/reclamos/
+
+# --- Descargas de investigacion (NO versionar) --------------------------------
+# `data/investigacion/*.md` SI se versiona: es la investigacion ya destilada.
+# Los PDFs oficiales y el raspado quedan fuera: se bajan de la URL de la fuente
+# (estan citadas en cada .md) y suman ~75 MB. `tmp/` solo cubria la raiz, y aqui
+# se colaban 52 MB de resoluciones del CNS al repositorio.
+data/investigacion/tmp/
+data/investigacion/*.pdf
+data/investigacion/*.txt
+
+# Imagenes generadas por el pipeline (se regeneran y pesan ~2 MB cada una).
+data/imagenes/
+_vivo_check.html
+_chk*.html
+scripts/_*.py
+
+# --- Salidas de cada corrida: se regeneran, no son proyecto --------------------
+data/auditoria/*.json
+data/auditoria/*.verificacion.json
+data/estado_diario.json
+data/avisos_enviados.jsonl
+data/tareas_entrantes.json
+
+# Scripts de exploración sueltos de la investigación
+data/investigacion/check*.py
+
+# --- Skills de Alegra que NO son de este pipeline -----------------------------
+# Viven en el perfil de Hermes como activos de toda el área (incluyen investigación de
+# usuarios interna). Este repo solo versiona sus dos skills operativas.
+skills/alegra-base/
+skills/alegra-core-features-intelligence/
+skills/alegra-insights-usuarios/
+skills/regulatory-analysis/

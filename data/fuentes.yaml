@@ -1,0 +1,170 @@
+# Fuentes del radar normativo — República Dominicana (SAD DOM)
+# Estación 1 del pipeline. Destino: https://siemprealdia.co/republica-dominicana
+# peso: 1-10 (autoridad normativa) · cadencia: diaria | semanal
+#
+# ⚠️ SITIOS OFICIALES QUE RECHAZAN UN CLIENTE SIN USER-AGENT DE NAVEGADOR
+# Medido el 2026-10-22 y confirmado el 2026-10-29: dgii.gov.do y tss.gob.do responden 403 a
+# `curl`/`urllib` sin User-Agent de navegador y responden 200 con uno. mt.gob.do responde 200
+# directo. La regla: mandar SIEMPRE User-Agent de navegador a estos dominios; un 403 sin UA no
+# significa que la fuente esté caída.
+#
+# ⚠️ Y no confundir 403 con 404: 403 = «me estás bloqueando, cambiá el cliente»; 404 = «esa URL no
+# existe, corregila».
+#
+# ⚠️ DGII bloquea por IP desde el VPS (46.224.56.201): 403 en la raíz, /noticias/ y
+# /publicacionesOficiales/, también con navegador headless. No es el User-Agent: la misma petición
+# funciona desde otras redes. El radar registra la fuente como FALLIDA y sigue.
+# ✅ SALIDA VERIFICADA: se lee por proxy de lectura https://r.jina.ai/https://dgii.gov.do/... → 200.
+# Los avisos se citan por la URL del PDF en dgii.gov.do, nunca por el proxy, y toda cifra leída así
+# se confirma contra el PDF antes de usarse en un artículo.
+
+fuentes:
+  oficiales:
+    - nombre: DGII — Dirección General de Impuestos Internos
+      url: https://dgii.gov.do
+      rss: null
+      peso: 10
+      cadencia: diaria
+      grupo: oficial
+      nota: "200 con User-Agent de navegador. No publica feed RSS (/rss 404): el radar lee el sitio. Directo da 403 por IP del VPS: leer por r.jina.ai y citar los PDF por su URL en dgii.gov.do."
+
+    - nombre: DGII — Noticias y avisos
+      url: https://dgii.gov.do/noticias/Paginas/default.aspx
+      rss: null
+      peso: 10
+      cadencia: diaria
+      grupo: oficial
+      nota: "Aquí viven los Avisos (06-26, 14-26, 25-25…). Sin /Paginas/default.aspx el proxy devuelve «No se encontró la página»."
+
+    - nombre: DGII — Avisos informativos (PDF)
+      url: https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Paginas/default.aspx
+      rss: null
+      peso: 10
+      cadencia: diaria
+      grupo: oficial
+      nota: "La fuente que crea la regla. Manda sobre cualquier página informativa de la propia DGII."
+
+    - nombre: DGII — Comprobantes fiscales electrónicos (marco legal)
+      url: https://dgii.gov.do/cicloContribuyente/facturacion/comprobantesFiscalesElectronicosE-CF/Paginas/marcoLegal.aspx
+      rss: null
+      peso: 10
+      cadencia: semanal
+      grupo: oficial
+      nota: "Ley 32-23, Decreto 587-24 y calendario de obligados."
+
+    - nombre: DGII — Ayuda / preguntas frecuentes
+      url: https://ayuda.dgii.gov.do
+      rss: null
+      peso: 8
+      cadencia: semanal
+      grupo: oficial
+      nota: "Criterio operativo de la DGII. Sirve para confirmar procedimientos, no para fijar una cifra."
+
+    - nombre: Presidencia de la República Dominicana
+      url: https://presidencia.gob.do/noticias
+      rss: null
+      peso: 9
+      cadencia: diaria
+      grupo: oficial
+      nota: "Anuncios de promulgación de leyes y decretos (Ley 30-26, prórrogas)."
+
+    - nombre: TSS — Tesorería de la Seguridad Social
+      url: https://tss.gob.do
+      rss: null
+      peso: 9
+      cadencia: diaria
+      grupo: oficial
+      nota: "200 con User-Agent de navegador. Resoluciones de topes de cotización y SUIR."
+
+    - nombre: Ministerio de Trabajo
+      url: https://mt.gob.do
+      rss: null
+      peso: 9
+      cadencia: diaria
+      grupo: oficial
+      nota: "200 directo. Código de Trabajo (Ley 16-92) y resoluciones del CNS."
+
+    - nombre: Comité Nacional de Salarios — resoluciones
+      url: https://transparencia.mt.gob.do/index.php/base-legal/category/resoluciones-comite-nacional-de-salarios
+      rss: null
+      peso: 8
+      cadencia: semanal
+      grupo: oficial
+      nota: "Resoluciones de salario mínimo (CNS-01-2025 y siguientes)."
+
+    - nombre: INFOTEP
+      url: https://infotep.gob.do
+      rss: null
+      peso: 7
+      cadencia: semanal
+      grupo: oficial
+      nota: "Aportes de la Ley 116-80 (1 % empleador / 0,5 % trabajador)."
+
+    - nombre: DIDA — Dirección de Impuestos Internos de las Alcaldías
+      url: https://dida.gob.do
+      rss: null
+      peso: 6
+      cadencia: semanal
+      grupo: oficial
+      nota: "ISR municipal y tributos locales."
+
+  interpretativas:
+    - nombre: Blog Inteligencia Empresarial RD (otro público, mismo país)
+      url: https://blog.alegra.com/republica-dominicana
+      rss: https://blog.alegra.com/republica-dominicana/feed/
+      peso: 6
+      cadencia: diaria
+      grupo: interpretativa
+      uso: verificacion_cruzada
+      nota: "Se usa para verificación cruzada y detección de temas ya trabajados. NO es fuente de un dato normativo y NO es el destino de este pipeline."
+
+  medios:
+    - nombre: Diario Libre — Economía
+      url: https://www.diariolibre.com/economia
+      rss: https://www.diariolibre.com/rss/economia.xml
+      peso: 5
+      cadencia: diaria
+      grupo: medio
+      nota: "Ambas 200. Solo señal de actualidad: nunca fuente de un dato normativo."
+
+    - nombre: Listín Diario — Economía
+      url: https://www.listindiario.com/economia
+      rss: null
+      peso: 4
+      cadencia: diaria
+      grupo: medio
+      nota: "200 sin barra final; con barra final da 404."
+
+    - nombre: Acento
+      url: https://acento.com.do
+      rss: null
+      peso: 4
+      cadencia: diaria
+      grupo: medio
+      nota: "200. /feed/ da 404: no configurar RSS."
+
+    - nombre: El Dinero
+      url: https://eldinero.com.do
+      rss: null
+      peso: 4
+      cadencia: diaria
+      grupo: medio
+      nota: "403 a clientes automatizados incluso con User-Agent de navegador. Solo lectura por el agente; no usar en un radar HTTP directo."
+
+# --- Parámetros del radar ---
+ventana_horas:
+  lunes: 48          # cubre el fin de semana
+  jueves: 72
+
+# Histórico acumulativo: la salida del radar no se sobrescribe.
+# `data/radar/historial.jsonl` — una línea por novedad, con dedupe por URL.
+salida:
+  historico: data/radar/historial.jsonl
+  ultimo: data/radar_latest.json
+
+# Reglas de descarte (prompts/radar.md §Cuándo NO generar una tarea)
+descartar:
+  - notas_de_opinion
+  - contenido_de_otros_paises
+  - no_tributario_laboral_contable
+  - ya_cubierto_menos_de_30_dias_sin_cambio_normativo

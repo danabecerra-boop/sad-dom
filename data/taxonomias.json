@@ -1,0 +1,657 @@
+{
+  "_leeme": "Taxonomías medidas del portal SAD DOM. Los IDs se usan tal cual al publicar.",
+  "medido": "2026-10-29",
+  "categorias": [
+    {
+      "id": 1,
+      "count": 381,
+      "name": "Impuestos",
+      "slug": "impuestos",
+      "parent": 0
+    },
+    {
+      "id": 19,
+      "count": 69,
+      "name": "Contabilidad",
+      "slug": "contabilidad",
+      "parent": 0
+    },
+    {
+      "id": 31,
+      "count": 23,
+      "name": "Derecho laboral",
+      "slug": "derecho-laboral",
+      "parent": 0
+    },
+    {
+      "id": 20,
+      "count": 18,
+      "name": "Finanzas",
+      "slug": "finanzas",
+      "parent": 0
+    },
+    {
+      "id": 33,
+      "count": 16,
+      "name": "Estudiantes",
+      "slug": "estudiantes",
+      "parent": 0
+    },
+    {
+      "id": 17,
+      "count": 0,
+      "name": "Administración",
+      "slug": "administracion",
+      "parent": 0
+    },
+    {
+      "id": 32,
+      "count": 0,
+      "name": "Derecho comercial",
+      "slug": "derecho-comercial",
+      "parent": 0
+    }
+  ],
+  "tags_top": [
+    {
+      "id": 946,
+      "count": 63,
+      "name": "DGII",
+      "slug": "dgii"
+    },
+    {
+      "id": 1113,
+      "count": 31,
+      "name": "Ley 32-23",
+      "slug": "ley-32-23"
+    },
+    {
+      "id": 40,
+      "count": 25,
+      "name": "noticias",
+      "slug": "noticias"
+    },
+    {
+      "id": 2342,
+      "count": 21,
+      "name": "Ley 30-26",
+      "slug": "ley-30-26"
+    },
+    {
+      "id": 123,
+      "count": 17,
+      "name": "facturación electrónica",
+      "slug": "facturacion-electronica"
+    },
+    {
+      "id": 1136,
+      "count": 14,
+      "name": "facturación electrónica RD",
+      "slug": "facturacion-electronica-rd"
+    },
+    {
+      "id": 2087,
+      "count": 14,
+      "name": "e-CF",
+      "slug": "e-cf"
+    },
+    {
+      "id": 748,
+      "count": 13,
+      "name": "ITBIS",
+      "slug": "itbis"
+    },
+    {
+      "id": 568,
+      "count": 11,
+      "name": "facturación electrónica DGII",
+      "slug": "facturacion-electronica-dgii"
+    },
+    {
+      "id": 385,
+      "count": 9,
+      "name": "obligaciones tributarias",
+      "slug": "obligaciones-tributarias"
+    },
+    {
+      "id": 653,
+      "count": 9,
+      "name": "IR-17",
+      "slug": "ir-17"
+    },
+    {
+      "id": 954,
+      "count": 9,
+      "name": "Oficina Virtual DGII",
+      "slug": "oficina-virtual-dgii"
+    },
+    {
+      "id": 1006,
+      "count": 9,
+      "name": "IR-2",
+      "slug": "ir-2"
+    },
+    {
+      "id": 1214,
+      "count": 9,
+      "name": "facturación electrónica República Dominicana",
+      "slug": "facturacion-electronica-republica-dominicana"
+    },
+    {
+      "id": 991,
+      "count": 8,
+      "name": "ISR",
+      "slug": "isr"
+    },
+    {
+      "id": 1057,
+      "count": 8,
+      "name": "contadores República Dominicana",
+      "slug": "contadores-republica-dominicana"
+    },
+    {
+      "id": 1246,
+      "count": 8,
+      "name": "IA para contadores",
+      "slug": "ia-para-contadores"
+    },
+    {
+      "id": 2344,
+      "count": 8,
+      "name": "Código Tributario Ley 11-92",
+      "slug": "codigo-tributario-ley-11-92"
+    },
+    {
+      "id": 341,
+      "count": 7,
+      "name": "contabilidad",
+      "slug": "contabilidad"
+    },
+    {
+      "id": 1247,
+      "count": 7,
+      "name": "automatización contable",
+      "slug": "automatizacion-contable"
+    },
+    {
+      "id": 1602,
+      "count": 7,
+      "name": "comprobante fiscal electrónico (e-CF)",
+      "slug": "comprobante-fiscal-electronico-e-cf"
+    },
+    {
+      "id": 151,
+      "count": 6,
+      "name": "inteligencia artificial en contabilidad",
+      "slug": "inteligencia-artificial-en-contabilidad"
+    },
+    {
+      "id": 581,
+      "count": 6,
+      "name": "comprobantes fiscales electrónicos",
+      "slug": "comprobantes-fiscales-electronicos"
+    },
+    {
+      "id": 617,
+      "count": 6,
+      "name": "comprobante fiscal electrónico",
+      "slug": "comprobante-fiscal-electronico"
+    },
+    {
+      "id": 635,
+      "count": 6,
+      "name": "calendario del contribuyente",
+      "slug": "calendario-del-contribuyente"
+    },
+    {
+      "id": 636,
+      "count": 6,
+      "name": "vencimientos fiscales",
+      "slug": "vencimientos-fiscales"
+    },
+    {
+      "id": 986,
+      "count": 6,
+      "name": "República Dominicana",
+      "slug": "republica-dominicana"
+    },
+    {
+      "id": 1046,
+      "count": 6,
+      "name": "ICPARD",
+      "slug": "icpard"
+    },
+    {
+      "id": 1245,
+      "count": 6,
+      "name": "software contable con IA",
+      "slug": "software-contable-con-ia"
+    },
+    {
+      "id": 1477,
+      "count": 6,
+      "name": "ley 32-23 facturación electrónica",
+      "slug": "ley-32-23-facturacion-electronica"
+    },
+    {
+      "id": 1648,
+      "count": 6,
+      "name": "Decreto 587-24",
+      "slug": "decreto-587-24"
+    },
+    {
+      "id": 1924,
+      "count": 6,
+      "name": "ley 98-25",
+      "slug": "ley-98-25"
+    },
+    {
+      "id": 934,
+      "count": 5,
+      "name": "Declaración jurada",
+      "slug": "declaracion-jurada"
+    },
+    {
+      "id": 982,
+      "count": 5,
+      "name": "Alegra",
+      "slug": "alegra"
+    },
+    {
+      "id": 1213,
+      "count": 5,
+      "name": "e-CF República Dominicana",
+      "slug": "e-cf-republica-dominicana"
+    },
+    {
+      "id": 1248,
+      "count": 5,
+      "name": "Alegra contabilidad",
+      "slug": "alegra-contabilidad"
+    },
+    {
+      "id": 1279,
+      "count": 5,
+      "name": "código de trabajo dominicano",
+      "slug": "codigo-de-trabajo-dominicano"
+    },
+    {
+      "id": 1518,
+      "count": 5,
+      "name": "software contable República Dominicana",
+      "slug": "software-contable-republica-dominicana"
+    },
+    {
+      "id": 1531,
+      "count": 5,
+      "name": "Alegra facturación electrónica",
+      "slug": "alegra-facturacion-electronica"
+    },
+    {
+      "id": 1585,
+      "count": 5,
+      "name": "Ley 155-17",
+      "slug": "ley-155-17"
+    },
+    {
+      "id": 82,
+      "count": 4,
+      "name": "NIIF para pymes",
+      "slug": "niif-para-pymes"
+    },
+    {
+      "id": 485,
+      "count": 4,
+      "name": "conciliación fiscal",
+      "slug": "conciliacion-fiscal"
+    },
+    {
+      "id": 580,
+      "count": 4,
+      "name": "facturación electrónica en República Dominicana",
+      "slug": "facturacion-electronica-en-republica-dominicana"
+    },
+    {
+      "id": 682,
+      "count": 4,
+      "name": "contribución residuos sólidos",
+      "slug": "contribucion-residuos-solidos"
+    },
+    {
+      "id": 729,
+      "count": 4,
+      "name": "RNC",
+      "slug": "rnc"
+    },
+    {
+      "id": 942,
+      "count": 4,
+      "name": "Exenciones fiscales",
+      "slug": "exenciones-fiscales"
+    },
+    {
+      "id": 956,
+      "count": 4,
+      "name": "declaración IR-1",
+      "slug": "declaracion-ir-1"
+    },
+    {
+      "id": 971,
+      "count": 4,
+      "name": "Código tributario",
+      "slug": "codigo-tributario"
+    },
+    {
+      "id": 1008,
+      "count": 4,
+      "name": "Impuesto Sobre la Renta RD",
+      "slug": "impuesto-sobre-la-renta-rd"
+    },
+    {
+      "id": 1054,
+      "count": 4,
+      "name": "Ley 11-92",
+      "slug": "ley-11-92"
+    },
+    {
+      "id": 1106,
+      "count": 4,
+      "name": "NCF",
+      "slug": "ncf"
+    },
+    {
+      "id": 1126,
+      "count": 4,
+      "name": "Personas jurídicas",
+      "slug": "personas-juridicas"
+    },
+    {
+      "id": 1157,
+      "count": 4,
+      "name": "IA para contadores en República Dominicana",
+      "slug": "ia-para-contadores-en-republica-dominicana"
+    },
+    {
+      "id": 1168,
+      "count": 4,
+      "name": "crédito fiscal ITBIS",
+      "slug": "credito-fiscal-itbis"
+    },
+    {
+      "id": 1181,
+      "count": 4,
+      "name": "Emisor electrónico DGII",
+      "slug": "emisor-electronico-dgii"
+    },
+    {
+      "id": 1640,
+      "count": 4,
+      "name": "Certificado digital DGII",
+      "slug": "certificado-digital-dgii"
+    },
+    {
+      "id": 2037,
+      "count": 4,
+      "name": "recargos por mora",
+      "slug": "recargos-por-mora"
+    },
+    {
+      "id": 2068,
+      "count": 4,
+      "name": "artículo 287 código tributario",
+      "slug": "articulo-287-codigo-tributario"
+    },
+    {
+      "id": 2099,
+      "count": 4,
+      "name": "Ley 225-20",
+      "slug": "ley-225-20"
+    },
+    {
+      "id": 116,
+      "count": 3,
+      "name": "impuestos",
+      "slug": "impuestos"
+    },
+    {
+      "id": 161,
+      "count": 3,
+      "name": "cierre fiscal",
+      "slug": "cierre-fiscal"
+    },
+    {
+      "id": 181,
+      "count": 3,
+      "name": "estado de resultados",
+      "slug": "estado-de-resultados"
+    },
+    {
+      "id": 223,
+      "count": 3,
+      "name": "análisis financiero",
+      "slug": "analisis-financiero"
+    },
+    {
+      "id": 570,
+      "count": 3,
+      "name": "ISR personas jurídicas",
+      "slug": "isr-personas-juridicas"
+    },
+    {
+      "id": 608,
+      "count": 3,
+      "name": "declaración jurada DGII",
+      "slug": "declaracion-jurada-dgii"
+    },
+    {
+      "id": 616,
+      "count": 3,
+      "name": "anticipo de impuesto sobre la renta República Dominicana",
+      "slug": "anticipo-de-impuesto-sobre-la-renta-republica-dominicana"
+    },
+    {
+      "id": 629,
+      "count": 3,
+      "name": "formato 609 DGII",
+      "slug": "formato-609-dgii"
+    },
+    {
+      "id": 638,
+      "count": 3,
+      "name": "Anticipo de impuesto sobre la renta",
+      "slug": "anticipo-de-impuesto-sobre-la-renta"
+    },
+    {
+      "id": 718,
+      "count": 3,
+      "name": "régimen simplificado de tributación",
+      "slug": "regimen-simplificado-de-tributacion"
+    },
+    {
+      "id": 736,
+      "count": 3,
+      "name": "acuerdo de pago DGII",
+      "slug": "acuerdo-de-pago-dgii"
+    },
+    {
+      "id": 845,
+      "count": 3,
+      "name": "ISR personas físicas",
+      "slug": "isr-personas-fisicas"
+    },
+    {
+      "id": 955,
+      "count": 3,
+      "name": "IR-1",
+      "slug": "ir-1"
+    },
+    {
+      "id": 968,
+      "count": 3,
+      "name": "asociaciones sin fines de lucro",
+      "slug": "asociaciones-sin-fines-de-lucro"
+    },
+    {
+      "id": 1051,
+      "count": 3,
+      "name": "declaración IR-2",
+      "slug": "declaracion-ir-2"
+    },
+    {
+      "id": 1055,
+      "count": 3,
+      "name": "comprobante fiscal",
+      "slug": "comprobante-fiscal"
+    },
+    {
+      "id": 1065,
+      "count": 3,
+      "name": "contabilidad PYMEs RD",
+      "slug": "contabilidad-pymes-rd"
+    },
+    {
+      "id": 1069,
+      "count": 3,
+      "name": "estados financieros PYMEs",
+      "slug": "estados-financieros-pymes"
+    },
+    {
+      "id": 1089,
+      "count": 3,
+      "name": "Norma 03-24 DGII",
+      "slug": "norma-03-24-dgii"
+    },
+    {
+      "id": 1090,
+      "count": 3,
+      "name": "descargo de inmuebles",
+      "slug": "descargo-de-inmuebles"
+    },
+    {
+      "id": 1091,
+      "count": 3,
+      "name": "regularización de activos RD",
+      "slug": "regularizacion-de-activos-rd"
+    },
+    {
+      "id": 1092,
+      "count": 3,
+      "name": "descarga patrimonial",
+      "slug": "descarga-patrimonial"
+    },
+    {
+      "id": 1093,
+      "count": 3,
+      "name": "traspaso vehicular pendiente",
+      "slug": "traspaso-vehicular-pendiente"
+    },
+    {
+      "id": 1094,
+      "count": 3,
+      "name": "bienes omitidos DGII",
+      "slug": "bienes-omitidos-dgii"
+    },
+    {
+      "id": 1095,
+      "count": 3,
+      "name": "transferencia inmobiliaria 3%",
+      "slug": "transferencia-inmobiliaria-3"
+    },
+    {
+      "id": 1096,
+      "count": 3,
+      "name": "impuesto especial transitorio",
+      "slug": "impuesto-especial-transitorio"
+    },
+    {
+      "id": 1097,
+      "count": 3,
+      "name": "mejoras no declaradas",
+      "slug": "mejoras-no-declaradas"
+    },
+    {
+      "id": 1098,
+      "count": 3,
+      "name": "amnistía fiscal RD 2024",
+      "slug": "amnistia-fiscal-rd-2024"
+    },
+    {
+      "id": 1099,
+      "count": 3,
+      "name": "contabilidad patrimonial RD",
+      "slug": "contabilidad-patrimonial-rd"
+    },
+    {
+      "id": 1124,
+      "count": 3,
+      "name": "Impuestos República Dominicana",
+      "slug": "impuestos-republica-dominicana"
+    },
+    {
+      "id": 1173,
+      "count": 3,
+      "name": "ITBIS República Dominicana",
+      "slug": "itbis-republica-dominicana"
+    },
+    {
+      "id": 1220,
+      "count": 3,
+      "name": "Retención ISR servicios profesionales",
+      "slug": "retencion-isr-servicios-profesionales"
+    },
+    {
+      "id": 1306,
+      "count": 3,
+      "name": "prestaciones laborales República Dominicana",
+      "slug": "prestaciones-laborales-republica-dominicana"
+    },
+    {
+      "id": 1524,
+      "count": 3,
+      "name": "facturador gratuito DGII",
+      "slug": "facturador-gratuito-dgii"
+    },
+    {
+      "id": 1579,
+      "count": 3,
+      "name": "Ley 479-08",
+      "slug": "ley-479-08"
+    },
+    {
+      "id": 1679,
+      "count": 3,
+      "name": "Activos fijos República Dominicana",
+      "slug": "activos-fijos-republica-dominicana"
+    },
+    {
+      "id": 1753,
+      "count": 3,
+      "name": "certificado digital INDOTEL",
+      "slug": "certificado-digital-indotel"
+    },
+    {
+      "id": 1890,
+      "count": 3,
+      "name": "contabilidad RD",
+      "slug": "contabilidad-rd"
+    },
+    {
+      "id": 1908,
+      "count": 3,
+      "name": "Anexo G IR-2",
+      "slug": "anexo-g-ir-2"
+    },
+    {
+      "id": 2097,
+      "count": 3,
+      "name": "Código de Trabajo",
+      "slug": "codigo-de-trabajo"
+    },
+    {
+      "id": 2116,
+      "count": 3,
+      "name": "RNC suspendido",
+      "slug": "rnc-suspendido"
+    }
+  ]
+}

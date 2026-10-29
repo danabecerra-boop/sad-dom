@@ -1,0 +1,92 @@
+{
+  "_leeme": "Landings de producto de Alegra RD verificadas con HTTP real. El QA bloquea cualquier CTA fuera de esta lista.",
+  "medido": "2026-10-29",
+  "base": "https://www.alegra.com/rdominicana/",
+  "landings_verificadas": [
+    {
+      "slug": "home",
+      "producto": "home",
+      "url": "https://www.alegra.com/rdominicana/",
+      "url_final": "https://www.alegra.com/rdominicana/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "factura-electronica",
+      "producto": "facturacion-electronica",
+      "url": "https://www.alegra.com/rdominicana/factura-electronica/",
+      "url_final": "https://www.alegra.com/rdominicana/factura-electronica/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "contadores",
+      "producto": "contadores",
+      "url": "https://www.alegra.com/rdominicana/contadores/",
+      "url_final": "https://www.alegra.com/rdominicana/contadores/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "contabilidad",
+      "producto": "contabilidad",
+      "url": "https://www.alegra.com/rdominicana/contabilidad/",
+      "url_final": "https://www.alegra.com/rdominicana/contabilidad/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "nomina",
+      "producto": "nomina",
+      "url": "https://www.alegra.com/rdominicana/nomina/",
+      "url_final": "https://www.alegra.com/rdominicana/nomina/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "ia/agente",
+      "producto": "ia-agente",
+      "url": "https://www.alegra.com/rdominicana/ia/agente/",
+      "url_final": "https://www.alegra.com/rdominicana/ia/agente/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "precios",
+      "producto": "precios",
+      "url": "https://www.alegra.com/rdominicana/precios/",
+      "url_final": "https://www.alegra.com/rdominicana/precios/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "pos",
+      "producto": "pos",
+      "url": "https://www.alegra.com/rdominicana/pos/",
+      "url_final": "https://www.alegra.com/rdominicana/pos/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    },
+    {
+      "slug": "erp",
+      "producto": "erp",
+      "url": "https://www.alegra.com/rdominicana/erp/",
+      "url_final": "https://www.alegra.com/rdominicana/erp/",
+      "http": 200,
+      "verificado": "2026-10-29"
+    }
+  ],
+  "rutas_muertas": [
+    {
+      "ruta": "https://www.alegra.com/rdominicana/software-contable/",
+      "http": 404,
+      "nota": "no existe: prohibido enlazarla"
+    }
+  ],
+  "rutas_deprecadas": [
+    "https://www.alegra.com/republica-dominicana/",
+    "https://www.alegra.com/rd/",
+    "https://www.alegra.com/dominicana/"
+  ],
+  "nota": "En RD SÍ existe Nómina. La regla «en este país no hay nómina» es de Costa Rica y no se hereda."
+}

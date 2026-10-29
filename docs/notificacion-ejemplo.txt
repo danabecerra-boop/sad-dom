@@ -1,0 +1,32 @@
+🟢 *SAD DOM · Borrador listo para su revisión*
+
+*Salario mínimo en República Dominicana 2026: tabla por ocupación y costo patronal*
+Slug: `salario-minimo-republica-dominicana-revision`
+Estado: *DRAFT* — nada se publicó, la decisión final es suya
+Semáforo QA: 🟢 VERDE — todos los controles pasaron
+
+_Por qué este artículo y no otro:_
+· Cola: Cola 2 · Actualización · urgencia ALTA
+· tabla de cargas patronales: cita 26,83 % pero el desglose por rubro no cuadra
+
+_Control de calidad:_ 10/10 críticos · 11/11 importantes
+
+⚠️ *Es una REVISIÓN, no un reemplazo.* El artículo en vivo (post 229479) quedó intacto: no se tocó.
+Si aprueba, el contenido de este borrador reemplaza al del artículo vivo.
+
+*Revise el borrador aquí:*
+https://siemprealdia.co/republica-dominicana/wp-admin/post.php?post=231158&action=edit
+*Artículo en vivo (sin cambios):*
+https://siemprealdia.co/republica-dominicana/salario-minimo-republica-dominicana/
+
+_Para pegar a mano en Rank Math (la API del sitio no expone estos campos):_
+Título SEO: Salario mínimo República Dominicana 2026: tabla y costo patronal
+Meta descripción: Tabla de salarios mínimos 2026 por ocupación, aumento del 1,63 % (Decreto 45303-MTSS) y costo patronal real con cargas de la CCSS del 26,83 %.
+Focus keyword: salario mínimo República Dominicana 2026
+
+Tags asignados (IDs): 121, 422, 398, 508, 327, 454, 504, 699
+
+_07/10/2026 19:31 · pipeline SAD DOM · tarea dom-cola2-001_
+
+──────────────────────────────────────────────────────────────────────
+(sin GCHAT_WEBHOOK_SADDOM configurado — el mensaje NO se envió)

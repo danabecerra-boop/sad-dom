@@ -1,0 +1,4055 @@
+{
+ "_leeme": "Inventario de artículos vivos del portal. Fuente para enlaces internos y para el guardián anti-canibalización.",
+ "medido": "2026-10-29",
+ "total": 506,
+ "posts": [
+  {
+   "id": 8249,
+   "date": "2026-10-28",
+   "slug": "cierre-anual-con-facturacion-electronica-ecf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cierre-anual-con-facturacion-electronica-ecf/",
+   "titulo": "Cierre anual 2026 con facturación electrónica: ¿Cómo conciliar e-CF, ITBIS y comprobantes ante la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 3609,
+   "date": "2026-10-27",
+   "slug": "beneficios-y-desafios-de-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/beneficios-y-desafios-de-la-facturacion-electronica/",
+   "titulo": "Beneficios de la facturación electrónica en República Dominicana: Ventajas y desafíos",
+   "categoria": 1
+  },
+  {
+   "id": 2759,
+   "date": "2026-10-27",
+   "slug": "incentivos-y-beneficios-de-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/incentivos-y-beneficios-de-la-facturacion-electronica/",
+   "titulo": "Incentivos fiscales y beneficios de la facturación electrónica en República Dominicana: Montos y requisitos",
+   "categoria": 1
+  },
+  {
+   "id": 8240,
+   "date": "2026-10-27",
+   "slug": "e-cf-recibidos-de-proveedores-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/e-cf-recibidos-de-proveedores-dgii/",
+   "titulo": "e-CF recibidos de proveedores: ¿Cómo validarlos, registrar el ITBIS y controlar el 606?",
+   "categoria": 1
+  },
+  {
+   "id": 4646,
+   "date": "2026-10-26",
+   "slug": "ley-32-23-de-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ley-32-23-de-facturacion-electronica/",
+   "titulo": "Ley 32-23 de facturación electrónica: Obligaciones, plazos y sanciones",
+   "categoria": 1
+  },
+  {
+   "id": 8244,
+   "date": "2026-10-26",
+   "slug": "no-implementar-la-facturacion-electronica-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/no-implementar-la-facturacion-electronica-dgii/",
+   "titulo": "¿Qué pasa si no implementas la facturación electrónica a tiempo? Guía para regularizarte ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 8230,
+   "date": "2026-10-26",
+   "slug": "acuse-de-recibo-e-cf-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/acuse-de-recibo-e-cf-dgii/",
+   "titulo": "Acuse de recibo y aprobación comercial de e-CF ante la DGII: Diferencias, plazos y controles",
+   "categoria": 1
+  },
+  {
+   "id": 4231,
+   "date": "2026-10-22",
+   "slug": "que-es-la-factura-de-consumo-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-la-factura-de-consumo-electronica/",
+   "titulo": "Factura de consumo electrónica E32: ¿Cuándo emitirla y cómo reportarla a la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 5755,
+   "date": "2026-10-22",
+   "slug": "cierre-contable-y-fiscal-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/cierre-contable-y-fiscal-en-republica-dominicana/",
+   "titulo": "Cierre contable y fiscal 2026 en República Dominicana: Checklist, cambios tributarios y revisión con IA",
+   "categoria": 19
+  },
+  {
+   "id": 6184,
+   "date": "2026-10-21",
+   "slug": "facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/facturacion-electronica/",
+   "titulo": "Facturación electrónica en República Dominicana: Guía completa, requisitos y plazos DGII 2026",
+   "categoria": 1
+  },
+  {
+   "id": 3824,
+   "date": "2026-10-21",
+   "slug": "pasos-practicos-para-cumplir-con-la-facturacion-electronica-obligatoria",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pasos-practicos-para-cumplir-con-la-facturacion-electronica-obligatoria/",
+   "titulo": "10 pasos para cumplir con la facturación electrónica antes del 15 de noviembre de 2026 en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 8198,
+   "date": "2026-10-21",
+   "slug": "nota-de-debito-electronica-e33",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/nota-de-debito-electronica-e33/",
+   "titulo": "Nota de débito electrónica E33: ¿Cuándo emitirla y cómo afecta el ITBIS?",
+   "categoria": 1
+  },
+  {
+   "id": 8193,
+   "date": "2026-10-20",
+   "slug": "perdidas-fiscales-en-el-ir-2",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/perdidas-fiscales-en-el-ir-2/",
+   "titulo": "Pérdidas fiscales en el IR-2: ¿Cómo compensarlas y controlar saldos de años anteriores?",
+   "categoria": 1
+  },
+  {
+   "id": 8189,
+   "date": "2026-10-19",
+   "slug": "xml-del-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/xml-del-e-cf/",
+   "titulo": "XML del e-CF: ¿Por qué debes conservarlo y no guardar solo el PDF?",
+   "categoria": 1
+  },
+  {
+   "id": 8184,
+   "date": "2026-10-14",
+   "slug": "primer-cierre-mensual-con-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/primer-cierre-mensual-con-e-cf/",
+   "titulo": "Primer cierre mensual con e-CF: ¿Qué revisar después de migrar a facturación electrónica?",
+   "categoria": 1
+  },
+  {
+   "id": 6216,
+   "date": "2026-10-13",
+   "slug": "cuanto-se-puede-deducir-por-gastos-educativos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuanto-se-puede-deducir-por-gastos-educativos/",
+   "titulo": "Deducción de gastos educativos en el ISR: ¿Cuánto puedes aplicar en 2026 y qué propone la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 8173,
+   "date": "2026-10-08",
+   "slug": "inventarios-en-el-cierre-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/inventarios-en-el-cierre-fiscal/",
+   "titulo": "Inventarios en el cierre fiscal: ¿Qué revisar antes de presentar el IR-2?",
+   "categoria": 1
+  },
+  {
+   "id": 8166,
+   "date": "2026-10-07",
+   "slug": "gastos-no-admitidos-en-el-ir-2",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/gastos-no-admitidos-en-el-ir-2/",
+   "titulo": "Gastos no admitidos en el IR-2: qué revisar antes del cierre fiscal",
+   "categoria": 1
+  },
+  {
+   "id": 8163,
+   "date": "2026-10-07",
+   "slug": "estados-del-e-cf-ante-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/estados-del-e-cf-ante-la-dgii/",
+   "titulo": "Estados del e-CF ante la DGII: Aceptado, rechazado y aceptado condicional",
+   "categoria": 1
+  },
+  {
+   "id": 7993,
+   "date": "2026-10-06",
+   "slug": "certificado-digital-gratuito",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/certificado-digital-gratuito/",
+   "titulo": "Certificado digital gratis en República Dominicana: ¿Qué ofrece la DGII y cuándo Alegra lo incluye?",
+   "categoria": 1
+  },
+  {
+   "id": 6946,
+   "date": "2026-10-06",
+   "slug": "como-obtener-el-certificado-digital",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-obtener-el-certificado-digital/",
+   "titulo": "¿Cómo obtener el certificado digital para facturación electrónica en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 2779,
+   "date": "2026-10-06",
+   "slug": "esto-necesitas-saber-sobre-el-comprobante-fiscal-electronico",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/esto-necesitas-saber-sobre-el-comprobante-fiscal-electronico/",
+   "titulo": "Comprobante fiscal electrónico (e-CF): Qué es, tipos, estructura y cómo funciona en 2026",
+   "categoria": 1
+  },
+  {
+   "id": 8044,
+   "date": "2026-10-06",
+   "slug": "no-habra-mas-prorroga-para-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/no-habra-mas-prorroga-para-la-facturacion-electronica/",
+   "titulo": "DGII confirma que no habrá más prórroga para la facturación electrónica: ¿Qué deben hacer los contribuyentes?",
+   "categoria": 1
+  },
+  {
+   "id": 8142,
+   "date": "2026-10-06",
+   "slug": "salida-a-produccion-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/salida-a-produccion-e-cf/",
+   "titulo": "Salida a producción del e-CF: 12 controles operativos antes del 15 de noviembre de 2026",
+   "categoria": 1
+  },
+  {
+   "id": 8138,
+   "date": "2026-10-05",
+   "slug": "ir-2-cierre-30-de-junio",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ir-2-cierre-30-de-junio/",
+   "titulo": "IR-2 cierre 30 de junio de 2026: ¿Qué revisar antes del vencimiento del 28 de octubre?",
+   "categoria": 1
+  },
+  {
+   "id": 3184,
+   "date": "2026-10-01",
+   "slug": "obligaciones-tributarias-en-octubre",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-octubre/",
+   "titulo": "Obligaciones tributarias en octubre de 2026: Calendario y fechas de la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 8133,
+   "date": "2026-10-01",
+   "slug": "retenciones-en-compras",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retenciones-en-compras/",
+   "titulo": "Retenciones en compras en República Dominicana: ¿debes retener ISR, ITBIS, ambos o ninguno?",
+   "categoria": 1
+  },
+  {
+   "id": 6239,
+   "date": "2026-09-30",
+   "slug": "tratamiento-fiscal-de-las-licencias-de-software",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/tratamiento-fiscal-de-las-licencias-de-software/",
+   "titulo": "Tratamiento fiscal de las licencias de software en República Dominicana: ISR e ITBIS con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 8125,
+   "date": "2026-09-30",
+   "slug": "depreciacion-acelerada-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/depreciacion-acelerada-republica-dominicana/",
+   "titulo": "Depreciación acelerada en República Dominicana: ¿Qué bienes pueden aplicar y cómo prepararte con la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 8113,
+   "date": "2026-09-28",
+   "slug": "cuentas-por-pagar-con-emisores-e-cf-controles-antes-del-pago",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/cuentas-por-pagar-con-emisores-e-cf-controles-antes-del-pago/",
+   "titulo": "Cuentas por pagar con emisores de e-CF: Controles contables antes del pago",
+   "categoria": 19
+  },
+  {
+   "id": 8101,
+   "date": "2026-09-28",
+   "slug": "como-validar-si-un-proveedor-es-emisor-electronico-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-validar-si-un-proveedor-es-emisor-electronico-dgii/",
+   "titulo": "¿Cómo validar si un proveedor es emisor electrónico ante la DGII antes de retener ITBIS?",
+   "categoria": 1
+  },
+  {
+   "id": 8106,
+   "date": "2026-09-24",
+   "slug": "cuando-se-retiene-itbis-a-emisores-electronicos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuando-se-retiene-itbis-a-emisores-electronicos/",
+   "titulo": "¿Cuándo se retiene ITBIS a emisores electrónicos? Casos en los que la Norma 02-2026 no elimina la retención",
+   "categoria": 1
+  },
+  {
+   "id": 8116,
+   "date": "2026-09-22",
+   "slug": "reglamento-de-aplicacion-de-la-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/reglamento-de-aplicacion-de-la-ley-30-26/",
+   "titulo": "Borrador del Reglamento de aplicación de la Ley 30-26: ¿Qué debe revisar el contador antes del 8 de octubre?",
+   "categoria": 1
+  },
+  {
+   "id": 8109,
+   "date": "2026-09-22",
+   "slug": "como-contabilizar-compras-con-e-cf-sin-retencion-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/como-contabilizar-compras-con-e-cf-sin-retencion-itbis/",
+   "titulo": "¿Cómo contabilizar compras con e-CF cuando no aplica retención de ITBIS?",
+   "categoria": 19
+  },
+  {
+   "id": 8096,
+   "date": "2026-09-22",
+   "slug": "retencion-de-itbis-practicada-por-error",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-de-itbis-practicada-por-error/",
+   "titulo": "Retención de ITBIS practicada por error a un emisor e-CF: ¿Cómo corregirla ante la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 8088,
+   "date": "2026-09-21",
+   "slug": "exencion-de-retencion-del-itbis-en-el-606-emisores-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exencion-de-retencion-del-itbis-en-el-606-emisores-e-cf/",
+   "titulo": "Exención de retención del ITBIS en el 606: ¿Cómo reportar operaciones con emisores e-CF?",
+   "categoria": 1
+  },
+  {
+   "id": 8077,
+   "date": "2026-09-21",
+   "slug": "nota-de-credito-electronica-ante-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/nota-de-credito-electronica-ante-la-dgii/",
+   "titulo": "Nota de crédito electrónica ante la DGII: ¿Cómo corregir un e-CF y ajustar el ITBIS?",
+   "categoria": 1
+  },
+  {
+   "id": 8068,
+   "date": "2026-09-17",
+   "slug": "conciliacion-del-itbis-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/conciliacion-del-itbis-dgii/",
+   "titulo": "Conciliación del ITBIS ante la DGII: ¿Cómo cuadrar el 606, e-CF, Anexo A e IT-1?",
+   "categoria": 1
+  },
+  {
+   "id": 7831,
+   "date": "2026-09-16",
+   "slug": "exencion-de-la-retencion-del-itbis-para-emisores-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exencion-de-la-retencion-del-itbis-para-emisores-e-cf/",
+   "titulo": "Exención de la retención del ITBIS para emisores e-CF: ¿Qué establece la Norma General 02-2026 de la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7381,
+   "date": "2026-09-15",
+   "slug": "cierre-mensual-ante-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cierre-mensual-ante-la-dgii/",
+   "titulo": "Cierre mensual ante la DGII: Guía para conciliar 606, 607, 608, 609, Anexo A e IT-1",
+   "categoria": 1
+  },
+  {
+   "id": 7947,
+   "date": "2026-09-14",
+   "slug": "balance-general",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/balance-general/",
+   "titulo": "Balance general en República Dominicana: ¿Qué es, cómo estructurarlo y cómo analizarlo?",
+   "categoria": 1
+  },
+  {
+   "id": 7788,
+   "date": "2026-09-14",
+   "slug": "ley-30-26-por-tipo-de-contribuyente",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ley-30-26-por-tipo-de-contribuyente/",
+   "titulo": "Ley 30-26 por tipo de contribuyente: ¿Qué clientes requieren atención en 2026?",
+   "categoria": 1
+  },
+  {
+   "id": 8023,
+   "date": "2026-09-10",
+   "slug": "reforma-al-codigo-de-trabajo-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/reforma-al-codigo-de-trabajo-en-republica-dominicana/",
+   "titulo": "¿Qué cambia con la reforma al Código de Trabajo en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 8006,
+   "date": "2026-09-08",
+   "slug": "certificado-digital-para-varias-empresas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/certificado-digital-para-varias-empresas/",
+   "titulo": "¿Puede un contador usar el mismo certificado digital para varios clientes ante la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7999,
+   "date": "2026-09-07",
+   "slug": "cuanto-cuesta-implementar-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuanto-cuesta-implementar-la-facturacion-electronica/",
+   "titulo": "¿Cuánto cuesta implementar la facturación electrónica en República Dominicana en 2026?",
+   "categoria": 1
+  },
+  {
+   "id": 4242,
+   "date": "2026-09-03",
+   "slug": "emisor-electronico-en-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/emisor-electronico-en-la-dgii/",
+   "titulo": "¿Cómo habilitarse como emisor electrónico ante la DGII?: Guía paso a paso 2026",
+   "categoria": 19
+  },
+  {
+   "id": 4902,
+   "date": "2026-09-02",
+   "slug": "requisitos-para-certificado-digital",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/requisitos-para-certificado-digital/",
+   "titulo": "Requisitos para certificado digital de facturación electrónica en República Dominicana: Personas físicas y empresas",
+   "categoria": 1
+  },
+  {
+   "id": 3086,
+   "date": "2026-09-01",
+   "slug": "obligaciones-tributarias-en-septiembre",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-septiembre/",
+   "titulo": "Obligaciones tributarias en septiembre de 2026: Calendario DGII, Ley 30-26 y cuenta regresiva del e-CF",
+   "categoria": 1
+  },
+  {
+   "id": 7966,
+   "date": "2026-08-31",
+   "slug": "inconstitucionalidad-contra-la-suspension-del-rnc-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/inconstitucionalidad-contra-la-suspension-del-rnc-dgii/",
+   "titulo": "¿Qué implica la acción de inconstitucionalidad contra la suspensión del RNC de la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7961,
+   "date": "2026-08-27",
+   "slug": "contingencia-en-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/contingencia-en-la-facturacion-electronica/",
+   "titulo": "Contingencia en la facturación electrónica República Dominicana: ¿Cuándo puedes usar comprobantes B y cómo regularizar?",
+   "categoria": 1
+  },
+  {
+   "id": 7952,
+   "date": "2026-08-26",
+   "slug": "emision-exclusiva-e-cf-grandes-locales-y-medianos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/emision-exclusiva-e-cf-grandes-locales-y-medianos/",
+   "titulo": "Grandes Locales y Medianos deberán emitir solo e-CF desde el 1 de noviembre de 2026",
+   "categoria": 1
+  },
+  {
+   "id": 7937,
+   "date": "2026-08-25",
+   "slug": "estados-financieros-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/estados-financieros-en-republica-dominicana/",
+   "titulo": "Estados financieros en República Dominicana: Guía NIIF para PYMES para el cierre 2026",
+   "categoria": 19
+  },
+  {
+   "id": 7934,
+   "date": "2026-08-24",
+   "slug": "prescripcion-tributaria-del-contribuyente-omiso",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/prescripcion-tributaria-del-contribuyente-omiso/",
+   "titulo": "Prescripción tributaria del contribuyente omiso en República Dominicana: ¿Qué pasa con las retenciones no presentadas?",
+   "categoria": 1
+  },
+  {
+   "id": 3421,
+   "date": "2026-08-24",
+   "slug": "retenciones-de-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retenciones-de-itbis/",
+   "titulo": "Retenciones de ITBIS en República Dominicana: Tasas, casos, Formato 606 e IT-1",
+   "categoria": 1
+  },
+  {
+   "id": 7925,
+   "date": "2026-08-21",
+   "slug": "ley-30-26-y-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ley-30-26-y-facturacion-electronica/",
+   "titulo": "¿Cambió la facturación electrónica con la Ley 30-26? Lo que sí se modificó en tus e-CF",
+   "categoria": 1
+  },
+  {
+   "id": 2858,
+   "date": "2026-08-19",
+   "slug": "calendario-de-implementacion-de-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/calendario-de-implementacion-de-facturacion-electronica/",
+   "titulo": "Calendario de implementación de facturación electrónica en República Dominicana: fechas vigentes en 2026",
+   "categoria": 1
+  },
+  {
+   "id": 7141,
+   "date": "2026-08-18",
+   "slug": "sanciones-por-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/sanciones-por-facturacion-electronica/",
+   "titulo": "Sanciones por facturación electrónica en República Dominicana: Multas por no emitir e-CF",
+   "categoria": 1
+  },
+  {
+   "id": 7915,
+   "date": "2026-08-12",
+   "slug": "retenciones-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retenciones-del-isr/",
+   "titulo": "Retenciones del ISR en República Dominicana: Tarifas, agentes y Formulario IR-17",
+   "categoria": 1
+  },
+  {
+   "id": 7906,
+   "date": "2026-08-11",
+   "slug": "como-enviar-certificados-de-retencion-masivamente-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-enviar-certificados-de-retencion-masivamente-dgii/",
+   "titulo": "¿Cómo enviar certificados de retención masivamente en República Dominicana ?",
+   "categoria": 1
+  },
+  {
+   "id": 7905,
+   "date": "2026-08-10",
+   "slug": "como-llenar-el-formulario-ir-17",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-llenar-el-formulario-ir-17/",
+   "titulo": "Formulario IR-17 DGII 2026: ¿Cómo llenarlo, plazo y cambios de la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7900,
+   "date": "2026-08-10",
+   "slug": "certificado-de-retencion-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/certificado-de-retencion-dgii/",
+   "titulo": "Certificado de retención DGII: ¿Qué es, qué debe contener y cómo emitirlo?",
+   "categoria": 1
+  },
+  {
+   "id": 7867,
+   "date": "2026-08-06",
+   "slug": "como-suscribir-el-acuerdo-de-pago-con-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-suscribir-el-acuerdo-de-pago-con-la-dgii/",
+   "titulo": "¿Cómo suscribir el acuerdo de pago con la DGII para acceder al descuento del 90 %?",
+   "categoria": 1
+  },
+  {
+   "id": 7865,
+   "date": "2026-08-06",
+   "slug": "como-se-calcula-el-anticipo-mensual-del-isr-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-se-calcula-el-anticipo-mensual-del-isr-en-republica-dominicana/",
+   "titulo": "¿Cómo se calcula el anticipo mensual del ISR en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 7859,
+   "date": "2026-08-04",
+   "slug": "formulario-ir-17-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formulario-ir-17-ley-30-26/",
+   "titulo": "¿Cómo declarar el formulario IR-17 con la retención de la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 7860,
+   "date": "2026-08-04",
+   "slug": "formato-609-de-pagos-al-exterior",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formato-609-de-pagos-al-exterior/",
+   "titulo": "¿Cómo completar el Formato 609 pagos al exterior con los nuevos conceptos de la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 3005,
+   "date": "2026-08-03",
+   "slug": "obligaciones-tributarias-en-agosto",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-agosto/",
+   "titulo": "Obligaciones tributarias en agosto de 2026: calendario DGII, retenciones y Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7827,
+   "date": "2026-07-30",
+   "slug": "claude-para-contadores",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/claude-para-contadores/",
+   "titulo": "Claude para contadores en República Dominicana: Qué es y 5 usos prácticos",
+   "categoria": 19
+  },
+  {
+   "id": 7844,
+   "date": "2026-07-30",
+   "slug": "retencion-a-servicios-tecnologicos-del-exterior",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-a-servicios-tecnologicos-del-exterior/",
+   "titulo": "Retención del 15 % a servicios tecnológicos del exterior: Guía de la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7841,
+   "date": "2026-07-30",
+   "slug": "modernizacion-tributaria-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/modernizacion-tributaria-de-la-dgii/",
+   "titulo": "Modernización tributaria de la DGII: Trámites, DIGI y cambios hasta 2028",
+   "categoria": 1
+  },
+  {
+   "id": 3717,
+   "date": "2026-07-29",
+   "slug": "estados-del-rnc",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/estados-del-rnc/",
+   "titulo": "Estados del RNC en República Dominicana: 4 estados oficiales de la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3103,
+   "date": "2026-07-29",
+   "slug": "que-es-rnc",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-rnc/",
+   "titulo": "Registro Nacional de Contribuyentes (RNC): ¿Qué es, cómo consultarlo y cuáles son sus estados?",
+   "categoria": 1
+  },
+  {
+   "id": 7819,
+   "date": "2026-07-27",
+   "slug": "sujeto-obligado-no-financiero-en-sector-construccion",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/sujeto-obligado-no-financiero-en-sector-construccion/",
+   "titulo": "Constructoras y Ley 155-17: ¿Cuándo son sujetos obligados ante la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7820,
+   "date": "2026-07-27",
+   "slug": "ajuste-por-inflacion-dgii-ir-2",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ajuste-por-inflacion-dgii-ir-2/",
+   "titulo": "IR-2 con cierre al 30 de junio de 2026: Ajuste por inflación y tasas de cambio DGII",
+   "categoria": 1
+  },
+  {
+   "id": 7813,
+   "date": "2026-07-23",
+   "slug": "preaviso-laboral-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/preaviso-laboral-en-republica-dominicana/",
+   "titulo": "Preaviso laboral en República Dominicana: ¿Qué es y cómo se calcula?",
+   "categoria": 31
+  },
+  {
+   "id": 7811,
+   "date": "2026-07-23",
+   "slug": "desahucio-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/desahucio-en-republica-dominicana/",
+   "titulo": "Desahucio en República Dominicana: ¿Qué es y cómo se calcula?",
+   "categoria": 31
+  },
+  {
+   "id": 7806,
+   "date": "2026-07-22",
+   "slug": "contribucion-de-salida-del-pais-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/contribucion-de-salida-del-pais-ley-30-26/",
+   "titulo": "Contribución de salida del país Ley 30-26: ¿Cómo aplica desde 2026?",
+   "categoria": 1
+  },
+  {
+   "id": 7804,
+   "date": "2026-07-21",
+   "slug": "track-id-del-e-cf-en-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/track-id-del-e-cf-en-la-dgii/",
+   "titulo": "Track ID del e-CF en la DGII: ¿Cómo consultarlo y qué significa cada estado?",
+   "categoria": 1
+  },
+  {
+   "id": 7786,
+   "date": "2026-07-15",
+   "slug": "impuesto-a-transferencias-electronicas-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-a-transferencias-electronicas-ley-30-26/",
+   "titulo": "Impuesto a cheques y transferencias electrónicas en República Dominicana: Nueva tasa del 0.20 %",
+   "categoria": 1
+  },
+  {
+   "id": 7782,
+   "date": "2026-07-14",
+   "slug": "impuesto-sobre-sucesiones-y-donaciones-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-sobre-sucesiones-y-donaciones-ley-30-26/",
+   "titulo": "Impuesto sobre sucesiones y donaciones en República Dominicana: Cambios de la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7781,
+   "date": "2026-07-14",
+   "slug": "isc-de-alcohol-tabacos-vapeadores-y-seguros-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/isc-de-alcohol-tabacos-vapeadores-y-seguros-ley-30-26/",
+   "titulo": "Cambios en el ISC en República Dominicana: Alcohol, tabaco y vapeadores con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7783,
+   "date": "2026-07-13",
+   "slug": "impuesto-hipotecario-inmobiliario-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-hipotecario-inmobiliario-ley-30-26/",
+   "titulo": "Impuesto hipotecario en República Dominicana: Reducción en 2027 y eliminación desde 2028",
+   "categoria": 1
+  },
+  {
+   "id": 7773,
+   "date": "2026-07-09",
+   "slug": "criptoactivos-sujetos-al-isr-con-la-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/criptoactivos-sujetos-al-isr-con-la-ley-30-26/",
+   "titulo": "Criptoactivos sujetos al ISR en República Dominicana: Lo que establece la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 3832,
+   "date": "2026-07-09",
+   "slug": "regimen-simplificado-de-tributacion-rst",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/regimen-simplificado-de-tributacion-rst/",
+   "titulo": "Régimen Simplificado de Tributación (RST) en República Dominicana: guía 2026 y cambios Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7767,
+   "date": "2026-07-08",
+   "slug": "retencion-del-isr-en-servicios-profesionales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-del-isr-en-servicios-profesionales/",
+   "titulo": "Retención del ISR en servicios profesionales: Nueva tasa del 15 % con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 2909,
+   "date": "2026-07-08",
+   "slug": "liquidacion-y-pago-de-anticipos-del-impuesto-sobre-la-renta",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/liquidacion-y-pago-de-anticipos-del-impuesto-sobre-la-renta/",
+   "titulo": "Liquidación y pago de anticipos del ISR de personas físicas: Guía 2026 y cambios con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7757,
+   "date": "2026-07-08",
+   "slug": "exencion-de-isr-sobre-la-regalia-pascual",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exencion-de-isr-sobre-la-regalia-pascual/",
+   "titulo": "Regalía pascual e ISR en República Dominicana: Exención confirmada por la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 3158,
+   "date": "2026-07-07",
+   "slug": "3-caracteristicas-del-anticipo-de-impuesto-sobre-la-renta",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/3-caracteristicas-del-anticipo-de-impuesto-sobre-la-renta/",
+   "titulo": "Características del anticipo del ISR en República Dominicana: guía actualizada con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 2846,
+   "date": "2026-07-07",
+   "slug": "anticipo-de-impuesto-sobre-la-renta-para-personas-juridicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/anticipo-de-impuesto-sobre-la-renta-para-personas-juridicas/",
+   "titulo": "Anticipo de impuesto sobre la renta para personas jurídicas: Cálculo, plazos y nuevo régimen con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 3334,
+   "date": "2026-07-06",
+   "slug": "faltas-tributarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/faltas-tributarias/",
+   "titulo": "Faltas tributarias: ¿Cuáles son y qué sanciones implican?",
+   "categoria": 1
+  },
+  {
+   "id": 4290,
+   "date": "2026-07-06",
+   "slug": "software-de-facturacion-electronica-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/software-de-facturacion-electronica-dgii/",
+   "titulo": "Facturador gratuito DGII vs. software certificado: ¿Cuál elegir antes del 15 de noviembre?",
+   "categoria": 19
+  },
+  {
+   "id": 3041,
+   "date": "2026-07-06",
+   "slug": "incumplimiento-de-los-deberes-formales-del-contribuyente",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/incumplimiento-de-los-deberes-formales-del-contribuyente/",
+   "titulo": "Sanciones de la DGII ante incumplimiento de los deberes formales del contribuyente",
+   "categoria": 1
+  },
+  {
+   "id": 7591,
+   "date": "2026-07-02",
+   "slug": "zonas-francas-y-la-contribucion-de-residuos-solidos-ley-98-25",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/zonas-francas-y-la-contribucion-de-residuos-solidos-ley-98-25/",
+   "titulo": "Zonas francas y la contribución de residuos sólidos Ley 98-25: ¿Aplica la exención?",
+   "categoria": 1
+  },
+  {
+   "id": 7590,
+   "date": "2026-07-01",
+   "slug": "recargos-por-mora-son-deducibles-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/recargos-por-mora-son-deducibles-del-isr/",
+   "titulo": "Recargos por mora del Artículo 252 e intereses del Artículo 27: ¿Son deducibles del ISR?",
+   "categoria": 1
+  },
+  {
+   "id": 7731,
+   "date": "2026-07-01",
+   "slug": "escala-de-residuos-solidos-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/escala-de-residuos-solidos-dgii/",
+   "titulo": "Reforma a la Ley 225-20: Nueva escala de residuos sólidos y qué debe hacer el contador",
+   "categoria": 1
+  },
+  {
+   "id": 3974,
+   "date": "2026-06-30",
+   "slug": "obligaciones-fiscales-en-julio",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-fiscales-en-julio/",
+   "titulo": "¿Listo para las obligaciones fiscales en julio de 2026? Calendario DGII y cambios de la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7634,
+   "date": "2026-06-30",
+   "slug": "renta-mundial-para-residentes-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/renta-mundial-para-residentes-republica-dominicana/",
+   "titulo": "Renta mundial para residentes en República Dominicana: ¿Qué cambia con la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 7636,
+   "date": "2026-06-30",
+   "slug": "deudas-determinadas-por-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/deudas-determinadas-por-la-dgii/",
+   "titulo": "¿Cuál es el plazo para pagar una deuda determinada por la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7709,
+   "date": "2026-06-29",
+   "slug": "pago-semestral-de-residuos-solidos-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pago-semestral-de-residuos-solidos-dgii/",
+   "titulo": "¿Cómo opera el pago semestral de residuos sólidos en República Dominicana? Esto dijo la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 7704,
+   "date": "2026-06-29",
+   "slug": "calendario-de-implementacion-de-la-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/calendario-de-implementacion-de-la-ley-30-26/",
+   "titulo": "Calendario de implementación de la Ley 30-26: Fechas oficiales de la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 7638,
+   "date": "2026-06-29",
+   "slug": "percepcion-del-itbis-en-aduanas-importaciones-informales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/percepcion-del-itbis-en-aduanas-importaciones-informales/",
+   "titulo": "Percepción del ITBIS en aduanas: ¿Qué cambia para importadores informales con la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 3779,
+   "date": "2026-06-28",
+   "slug": "retencion-de-isr-en-la-declaracion-anual",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-de-isr-en-la-declaracion-anual/",
+   "titulo": "Retención de ISR en la declaración anual IR-1 e IR-2: ¿Cómo reflejarla correctamente tras las novedades de la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 5355,
+   "date": "2026-06-28",
+   "slug": "tabla-de-retencion-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/tabla-de-retencion-del-isr/",
+   "titulo": "Tabla de retención del ISR en República Dominicana: ¡Estas son las tarifas vigentes!",
+   "categoria": 1
+  },
+  {
+   "id": 6320,
+   "date": "2026-06-26",
+   "slug": "descuento-en-recargos-por-deudas-tributarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/descuento-en-recargos-por-deudas-tributarias/",
+   "titulo": "Descuentos en recargos por deudas tributarias DGII: Nuevo régimen tras la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 6874,
+   "date": "2026-06-26",
+   "slug": "isr-de-personas-juridicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/isr-de-personas-juridicas/",
+   "titulo": "Multas y recargos de la DGII por declarar tarde el ISR de personas jurídicas tras la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 3904,
+   "date": "2026-06-25",
+   "slug": "retencion-isr-a-personas-fisicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-isr-a-personas-fisicas/",
+   "titulo": "Retención del ISR a personas físicas en República Dominicana 2026: Tasas actualizadas con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7496,
+   "date": "2026-06-25",
+   "slug": "recargos-por-mora-e-interes-indemnizatorio-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/recargos-por-mora-e-interes-indemnizatorio-dgii/",
+   "titulo": "Recargos por mora e interés indemnizatorio de la DGII: cómo se calculan con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7666,
+   "date": "2026-06-25",
+   "slug": "accion-de-inconstitucionalidad-contra-la-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/accion-de-inconstitucionalidad-contra-la-ley-30-26/",
+   "titulo": "Acción de inconstitucionalidad contra la Ley 30-26: ¿Qué está en juego para el contador dominicano?",
+   "categoria": 1
+  },
+  {
+   "id": 7629,
+   "date": "2026-06-24",
+   "slug": "acuerdo-de-pago-con-la-dgii-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/acuerdo-de-pago-con-la-dgii-ley-30-26/",
+   "titulo": "Acuerdo de pago con la DGII: Inicial, cuotas y condiciones con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 7632,
+   "date": "2026-06-24",
+   "slug": "tasa-del-isr-de-personas-juridicas-con-la-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/tasa-del-isr-de-personas-juridicas-con-la-ley-30-26/",
+   "titulo": "¿Cuál es la tasa del ISR de personas jurídicas con la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 7536,
+   "date": "2026-06-23",
+   "slug": "deduccion-de-la-contribucion-de-residuos-solidos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/deduccion-de-la-contribucion-de-residuos-solidos/",
+   "titulo": "Deducción de la contribución de residuos sólidos del ISR: Lo que aclaró la DGII tras la Ley 98-25",
+   "categoria": 1
+  },
+  {
+   "id": 2744,
+   "date": "2026-06-23",
+   "slug": "claves-del-impuesto-sobre-la-renta-para-personas-juridicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/claves-del-impuesto-sobre-la-renta-para-personas-juridicas/",
+   "titulo": "Impuesto sobre la renta para personas jurídicas en  República Dominicana: Tasa con la Ley 30-26, IR-2 y plazos",
+   "categoria": 1
+  },
+  {
+   "id": 7627,
+   "date": "2026-06-23",
+   "slug": "retencion-pagos-a-pagos-al-exterior-ley-30-26-servicios-digitales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-pagos-a-pagos-al-exterior-ley-30-26-servicios-digitales/",
+   "titulo": "Pagos al exterior Ley 30-26: ¿Cómo funciona la retención del 15% en software, publicidad y datos?",
+   "categoria": 1
+  },
+  {
+   "id": 7625,
+   "date": "2026-06-23",
+   "slug": "ganancia-de-capital-en-venta-de-inmuebles",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ganancia-de-capital-en-venta-de-inmuebles/",
+   "titulo": "Ganancia de capital en venta de inmuebles en República Dominicana con la Ley 30-26: Tasa, plazo y exenciones",
+   "categoria": 1
+  },
+  {
+   "id": 7623,
+   "date": "2026-06-23",
+   "slug": "descuentos-por-pronto-pago-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/descuentos-por-pronto-pago-dgii/",
+   "titulo": "Descuentos por pronto pago DGII: ¿Cómo reducir recargos con la Ley 30-26?",
+   "categoria": 1
+  },
+  {
+   "id": 3313,
+   "date": "2026-06-19",
+   "slug": "amnistia-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/amnistia-fiscal/",
+   "titulo": "¿Cómo acogerse a la amnistía fiscal de la Ley 30-26? Todo lo que necesita saber",
+   "categoria": 1
+  },
+  {
+   "id": 7601,
+   "date": "2026-06-19",
+   "slug": "reforma-al-codigo-tributario-ley-30-26",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/reforma-al-codigo-tributario-ley-30-26/",
+   "titulo": "Ley 30-26: ¿Qué cambia con la reforma al Código Tributario en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 7592,
+   "date": "2026-06-18",
+   "slug": "contribucion-de-residuos-solidos-ley-98-25-analisis-juridico",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/contribucion-de-residuos-solidos-ley-98-25-analisis-juridico/",
+   "titulo": "Contribución de residuos sólidos Ley 98-25: Análisis jurídico, naturaleza tributaria y vías procesales del Código Tributario",
+   "categoria": 1
+  },
+  {
+   "id": 7579,
+   "date": "2026-06-17",
+   "slug": "consulta-vinculante-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/consulta-vinculante-dgii/",
+   "titulo": "Consulta vinculante a la DGII: Cómo presentarla, plantilla y errores que pueden dejarla sin efecto",
+   "categoria": 1
+  },
+  {
+   "id": 3015,
+   "date": "2026-06-16",
+   "slug": "validar-ncf-o-e-ncf-en-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/validar-ncf-o-e-ncf-en-la-dgii/",
+   "titulo": "¿Cómo validar NCF o e-CF en la DGII? Guía 2026",
+   "categoria": 1
+  },
+  {
+   "id": 7566,
+   "date": "2026-06-16",
+   "slug": "codigo-de-trabajo-dominicano-guia-para-contadores",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/codigo-de-trabajo-dominicano-guia-para-contadores/",
+   "titulo": "Código de Trabajo Dominicano: Guía práctica para contadores",
+   "categoria": 31
+  },
+  {
+   "id": 7544,
+   "date": "2026-06-15",
+   "slug": "como-calcular-la-contribucion-de-residuos-solidos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-calcular-la-contribucion-de-residuos-solidos/",
+   "titulo": "Cómo calcular la contribución de residuos sólidos Ley 98-25 paso a paso",
+   "categoria": 1
+  },
+  {
+   "id": 5746,
+   "date": "2026-06-10",
+   "slug": "ley-98-25-aumento-en-la-contribucion-de-residuos-solidos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ley-98-25-aumento-en-la-contribucion-de-residuos-solidos/",
+   "titulo": "Nueva Ley 98-25: Aumento en la contribución de residuos sólidos en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 4136,
+   "date": "2026-06-09",
+   "slug": "que-es-la-cesantia-laboral",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/que-es-la-cesantia-laboral/",
+   "titulo": "¿Qué es la cesantía laboral y cómo se calcula en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 4083,
+   "date": "2026-06-09",
+   "slug": "como-se-calcula-la-bonificacion",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/como-se-calcula-la-bonificacion/",
+   "titulo": "¿Cómo se calcula la bonificación laboral en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 7512,
+   "date": "2026-06-09",
+   "slug": "como-revisar-los-formatos-606-y-607-antes-de-presentarlos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-revisar-los-formatos-606-y-607-antes-de-presentarlos/",
+   "titulo": "¿Cómo revisar los formatos 606 y 607 antes de presentarlos?",
+   "categoria": 1
+  },
+  {
+   "id": 7510,
+   "date": "2026-06-05",
+   "slug": "como-ver-el-estado-financiero-de-un-cliente-con-ia-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/como-ver-el-estado-financiero-de-un-cliente-con-ia-en-republica-dominicana/",
+   "titulo": "¿Cómo ver el estado financiero de un cliente con IA en República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 7509,
+   "date": "2026-06-04",
+   "slug": "como-consultar-la-contabilidad-de-tus-clientes-con-ia",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/como-consultar-la-contabilidad-de-tus-clientes-con-ia/",
+   "titulo": "¿Cómo consultar la contabilidad de tus clientes con IA en República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 7468,
+   "date": "2026-06-04",
+   "slug": "formulario-fi-gere-003-reembolso-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formulario-fi-gere-003-reembolso-isr/",
+   "titulo": "¿Cómo completar el formulario FI-GERE-003 sin errores?",
+   "categoria": 1
+  },
+  {
+   "id": 7511,
+   "date": "2026-06-03",
+   "slug": "ia-conectada-al-software-contable",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/ia-conectada-al-software-contable/",
+   "titulo": "IA conectada al software contable en República Dominicana: ¿Qué cambia para tu despacho?",
+   "categoria": 19
+  },
+  {
+   "id": 7469,
+   "date": "2026-06-03",
+   "slug": "cuanto-tarda-la-dgii-en-devolver-el-saldo-a-favor-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuanto-tarda-la-dgii-en-devolver-el-saldo-a-favor-del-isr/",
+   "titulo": "¿Cuánto tarda la DGII en devolver el saldo a favor del ISR?",
+   "categoria": 1
+  },
+  {
+   "id": 7461,
+   "date": "2026-06-02",
+   "slug": "reembolso-del-isr-por-transferencia-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/reembolso-del-isr-por-transferencia-dgii/",
+   "titulo": "¿Cómo recibir el reembolso del ISR por transferencia en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 3852,
+   "date": "2026-06-01",
+   "slug": "obligaciones-fiscales-en-junio",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-fiscales-en-junio/",
+   "titulo": "Obligaciones fiscales en junio de 2026 en República Dominicana: anticipo ISR, ITBIS y formatos 606-609",
+   "categoria": 1
+  },
+  {
+   "id": 3122,
+   "date": "2026-05-29",
+   "slug": "que-son-las-obligaciones-tributarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-son-las-obligaciones-tributarias/",
+   "titulo": "Obligaciones tributarias en República Dominicana: qué son y cómo cumplirlas ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 7454,
+   "date": "2026-05-27",
+   "slug": "saldo-a-favor-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/saldo-a-favor-del-isr/",
+   "titulo": "Saldo a favor del ISR en República Dominicana: ¿Cómo solicitar la devolución ante la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 4024,
+   "date": "2026-05-27",
+   "slug": "prestaciones-laborales-por-renuncia",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/prestaciones-laborales-por-renuncia/",
+   "titulo": "¿Cómo se realiza el cálculo de prestaciones laborales por renuncia en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 4254,
+   "date": "2026-05-26",
+   "slug": "paso-a-paso-calculo-de-vacaciones",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/paso-a-paso-calculo-de-vacaciones/",
+   "titulo": "¿Cómo se hace el cálculo de vacaciones en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 5941,
+   "date": "2026-05-26",
+   "slug": "salario-minimo-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/salario-minimo-en-republica-dominicana/",
+   "titulo": "¿Cuál es el sueldo mínimo en República Dominicana en 2026?",
+   "categoria": 31
+  },
+  {
+   "id": 7361,
+   "date": "2026-05-25",
+   "slug": "captura-automatica-de-facturas-con-ia-como-dejar-de-digitar",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/captura-automatica-de-facturas-con-ia-como-dejar-de-digitar/",
+   "titulo": "Captura automática de facturas con IA: ¿Cómo dejar de digitar?",
+   "categoria": 1
+  },
+  {
+   "id": 7386,
+   "date": "2026-05-21",
+   "slug": "campo-17-del-formato-606",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/campo-17-del-formato-606/",
+   "titulo": "¿Cómo reportar las retenciones de ISR en el campo 17 del formato 606?",
+   "categoria": 1
+  },
+  {
+   "id": 7362,
+   "date": "2026-05-20",
+   "slug": "ia-y-la-facturacion-electronica-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ia-y-la-facturacion-electronica-en-republica-dominicana/",
+   "titulo": "IA y la facturación electrónica en República Dominicana: Cómo el contador moderno puede optimizar el e-CF",
+   "categoria": 1
+  },
+  {
+   "id": 7369,
+   "date": "2026-05-20",
+   "slug": "asesoria-contable-para-colmados",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/asesoria-contable-para-colmados/",
+   "titulo": "¿Cómo dar asesoría contable a un colmados en República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 7355,
+   "date": "2026-05-19",
+   "slug": "errores-al-emitir-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/errores-al-emitir-e-cf/",
+   "titulo": "¿Cuáles son los errores más frecuentes al emitir e-CF y cómo corregirlos?",
+   "categoria": 1
+  },
+  {
+   "id": 7382,
+   "date": "2026-05-19",
+   "slug": "como-corregir-el-formato-606",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-corregir-el-formato-606/",
+   "titulo": "¿Cómo corregir el formato 606 ya enviado a la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7360,
+   "date": "2026-05-18",
+   "slug": "excel-vs-software-contable-con-ia",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/excel-vs-software-contable-con-ia/",
+   "titulo": "Excel vs software contable con IA: ¿Qué conviene a un contador República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 7379,
+   "date": "2026-05-18",
+   "slug": "como-automatizar-el-reporte-606-con-ia",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-automatizar-el-reporte-606-con-ia/",
+   "titulo": "¿Cómo automatizar el reporte 606 ante la DGII con un software contable con IA?",
+   "categoria": 1
+  },
+  {
+   "id": 7329,
+   "date": "2026-05-14",
+   "slug": "dia-del-contador-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/dia-del-contador-en-republica-dominicana/",
+   "titulo": "Día del Contador en República Dominicana 2026: Historia, profesión e IA",
+   "categoria": 19
+  },
+  {
+   "id": 7337,
+   "date": "2026-05-13",
+   "slug": "inteligencia-artificial-para-contadores",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/inteligencia-artificial-para-contadores/",
+   "titulo": "Inteligencia artificial para contadores en República Dominicana: ¿Cómo usarla en la práctica?",
+   "categoria": 19
+  },
+  {
+   "id": 7338,
+   "date": "2026-05-13",
+   "slug": "validar-los-reportes-606-y-607-con-ia-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/validar-los-reportes-606-y-607-con-ia-dgii/",
+   "titulo": "¿Cómo validar los reportes 606 y 607 con IA antes de enviarlo a la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 7342,
+   "date": "2026-05-12",
+   "slug": "vias-para-emitir-el-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/vias-para-emitir-el-e-cf/",
+   "titulo": "Las 3 vías para emitir el e-CF según el artículo 12 de la Ley 32-23: ¿Cuál elegir antes de certificarte?",
+   "categoria": 1
+  },
+  {
+   "id": 7339,
+   "date": "2026-05-12",
+   "slug": "gestionar-clientes-en-despachos-contables",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/gestionar-clientes-en-despachos-contables/",
+   "titulo": "Cómo gestionar 30 clientes contables sin perder el control: Guía 2026 para despachos contables",
+   "categoria": 19
+  },
+  {
+   "id": 7212,
+   "date": "2026-05-11",
+   "slug": "implementar-el-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/implementar-el-e-cf/",
+   "titulo": "¿Qué pasa si tu cliente no implementa el e-CF? Sanciones, prórroga y pasos para regularizarse",
+   "categoria": 1
+  },
+  {
+   "id": 7270,
+   "date": "2026-05-07",
+   "slug": "dgii-prorrogo-el-e-cf-para-pequenos-micros-y-no-clasificados",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-prorrogo-el-e-cf-para-pequenos-micros-y-no-clasificados/",
+   "titulo": "La DGII prorrogó el e-CF para pequeños, micros y no clasificados: ¿Qué significa y qué debes hacer ahora?",
+   "categoria": 1
+  },
+  {
+   "id": 7032,
+   "date": "2026-05-07",
+   "slug": "incentivos-fiscales-por-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/incentivos-fiscales-por-facturacion-electronica/",
+   "titulo": "¿Qué son los incentivos fiscales por facturación electrónica y cómo aprovecharlos en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 2747,
+   "date": "2026-05-06",
+   "slug": "plazos-y-prorroga-para-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/plazos-y-prorroga-para-facturacion-electronica/",
+   "titulo": "Plazos y prórroga para facturación electrónica en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 7214,
+   "date": "2026-04-30",
+   "slug": "conciliar-e-cf-declaracion-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/conciliar-e-cf-declaracion-itbis/",
+   "titulo": "¿Cómo conciliar e-CF emitidos con tu declaración de ITBIS?: guía práctica para el contador",
+   "categoria": 1
+  },
+  {
+   "id": 3801,
+   "date": "2026-04-29",
+   "slug": "obligaciones-tributarias-en-mayo",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-mayo/",
+   "titulo": "Obligaciones tributarias en mayo de 2026: Facturación electrónica, retenciones, ITBIS, declaraciones informativas, y más",
+   "categoria": 1
+  },
+  {
+   "id": 7164,
+   "date": "2026-04-28",
+   "slug": "preguntas-frecuentes-sobre-el-comprobante-fiscal-electronico",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/preguntas-frecuentes-sobre-el-comprobante-fiscal-electronico/",
+   "titulo": "Facturador gratuito vs. Software: 11 Preguntas frecuentes sobre el comprobante fiscal electrónico",
+   "categoria": 1
+  },
+  {
+   "id": 7139,
+   "date": "2026-04-23",
+   "slug": "asi-funciona-la-rectificativa-dgii-paso-a-paso",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/asi-funciona-la-rectificativa-dgii-paso-a-paso/",
+   "titulo": "¿Error en tu declaración? Así funciona la rectificativa DGII paso a paso",
+   "categoria": 1
+  },
+  {
+   "id": 7119,
+   "date": "2026-04-21",
+   "slug": "multiplicadores-ajustes-cierre-fiscal-de-marzo",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/multiplicadores-ajustes-cierre-fiscal-de-marzo/",
+   "titulo": "Multiplicadores y ajustes para el cierre fiscal de marzo 2026: todo lo que necesitas para el IR-2",
+   "categoria": 1
+  },
+  {
+   "id": 7117,
+   "date": "2026-04-20",
+   "slug": "beneficiarios-finales-en-el-ir-2-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/beneficiarios-finales-en-el-ir-2-dgii/",
+   "titulo": "Beneficiarios finales en el IR-2: qué son, quiénes deben reportarlos y cómo hacerlo ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 7034,
+   "date": "2026-04-17",
+   "slug": "utilidad-contable-y-renta-neta-imponible",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/utilidad-contable-y-renta-neta-imponible/",
+   "titulo": "Utilidad contable y Renta Neta Imponible (RNI): la diferencia que define el IR-2",
+   "categoria": 19
+  },
+  {
+   "id": 7033,
+   "date": "2026-04-16",
+   "slug": "bonificacion-legal-calculo-y-contabilizacion",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/bonificacion-legal-calculo-y-contabilizacion/",
+   "titulo": "Bonificación legal en República Dominicana: cálculo, contabilización e impacto fiscal",
+   "categoria": 31
+  },
+  {
+   "id": 7031,
+   "date": "2026-04-16",
+   "slug": "manejar-una-contingencia-en-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/manejar-una-contingencia-en-la-facturacion-electronica/",
+   "titulo": "¿Cómo manejar una contingencia en la facturación electrónica en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 7036,
+   "date": "2026-04-14",
+   "slug": "suspension-del-cobro-de-residuos-solidos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/suspension-del-cobro-de-residuos-solidos/",
+   "titulo": "Suspensión del cobro de residuos sólidos Ley 98-25: qué se sabe y qué deben hacer tus clientes",
+   "categoria": 1
+  },
+  {
+   "id": 3889,
+   "date": "2026-04-10",
+   "slug": "facturacion-electronica-para-micro-y-pequenas-empresas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/facturacion-electronica-para-micro-y-pequenas-empresas/",
+   "titulo": "Facturación electrónica para micro y pequeñas empresas: Fecha límite es el 15 de mayo de 2026",
+   "categoria": 1
+  },
+  {
+   "id": 6976,
+   "date": "2026-04-10",
+   "slug": "clasificacion-dgii-empresas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/clasificacion-dgii-empresas/",
+   "titulo": "Clasificación DGII: Herramienta para saber el tamaño de tu cliente y su fecha límite para emitir e-CF",
+   "categoria": 1
+  },
+  {
+   "id": 6846,
+   "date": "2026-04-06",
+   "slug": "numero-de-comprobante-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/numero-de-comprobante-fiscal/",
+   "titulo": "¿Qué es el Número de Comprobante Fiscal y cómo usarlo en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 3725,
+   "date": "2026-03-31",
+   "slug": "obligaciones-tributarias-en-abril",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-abril/",
+   "titulo": "Obligaciones tributarias de abril: ¡Se acerca la fecha límite para presentar el IR-2!",
+   "categoria": 1
+  },
+  {
+   "id": 5006,
+   "date": "2026-03-30",
+   "slug": "factura-electronica-sin-certificado-digital-vigente",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/factura-electronica-sin-certificado-digital-vigente/",
+   "titulo": "¿Qué pasa si emito una factura electrónica sin certificado digital vigente?: El error que puede salirte muy caro",
+   "categoria": 1
+  },
+  {
+   "id": 6700,
+   "date": "2026-03-27",
+   "slug": "cuotas-ipi",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuotas-ipi/",
+   "titulo": "Cuotas IPI 2026: Calendario de pagos, cálculo y exenciones del Impuesto al Patrimonio Inmobiliario",
+   "categoria": 1
+  },
+  {
+   "id": 3951,
+   "date": "2026-03-26",
+   "slug": "isc-de-cigarrillos-y-bebidas-alcoholicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/isc-de-cigarrillos-y-bebidas-alcoholicas/",
+   "titulo": "ISC de cigarrillos y bebidas alcohólicas: montos indexados aplicables entre abril y junio de 2026",
+   "categoria": 1
+  },
+  {
+   "id": 6055,
+   "date": "2026-03-25",
+   "slug": "exencion-del-ipi-y-vivienda-de-bajo-costo-que-cambio-en-2026-segun-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exencion-del-ipi-y-vivienda-de-bajo-costo-que-cambio-en-2026-segun-la-dgii/",
+   "titulo": "Exención del IPI y vivienda de bajo costo: ¿Qué cambió en 2026 según la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 6616,
+   "date": "2026-03-19",
+   "slug": "proveedor-de-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/proveedor-de-facturacion-electronica/",
+   "titulo": "¿Cómo elegir un proveedor de facturación electrónica en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 6605,
+   "date": "2026-03-18",
+   "slug": "automatizar-la-contabilizacion-de-facturas",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/automatizar-la-contabilizacion-de-facturas/",
+   "titulo": "¿Cómo automatizar la contabilización de facturas e-CF en República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 6598,
+   "date": "2026-03-16",
+   "slug": "deducciones-en-el-ir-1",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/deducciones-en-el-ir-1/",
+   "titulo": "Deducciones en el IR-1: Guía para aprovecharlas al máximo en la declaración de personas físicas",
+   "categoria": 1
+  },
+  {
+   "id": 6591,
+   "date": "2026-03-12",
+   "slug": "software-para-emitir-factura-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/software-para-emitir-factura-electronica/",
+   "titulo": "¿Cuál es el mejor software para emitir factura electrónica si gestionas múltiples clientes ante la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 2887,
+   "date": "2026-03-12",
+   "slug": "generalidades-de-los-comprobantes-fiscales-y-los-ncf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/generalidades-de-los-comprobantes-fiscales-y-los-ncf/",
+   "titulo": "Errores en la gestión de comprobantes fiscales electrónicos que exponen a tus clientes a sanciones de la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3841,
+   "date": "2026-03-11",
+   "slug": "como-verificar-e-cf-y-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-verificar-e-cf-y-la-facturacion-electronica/",
+   "titulo": "¿Cómo verificar e-CF de tus clientes antes de que la DGII detecte el problema?",
+   "categoria": 1
+  },
+  {
+   "id": 6509,
+   "date": "2026-03-10",
+   "slug": "gestion-del-flujo-de-caja",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/gestion-del-flujo-de-caja/",
+   "titulo": "Gestión del flujo de caja: ¿Cuáles son las estrategias esenciales para el contador público en República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 6476,
+   "date": "2026-03-09",
+   "slug": "profesion-contable-liderazgo-y-oportunidades",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/profesion-contable-liderazgo-y-oportunidades/",
+   "titulo": "Profesión contable: Liderazgo y oportunidades de crecimiento en República Dominicana",
+   "categoria": 19
+  },
+  {
+   "id": 4636,
+   "date": "2026-03-05",
+   "slug": "como-empezar-con-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-empezar-con-la-facturacion-electronica/",
+   "titulo": "¿Cómo empezar con la facturación electrónica en República Dominicana? Guía paso a paso (Ley 32-23)",
+   "categoria": 1
+  },
+  {
+   "id": 3666,
+   "date": "2026-03-04",
+   "slug": "declaracion-jurada-anual-ir-1",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/declaracion-jurada-anual-ir-1/",
+   "titulo": "¿Cómo presentar la declaración jurada anual del IR-1 en la OFV?",
+   "categoria": 1
+  },
+  {
+   "id": 3202,
+   "date": "2026-03-03",
+   "slug": "sanciones-por-incumplimiento-en-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/sanciones-por-incumplimiento-en-la-facturacion-electronica/",
+   "titulo": "Sanciones por incumplimiento en la facturación electrónica: Estas son las categorías y tipos de infracciones",
+   "categoria": 1
+  },
+  {
+   "id": 3634,
+   "date": "2026-03-02",
+   "slug": "obligaciones-tributarias-en-marzo",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-marzo/",
+   "titulo": "Obligaciones tributarias en marzo de 2026: No olvides declarar el IR-1 antes de la fecha límite",
+   "categoria": 1
+  },
+  {
+   "id": 6364,
+   "date": "2026-02-26",
+   "slug": "centros-de-costos",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/centros-de-costos/",
+   "titulo": "¿Cómo transformar la rentabilidad de tus clientes con centros de costos?",
+   "categoria": 20
+  },
+  {
+   "id": 4354,
+   "date": "2026-02-26",
+   "slug": "como-llenar-el-formulario-del-rst",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-llenar-el-formulario-del-rst/",
+   "titulo": "¿Cómo llenar el formulario del RST basado en ingresos para personas físicas (RS1)?",
+   "categoria": 1
+  },
+  {
+   "id": 6349,
+   "date": "2026-02-25",
+   "slug": "contingencia-en-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/contingencia-en-facturacion-electronica/",
+   "titulo": "¿Cómo funciona la Contingencia en facturación electrónica?: el protocolo que todo contador debe dominar",
+   "categoria": 1
+  },
+  {
+   "id": 2868,
+   "date": "2026-02-23",
+   "slug": "desglosando-los-puntos-clave-del-formato-609",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/desglosando-los-puntos-clave-del-formato-609/",
+   "titulo": "¿Realizas pagos al extranjero? Asegúrate de presentar correctamente el Formato 609",
+   "categoria": 1
+  },
+  {
+   "id": 6305,
+   "date": "2026-02-20",
+   "slug": "informe-de-auditoria",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/informe-de-auditoria/",
+   "titulo": "¿Cómo hacer un informe de auditoría en República Dominicana?: Estructura, ejemplo y plantilla",
+   "categoria": 19
+  },
+  {
+   "id": 2830,
+   "date": "2026-02-18",
+   "slug": "formato-607",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formato-607/",
+   "titulo": "Formato 607 de ventas bienes y servicios: ¿En qué consiste y para qué sirve?",
+   "categoria": 1
+  },
+  {
+   "id": 2852,
+   "date": "2026-02-16",
+   "slug": "formato-608",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formato-608/",
+   "titulo": "Formato 608: ¿Qué datos se deben enviar a través de este?",
+   "categoria": 1
+  },
+  {
+   "id": 3861,
+   "date": "2026-02-16",
+   "slug": "diferencias-entre-el-rst-y-el-regimen-ordinario",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/diferencias-entre-el-rst-y-el-regimen-ordinario/",
+   "titulo": "Diferencias entre el RST y el régimen ordinario en República Dominicana: Decide informado y evita errores",
+   "categoria": 1
+  },
+  {
+   "id": 6204,
+   "date": "2026-02-10",
+   "slug": "calendario-de-pagos-a-la-tss",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/calendario-de-pagos-a-la-tss/",
+   "titulo": "¿Cuáles son las fechas clave del calendario de pagos a la TSS?:  Evita recargos en el 2026",
+   "categoria": 31
+  },
+  {
+   "id": 3545,
+   "date": "2026-02-09",
+   "slug": "deduccion-gastos-educativos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/deduccion-gastos-educativos/",
+   "titulo": "Deducción de gastos educativos: ¿Cuáles son los requisitos de la Ley 179-09?",
+   "categoria": 1
+  },
+  {
+   "id": 6156,
+   "date": "2026-02-05",
+   "slug": "acogerse-o-permanecer-en-el-rst-basado-en-compras-o-ingresos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/acogerse-o-permanecer-en-el-rst-basado-en-compras-o-ingresos/",
+   "titulo": "¿Cuál es el valor máximo para acogerse o permanecer en el RST basado en compras o ingresos en el 2026?",
+   "categoria": 1
+  },
+  {
+   "id": 6136,
+   "date": "2026-02-04",
+   "slug": "papeles-de-trabajo-de-auditoria",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/papeles-de-trabajo-de-auditoria/",
+   "titulo": "Guía definitiva de papeles de trabajo de auditoría: ¿Qué son y cómo elaborarlos?",
+   "categoria": 19
+  },
+  {
+   "id": 4473,
+   "date": "2026-02-03",
+   "slug": "certificado-digital-para-facturacion-electronica-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/certificado-digital-para-facturacion-electronica-en-republica-dominicana/",
+   "titulo": "¿Qué es y cómo funciona el certificado digital para facturación electrónica en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 4733,
+   "date": "2026-02-03",
+   "slug": "proveedores-autorizados-de-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/proveedores-autorizados-de-facturacion-electronica/",
+   "titulo": "Proveedores autorizados de facturación electrónica en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 6151,
+   "date": "2026-02-03",
+   "slug": "topes-cotizables-para-seguridad-social",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/topes-cotizables-para-seguridad-social/",
+   "titulo": "Nuevos topes cotizables para seguridad social en 2026: ¡Conoce las actualizaciones aquí!",
+   "categoria": 31
+  },
+  {
+   "id": 3574,
+   "date": "2026-02-02",
+   "slug": "obligaciones-tributarias-en-febrero",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-febrero/",
+   "titulo": "Obligaciones tributarias en febrero 2026: todo lo que debes saber sobre estos vencimientos",
+   "categoria": 1
+  },
+  {
+   "id": 6168,
+   "date": "2026-01-30",
+   "slug": "exencion-contributiva-del-rst",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exencion-contributiva-del-rst/",
+   "titulo": "Aviso 03-26 : ¿Qué aclaró la DGII sobre la exención contributiva del RST en la declaración del 2025?",
+   "categoria": 1
+  },
+  {
+   "id": 6035,
+   "date": "2026-01-29",
+   "slug": "requisitos-para-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/requisitos-para-la-facturacion-electronica/",
+   "titulo": "¿Estás listo para el e-CF? Revisa los requisitos para la facturación electrónica aquí",
+   "categoria": 1
+  },
+  {
+   "id": 2798,
+   "date": "2026-01-27",
+   "slug": "formato-606-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formato-606-de-la-dgii/",
+   "titulo": "¿Qué es y qué se reporta en el formato 606 de la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 3003,
+   "date": "2026-01-22",
+   "slug": "puntos-clave-sobre-retencion-de-isr-a-asalariados",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/puntos-clave-sobre-retencion-de-isr-a-asalariados/",
+   "titulo": "Retención de ISR a asalariados: ¿Cuándo practicarla y sobre qué tipo de ingresos?",
+   "categoria": 1
+  },
+  {
+   "id": 6010,
+   "date": "2026-01-21",
+   "slug": "mejor-momento-para-la-migracion-de-software-contable",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/mejor-momento-para-la-migracion-de-software-contable/",
+   "titulo": "¿Cuál es el mejor momento para la migración de software contable en República Dominicana?",
+   "categoria": 19
+  },
+  {
+   "id": 3306,
+   "date": "2026-01-20",
+   "slug": "renovacion-del-marbete",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/renovacion-del-marbete/",
+   "titulo": "31 de enero: Fecha límite para la renovación del marbete 2025-2026",
+   "categoria": 1
+  },
+  {
+   "id": 2766,
+   "date": "2026-01-19",
+   "slug": "impuesto-sobre-activos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-sobre-activos/",
+   "titulo": "¿Qué es el impuesto sobre activos? : Definición, sujetos obligados, base gravable, tasa y método de cálculo",
+   "categoria": 1
+  },
+  {
+   "id": 5984,
+   "date": "2026-01-16",
+   "slug": "indicadores-tributarios-para-el-2026",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/indicadores-tributarios-para-el-2026/",
+   "titulo": "Principales indicadores tributarios para el 2026: Ajustes por inflación, tasas y exenciones",
+   "categoria": 1
+  },
+  {
+   "id": 5973,
+   "date": "2026-01-15",
+   "slug": "dgii-publico-multiplicadores-y-ajustes-para-el-cierre-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-publico-multiplicadores-y-ajustes-para-el-cierre-fiscal/",
+   "titulo": "DGII publicó los multiplicadores y ajustes para el cierre fiscal 2025 y ejercicio 2026: ¿Qué establece la nueva resolución?",
+   "categoria": 1
+  },
+  {
+   "id": 3102,
+   "date": "2026-01-15",
+   "slug": "lo-esencial-del-impuesto-al-patrimonio-inmobiliario-ipi",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/lo-esencial-del-impuesto-al-patrimonio-inmobiliario-ipi/",
+   "titulo": "Impuesto al patrimonio inmobiliario —IPI—: Responsables, tarifas, bienes exentos y plazos de pago",
+   "categoria": 1
+  },
+  {
+   "id": 5524,
+   "date": "2026-01-13",
+   "slug": "importar-saldos-iniciales-contables",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/importar-saldos-iniciales-contables/",
+   "titulo": "¿Datos duplicados o incorrectos? Evítalos al importar tus saldos iniciales contables desde Excel",
+   "categoria": 19
+  },
+  {
+   "id": 5316,
+   "date": "2026-01-09",
+   "slug": "como-migrar-de-software-contable-sin-perder-datos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/como-migrar-de-software-contable-sin-perder-datos/",
+   "titulo": "¿Migrar de software contable sin perder datos? Lleva tus saldos iniciales y catálogo de cuentas fácilmente",
+   "categoria": 19
+  },
+  {
+   "id": 3375,
+   "date": "2026-01-08",
+   "slug": "pasos-para-renovar-el-marbete",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pasos-para-renovar-el-marbete/",
+   "titulo": "¿Cuáles son los pasos para renovar el marbete en línea y tener un proceso exitoso?",
+   "categoria": 1
+  },
+  {
+   "id": 3483,
+   "date": "2026-01-06",
+   "slug": "obligaciones-tributarias-en-enero",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-enero/",
+   "titulo": "Obligaciones tributarias en enero: lo que debes saber para iniciar 2026 sin contratiempos",
+   "categoria": 1
+  },
+  {
+   "id": 3298,
+   "date": "2026-01-05",
+   "slug": "que-es-el-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-el-isr/",
+   "titulo": "¿Qué es el impuesto sobre la renta -ISR-?: tasas, plazos, obligados y más",
+   "categoria": 1
+  },
+  {
+   "id": 3542,
+   "date": "2026-01-02",
+   "slug": "migracion-de-software-contable",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/migracion-de-software-contable/",
+   "titulo": "Migración de software contable: ¿Qué aspectos fiscales debes tener en cuenta?",
+   "categoria": 1
+  },
+  {
+   "id": 5424,
+   "date": "2025-12-29",
+   "slug": "emision-exclusiva-de-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/emision-exclusiva-de-e-cf/",
+   "titulo": "Emisión exclusiva de e-CF: DGII advierte sobre vencimiento de secuencias de comprobantes tipo B",
+   "categoria": 1
+  },
+  {
+   "id": 3552,
+   "date": "2025-12-26",
+   "slug": "migracion-de-software",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/migracion-de-software/",
+   "titulo": "Migración de software contable: ¿cómo evitar errores y garantizar el éxito?",
+   "categoria": 19
+  },
+  {
+   "id": 5545,
+   "date": "2025-12-26",
+   "slug": "fechas-de-cierre-contable-y-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/fechas-de-cierre-contable-y-fiscal/",
+   "titulo": "¿Cuáles son las fechas de cierre contable y fiscal para personas físicas y jurídicas en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 5689,
+   "date": "2025-12-22",
+   "slug": "ajustes-fiscales-positivos-y-negativos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ajustes-fiscales-positivos-y-negativos/",
+   "titulo": "¿Cómo afectan los ajustes fiscales positivos y negativos al ISR en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 5017,
+   "date": "2025-12-19",
+   "slug": "indicadores-financieros-para-el-cierre-contable",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/indicadores-financieros-para-el-cierre-contable/",
+   "titulo": "Análisis de indicadores financieros para el cierre contable en República Dominicana",
+   "categoria": 20
+  },
+  {
+   "id": 5650,
+   "date": "2025-12-19",
+   "slug": "documentos-para-presentar-la-declaracion-ir-2",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/documentos-para-presentar-la-declaracion-ir-2/",
+   "titulo": "¿Qué documentos y soportes contables son necesarios para presentar la Declaración IR-2 para el cierre fiscal?",
+   "categoria": 1
+  },
+  {
+   "id": 3547,
+   "date": "2025-12-18",
+   "slug": "factura-electronica-apocrifa",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/factura-electronica-apocrifa/",
+   "titulo": "¿Cómo detectar una factura electrónica apócrifa en la contabilidad? Evita sanciones con la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 2761,
+   "date": "2025-12-17",
+   "slug": "modelos-de-operacion-para-emision-de-factura-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/modelos-de-operacion-para-emision-de-factura-electronica/",
+   "titulo": "Emisión de factura electrónica o del e-CF: ¿Cuáles son los modelos de operación?",
+   "categoria": 1
+  },
+  {
+   "id": 5660,
+   "date": "2025-12-16",
+   "slug": "pagar-la-bonificacion-legal-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/pagar-la-bonificacion-legal-en-republica-dominicana/",
+   "titulo": "¿Se debe pagar la bonificación legal anual si la empresa tuvo pérdidas?",
+   "categoria": 31
+  },
+  {
+   "id": 5606,
+   "date": "2025-12-11",
+   "slug": "como-preparar-los-estados-financieros-para-el-cierre",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/como-preparar-los-estados-financieros-para-el-cierre/",
+   "titulo": "¿Qué partidas revisar en el cierre contable y fiscal para preparar los estados financieros?",
+   "categoria": 19
+  },
+  {
+   "id": 5666,
+   "date": "2025-12-10",
+   "slug": "listado-de-los-sujetos-obligados-no-financieros",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/listado-de-los-sujetos-obligados-no-financieros/",
+   "titulo": "¿Está bajo supervisión de la DGII? Listado de los sujetos obligados no financieros de la Ley 155-17",
+   "categoria": 1
+  },
+  {
+   "id": 3160,
+   "date": "2025-12-10",
+   "slug": "estos-son-los-tipos-de-comprobantes-fiscales-especiales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/estos-son-los-tipos-de-comprobantes-fiscales-especiales/",
+   "titulo": "¿Sabes qué comprobantes fiscales especiales debes usar para cada tipo de operación con tus clientes?",
+   "categoria": 1
+  },
+  {
+   "id": 3676,
+   "date": "2025-12-10",
+   "slug": "ingreso-y-utilidad-diferencia",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/ingreso-y-utilidad-diferencia/",
+   "titulo": "¿Cuál es la diferencia entre ingreso y utilidad? Guía  para la gestión contable y fiscal",
+   "categoria": 19
+  },
+  {
+   "id": 5594,
+   "date": "2025-12-09",
+   "slug": "indexacion-salarial-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/indexacion-salarial-en-republica-dominicana/",
+   "titulo": "Indexación salarial en República Dominicana: ¿Qué es y cómo afecta a tus clientes?",
+   "categoria": 1
+  },
+  {
+   "id": 3501,
+   "date": "2025-12-09",
+   "slug": "sociedades-comerciales",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/sociedades-comerciales/",
+   "titulo": "¿SRL, SAS o EIRL? Conoce los tipos de sociedades comerciales en República Dominicana",
+   "categoria": 19
+  },
+  {
+   "id": 5583,
+   "date": "2025-12-08",
+   "slug": "derecho-al-doble-sueldo-al-renunciar-voluntariamente",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/derecho-al-doble-sueldo-al-renunciar-voluntariamente/",
+   "titulo": "¿Tiene un empleado derecho al doble sueldo al renunciar voluntariamente?",
+   "categoria": 31
+  },
+  {
+   "id": 3386,
+   "date": "2025-12-05",
+   "slug": "obligaciones-tributarias-en-diciembre",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-diciembre/",
+   "titulo": "Obligaciones tributarias en diciembre: cierra 2025 al día con la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3176,
+   "date": "2025-12-04",
+   "slug": "vigencia-de-las-secuencias-de-los-comprobantes-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/vigencia-de-las-secuencias-de-los-comprobantes-fiscales/",
+   "titulo": "Evita sanciones de la DGII controlando la vigencia de las secuencias de los comprobantes fiscales (NCF/e-NCF)",
+   "categoria": 1
+  },
+  {
+   "id": 3654,
+   "date": "2025-12-03",
+   "slug": "que-son-los-regimenes-especiales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-son-los-regimenes-especiales/",
+   "titulo": "¿Estás pagando impuestos de más? Descubre qué son los regímenes especiales y cómo te benefician",
+   "categoria": 1
+  },
+  {
+   "id": 3622,
+   "date": "2025-12-02",
+   "slug": "que-es-una-declaracion-jurada",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-una-declaracion-jurada/",
+   "titulo": "¿Qué es una declaración jurada y por qué es importante para las personas físicas y jurídicas?",
+   "categoria": 1
+  },
+  {
+   "id": 5567,
+   "date": "2025-11-28",
+   "slug": "nuevo-limite-de-pago-en-efectivo-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/nuevo-limite-de-pago-en-efectivo-dgii/",
+   "titulo": "Nuevo límite de pago en efectivo en transacciones de alto valor en República Dominicana: Aviso DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3772,
+   "date": "2025-11-27",
+   "slug": "efectos-contables-del-credito-fiscal-por-adopcion-voluntaria-de-la-factura-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/efectos-contables-del-credito-fiscal-por-adopcion-voluntaria-de-la-factura-electronica/",
+   "titulo": "Crédito fiscal por adopción voluntaria de la factura electrónica: ¿Cómo se registra en la contabilidad?",
+   "categoria": 19
+  },
+  {
+   "id": 3437,
+   "date": "2025-11-26",
+   "slug": "contabilidad-tributaria",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/contabilidad-tributaria/",
+   "titulo": "¿Qué es la contabilidad tributaria? Guía para cumplir con la DGII y optimizar tus impuestos",
+   "categoria": 1
+  },
+  {
+   "id": 3411,
+   "date": "2025-11-26",
+   "slug": "registro-mercantil",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/registro-mercantil/",
+   "titulo": "¿Qué es el registro mercantil y para qué se emplea?",
+   "categoria": 19
+  },
+  {
+   "id": 5455,
+   "date": "2025-11-25",
+   "slug": "errores-en-la-numeracion-de-facturas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/errores-en-la-numeracion-de-facturas/",
+   "titulo": "5 Errores comunes en la numeración de facturas (NCF) en República Dominicana y cómo evitarlos",
+   "categoria": 1
+  },
+  {
+   "id": 3603,
+   "date": "2025-11-24",
+   "slug": "transicion-exitosa-a-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/transicion-exitosa-a-la-facturacion-electronica/",
+   "titulo": "¿Cómo hacer una transición exitosa a la facturación electrónica en República Dominicana? Claves para un proceso sin errores",
+   "categoria": 1
+  },
+  {
+   "id": 5411,
+   "date": "2025-11-20",
+   "slug": "que-es-una-factura-de-credito-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-una-factura-de-credito-fiscal/",
+   "titulo": "¿Qué es una factura de crédito fiscal?",
+   "categoria": 1
+  },
+  {
+   "id": 5364,
+   "date": "2025-11-19",
+   "slug": "cadena-de-valor-y-fuerzas-de-porter",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/cadena-de-valor-y-fuerzas-de-porter/",
+   "titulo": "Cadena de valor y 5 fuerzas de Porter: Cómo influyen en el análisis financiero del contador dominicano",
+   "categoria": 20
+  },
+  {
+   "id": 5404,
+   "date": "2025-11-14",
+   "slug": "facturacion-electronica-en-contrataciones-publicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/facturacion-electronica-en-contrataciones-publicas/",
+   "titulo": "Circular DGCP-DGII: Facturación electrónica en contrataciones públicas ¡Atención proveedores del Estado!",
+   "categoria": 1
+  },
+  {
+   "id": 2754,
+   "date": "2025-11-14",
+   "slug": "puntos-esenciales-sobre-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/puntos-esenciales-sobre-facturacion-electronica/",
+   "titulo": "5 puntos esenciales que necesitas saber sobre facturación electrónica",
+   "categoria": 1
+  },
+  {
+   "id": 3821,
+   "date": "2025-11-14",
+   "slug": "facturacion-electronica-obligatoria-para-grandes-contribuyentes-locales-y-medianos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/facturacion-electronica-obligatoria-para-grandes-contribuyentes-locales-y-medianos/",
+   "titulo": "Plazo final para la facturación electrónica obligatoria vence el 15 de noviembre de 2025 para Grandes Contribuyentes",
+   "categoria": 1
+  },
+  {
+   "id": 3366,
+   "date": "2025-11-13",
+   "slug": "hechos-economicos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/hechos-economicos/",
+   "titulo": "¿Registras todos los hechos económicos en contabilidad? Definición, clasificación y ejemplos comunes",
+   "categoria": 19
+  },
+  {
+   "id": 5298,
+   "date": "2025-11-12",
+   "slug": "diferencias-entre-facturacion-electronica-y-tradicional",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/diferencias-entre-facturacion-electronica-y-tradicional/",
+   "titulo": "¿Cuáles son las diferencias entre facturación electrónica y tradicional en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 3187,
+   "date": "2025-11-06",
+   "slug": "formatos-de-envio-de-datos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formatos-de-envio-de-datos/",
+   "titulo": "¿Qué son los formatos de envío de datos?: Obligados, fechas límite, automatización y más",
+   "categoria": 1
+  },
+  {
+   "id": 5284,
+   "date": "2025-11-05",
+   "slug": "territorialidad-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/territorialidad-del-isr/",
+   "titulo": "Aviso 22-25: DGII aclara criterio de territorialidad del ISR para residentes fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3270,
+   "date": "2025-11-05",
+   "slug": "reglamentacion-de-la-ley-de-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/reglamentacion-de-la-ley-de-facturacion-electronica/",
+   "titulo": "Esto debes saber sobre la reglamentación de la ley de facturación electrónica",
+   "categoria": 1
+  },
+  {
+   "id": 2822,
+   "date": "2025-11-04",
+   "slug": "solicitud-de-autorizacion-de-comprobantes-fiscales-ante-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/solicitud-de-autorizacion-de-comprobantes-fiscales-ante-dgii/",
+   "titulo": "Procesos para solicitar autorización de comprobantes fiscales y secuencia de NCF ante DGII",
+   "categoria": 1
+  },
+  {
+   "id": 5170,
+   "date": "2025-11-03",
+   "slug": "importancia-del-certificado-digital",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/importancia-del-certificado-digital/",
+   "titulo": "¿Conoces la importancia del certificado digital en RD? Resolvemos las preguntas frecuentes",
+   "categoria": 1
+  },
+  {
+   "id": 3318,
+   "date": "2025-10-30",
+   "slug": "obligaciones-tributarias-en-noviembre",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-tributarias-en-noviembre/",
+   "titulo": "Obligaciones tributarias en noviembre de 2025: ¡Asegura tu Marbete y mantente al día con la DGII!",
+   "categoria": 1
+  },
+  {
+   "id": 5178,
+   "date": "2025-10-29",
+   "slug": "facturar-en-multiples-monedas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/facturar-en-multiples-monedas/",
+   "titulo": "¿Cómo facturar en múltiples monedas y cumplir con las normas fiscales en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 5129,
+   "date": "2025-10-28",
+   "slug": "validez-de-la-firma-digital",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/validez-de-la-firma-digital/",
+   "titulo": "Validez de la firma digital en la facturación electrónica: ¿En qué se diferencia de la firma manuscrita?",
+   "categoria": 1
+  },
+  {
+   "id": 5143,
+   "date": "2025-10-27",
+   "slug": "bienes-exentos-del-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/bienes-exentos-del-itbis/",
+   "titulo": "Listado de bienes exentos del ITBIS en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 5112,
+   "date": "2025-10-23",
+   "slug": "pago-de-impuestos-con-tarjeta-de-credito",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pago-de-impuestos-con-tarjeta-de-credito/",
+   "titulo": "DGII anuncia pago de impuestos con tarjeta de crédito: ¿Cómo funciona?",
+   "categoria": 1
+  },
+  {
+   "id": 5135,
+   "date": "2025-10-22",
+   "slug": "irregularidades-en-facturacion",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/irregularidades-en-facturacion/",
+   "titulo": "Caso de cierre de 6 comercios en República Dominicana por irregularidades en facturación",
+   "categoria": 1
+  },
+  {
+   "id": 5153,
+   "date": "2025-10-21",
+   "slug": "retencion-de-itbis-en-pagos-electronicos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-de-itbis-en-pagos-electronicos/",
+   "titulo": "DGII abre discusión pública para modificar Norma de retención de ITBIS en pagos electrónicos",
+   "categoria": 1
+  },
+  {
+   "id": 5020,
+   "date": "2025-10-21",
+   "slug": "software-contable-en-la-nube",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/software-contable-en-la-nube/",
+   "titulo": "Software contable en la nube en República Dominicana: Así Adrián logró la transformación digital de su firma",
+   "categoria": 19
+  },
+  {
+   "id": 5041,
+   "date": "2025-10-20",
+   "slug": "elementos-del-certificado-digital-tributario",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/elementos-del-certificado-digital-tributario/",
+   "titulo": "¿Cuáles son los elementos del certificado digital tributario?",
+   "categoria": 1
+  },
+  {
+   "id": 3141,
+   "date": "2025-10-20",
+   "slug": "que-es-contabilidad-en-la-nube",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/que-es-contabilidad-en-la-nube/",
+   "titulo": "¿Qué es contabilidad en la nube y cómo está potenciando el trabajo del contador?",
+   "categoria": 19
+  },
+  {
+   "id": 3396,
+   "date": "2025-10-16",
+   "slug": "que-son-los-tributos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-son-los-tributos/",
+   "titulo": "¿Qué son los tributos y cómo se clasifican?",
+   "categoria": 1
+  },
+  {
+   "id": 5117,
+   "date": "2025-10-16",
+   "slug": "guia-de-retenciones-en-compras",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/guia-de-retenciones-en-compras/",
+   "titulo": "Guía de retenciones en compras: Así funcionan las retenciones del ISR e ITBIS en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 3223,
+   "date": "2025-10-09",
+   "slug": "principales-impuestos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/principales-impuestos/",
+   "titulo": "¿Cuáles son los principales impuestos en República Dominicana?: ITBIS, ISR y más, explicados sin rodeos",
+   "categoria": 1
+  },
+  {
+   "id": 3329,
+   "date": "2025-10-09",
+   "slug": "que-son-las-matematicas-financieras",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/que-son-las-matematicas-financieras/",
+   "titulo": "¿Qué son las matemáticas financieras? 10 conceptos clave que todo contador debe dominar",
+   "categoria": 20
+  },
+  {
+   "id": 4915,
+   "date": "2025-10-07",
+   "slug": "depreciacion-de-activos-fijos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/depreciacion-de-activos-fijos/",
+   "titulo": "Depreciación de activos fijos en República Dominicana: Métodos, cálculo, ejemplos y más",
+   "categoria": 19
+  },
+  {
+   "id": 4928,
+   "date": "2025-10-06",
+   "slug": "inscripcion-de-un-empleado-en-la-tss",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/inscripcion-de-un-empleado-en-la-tss/",
+   "titulo": "¿Qué pasa si omites la inscripción de un empleado en la TSS (Tesorería de la seguridad social)?",
+   "categoria": 31
+  },
+  {
+   "id": 4874,
+   "date": "2025-10-02",
+   "slug": "valor-presente-neto",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/valor-presente-neto/",
+   "titulo": "Valor presente neto: Herramienta clave para tomar decisiones de inversión inteligentes",
+   "categoria": 20
+  },
+  {
+   "id": 4811,
+   "date": "2025-09-30",
+   "slug": "guia-de-comercio-electronico-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/guia-de-comercio-electronico-en-republica-dominicana/",
+   "titulo": "Guía de comercio electrónico en República Dominicana: ¿Cómo asesorar a clientes con tiendas online?",
+   "categoria": 19
+  },
+  {
+   "id": 4842,
+   "date": "2025-09-29",
+   "slug": "tendencias-digitales-para-pymes",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/tendencias-digitales-para-pymes/",
+   "titulo": "Tendencias digitales para PYMEs y el rol del contador como asesor estratégico",
+   "categoria": 19
+  },
+  {
+   "id": 4721,
+   "date": "2025-09-26",
+   "slug": "conciliacion-bancaria-automatica",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/conciliacion-bancaria-automatica/",
+   "titulo": "Caso de éxito de Francina García: Conciliación bancaria automática y automatización de tareas con Alegra",
+   "categoria": 19
+  },
+  {
+   "id": 4791,
+   "date": "2025-09-25",
+   "slug": "facturacion-inteligente-con-ia",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/facturacion-inteligente-con-ia/",
+   "titulo": "¿Todavía facturas manualmente? Guía para saltar a la facturación inteligente con IA en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 4786,
+   "date": "2025-09-22",
+   "slug": "control-de-activos-fijos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/control-de-activos-fijos/",
+   "titulo": "Control de activos fijos en República Dominicana: Guía para una gestión eficiente",
+   "categoria": 19
+  },
+  {
+   "id": 3082,
+   "date": "2025-09-18",
+   "slug": "que-es-un-agente-de-percepcion",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-un-agente-de-percepcion/",
+   "titulo": "¿Qué es un agente de percepción y cuáles son sus obligaciones fiscales?",
+   "categoria": 1
+  },
+  {
+   "id": 4675,
+   "date": "2025-09-16",
+   "slug": "analisis-del-flujo-de-efectivo",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/analisis-del-flujo-de-efectivo/",
+   "titulo": "¿Por qué es esencial el análisis del flujo de efectivo?: Evita estos 5 errores",
+   "categoria": 20
+  },
+  {
+   "id": 3168,
+   "date": "2025-09-15",
+   "slug": "diferencia-nota-credito-y-debito",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/diferencia-nota-credito-y-debito/",
+   "titulo": "¿Cuál es la diferencia entre una nota crédito y débito?",
+   "categoria": 19
+  },
+  {
+   "id": 4619,
+   "date": "2025-09-11",
+   "slug": "como-desvirtuar-la-presuncion-de-ingresos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-desvirtuar-la-presuncion-de-ingresos/",
+   "titulo": "¿Cómo desvirtuar la presunción de ingresos? Preguntas frecuentes para la defensa del contribuyente",
+   "categoria": 1
+  },
+  {
+   "id": 2862,
+   "date": "2025-09-10",
+   "slug": "conociendo-los-tipos-de-comprobantes-fiscales-y-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/conociendo-los-tipos-de-comprobantes-fiscales-y-e-cf/",
+   "titulo": "¿Cuántos y cuáles son los tipos de comprobantes fiscales en República Dominicana? Los listamos aquí",
+   "categoria": 1
+  },
+  {
+   "id": 4590,
+   "date": "2025-09-10",
+   "slug": "empresa-en-funcionamiento",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/empresa-en-funcionamiento/",
+   "titulo": "Principio de empresa en funcionamiento en República Dominicana: Lo que todo contador debe saber",
+   "categoria": 19
+  },
+  {
+   "id": 4572,
+   "date": "2025-09-09",
+   "slug": "cuando-llevar-el-itbis-al-costo",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuando-llevar-el-itbis-al-costo/",
+   "titulo": "La regla fiscal que debes dominar:  ¿Cuándo se debe llevar el ITBIS al costo en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 4602,
+   "date": "2025-09-08",
+   "slug": "que-es-el-ebitda",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/que-es-el-ebitda/",
+   "titulo": "¿Qué es el EBITDA?: Conoce este indicador clave para negocios rentables y atractivos para inversión",
+   "categoria": 20
+  },
+  {
+   "id": 4564,
+   "date": "2025-09-08",
+   "slug": "cuando-emitir-factura-de-consumo",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuando-emitir-factura-de-consumo/",
+   "titulo": "¿Cómo y cuándo emitir factura de consumo en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 4492,
+   "date": "2025-09-04",
+   "slug": "que-es-la-presuncion-de-ingresos-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/que-es-la-presuncion-de-ingresos-en-republica-dominicana/",
+   "titulo": "Presunción de ingresos en República Dominicana: Qué es, causas y cómo prevenirla",
+   "categoria": 1
+  },
+  {
+   "id": 4480,
+   "date": "2025-09-02",
+   "slug": "reportes-inteligentes-para-ser-un-contador-estrategico",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/reportes-inteligentes-para-ser-un-contador-estrategico/",
+   "titulo": "5 Reportes inteligentes que todo contador debe dominar",
+   "categoria": 19
+  },
+  {
+   "id": 4444,
+   "date": "2025-09-02",
+   "slug": "tope-de-gastos-menores-electronicos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/tope-de-gastos-menores-electronicos/",
+   "titulo": "Tope de gastos menores electrónicos en República Dominicana: ¿Cuántos se pueden emitir por mes?",
+   "categoria": 1
+  },
+  {
+   "id": 4460,
+   "date": "2025-09-01",
+   "slug": "calculo-del-punto-de-equilibrio",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/calculo-del-punto-de-equilibrio/",
+   "titulo": "Cálculo del punto de equilibrio: 5 pautas para el análisis previo de la información contable",
+   "categoria": 20
+  },
+  {
+   "id": 4376,
+   "date": "2025-08-28",
+   "slug": "pilares-de-la-administracion-financiera",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/pilares-de-la-administracion-financiera/",
+   "titulo": "Pilares de una administración financiera efectiva en República Dominicana",
+   "categoria": 20
+  },
+  {
+   "id": 4364,
+   "date": "2025-08-27",
+   "slug": "salario-de-navidad-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/salario-de-navidad-en-republica-dominicana/",
+   "titulo": "Salario de Navidad en República Dominicana: Guía de cálculo y ejemplos prácticos",
+   "categoria": 31
+  },
+  {
+   "id": 4401,
+   "date": "2025-08-26",
+   "slug": "dgii-obligacion-de-informar-pagos-en-transferencias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-obligacion-de-informar-pagos-en-transferencias/",
+   "titulo": "DGII advierte sobre obligación de informar pagos en transferencias y descargos inmobiliarios",
+   "categoria": 1
+  },
+  {
+   "id": 4340,
+   "date": "2025-08-25",
+   "slug": "actividades-economicas-primarias-secundarias-terciarias",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/actividades-economicas-primarias-secundarias-terciarias/",
+   "titulo": "Actividades económicas primarias, secundarias y terciarias: Relevancia para la consultoría contable",
+   "categoria": 19
+  },
+  {
+   "id": 4331,
+   "date": "2025-08-21",
+   "slug": "como-elaborar-un-presupuesto-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/como-elaborar-un-presupuesto-republica-dominicana/",
+   "titulo": "¿Cómo se elabora un presupuesto en República Dominicana?: 5 etapas clave",
+   "categoria": 20
+  },
+  {
+   "id": 4318,
+   "date": "2025-08-21",
+   "slug": "dgii-prorroga-en-el-plazo-reporte-fatca",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-prorroga-en-el-plazo-reporte-fatca/",
+   "titulo": "DGII anuncia prórroga en el plazo del Reporte FATCA 2024: Conoce los motivos y el alcance",
+   "categoria": 1
+  },
+  {
+   "id": 4308,
+   "date": "2025-08-20",
+   "slug": "ley-171-07-de-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ley-171-07-de-republica-dominicana/",
+   "titulo": "Ley 171-07 de República Dominicana: Incentivos para pensionados y rentistas extranjeros",
+   "categoria": 1
+  },
+  {
+   "id": 4297,
+   "date": "2025-08-19",
+   "slug": "presentar-la-declaracion-it-1-en-cero",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/presentar-la-declaracion-it-1-en-cero/",
+   "titulo": "¿Es obligatorio presentar la declaración IT-1 en cero? Un deber formal que no puedes ignorar",
+   "categoria": 1
+  },
+  {
+   "id": 4271,
+   "date": "2025-08-14",
+   "slug": "tareas-contables-automatizadas-con-ia",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/tareas-contables-automatizadas-con-ia/",
+   "titulo": "Conoce estas 5 tareas contables automatizadas con IA para llevar tu gestión a otro nivel",
+   "categoria": 19
+  },
+  {
+   "id": 4257,
+   "date": "2025-08-13",
+   "slug": "inteligencia-artificial-en-inventarios",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/inteligencia-artificial-en-inventarios/",
+   "titulo": "No más pérdidas: ¿Cómo mejorar la eficiencia con inteligencia artificial en inventarios?",
+   "categoria": 19
+  },
+  {
+   "id": 4250,
+   "date": "2025-08-11",
+   "slug": "gastos-menores-electronicos-comprobante-e-43",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/gastos-menores-electronicos-comprobante-e-43/",
+   "titulo": "Gastos menores electrónicos: Guía para emitir el comprobante E43",
+   "categoria": 1
+  },
+  {
+   "id": 4246,
+   "date": "2025-08-07",
+   "slug": "como-presentar-el-it-1-en-la-oficina-virtual-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-presentar-el-it-1-en-la-oficina-virtual-de-la-dgii/",
+   "titulo": "¿Cómo presentar el IT-1 a través de la OFV en República Dominicana?",
+   "categoria": 1
+  },
+  {
+   "id": 4226,
+   "date": "2025-08-04",
+   "slug": "como-ingresar-a-la-oficina-virtual-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-ingresar-a-la-oficina-virtual-de-la-dgii/",
+   "titulo": "¿Cómo ingresar a la oficina virtual de la DGII?: Paso a paso para obtener la clave de acceso",
+   "categoria": 1
+  },
+  {
+   "id": 4222,
+   "date": "2025-07-31",
+   "slug": "rnc-en-cese-temporal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/rnc-en-cese-temporal/",
+   "titulo": "¿Negocio inactivo? Conoce cuándo conviene poner el RNC en cese temporal",
+   "categoria": 1
+  },
+  {
+   "id": 4219,
+   "date": "2025-07-30",
+   "slug": "renovacion-del-registro-mercantil",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/renovacion-del-registro-mercantil/",
+   "titulo": "ABC de la inscripción y renovación del registro mercantil en República Dominicana",
+   "categoria": 19
+  },
+  {
+   "id": 4197,
+   "date": "2025-07-29",
+   "slug": "inteligencia-artificial-en-el-analisis-de-datos-financieros",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/inteligencia-artificial-en-el-analisis-de-datos-financieros/",
+   "titulo": "¿Cómo se aplica la inteligencia artificial en el análisis de datos financieros?",
+   "categoria": 20
+  },
+  {
+   "id": 4189,
+   "date": "2025-07-28",
+   "slug": "como-interponer-un-recurso-de-reconsideracion-ante-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/como-interponer-un-recurso-de-reconsideracion-ante-la-dgii/",
+   "titulo": "Recurso de reconsideración ante la DGII: ¿En qué consiste y cuál es el plazo para su presentación?",
+   "categoria": 1
+  },
+  {
+   "id": 4179,
+   "date": "2025-07-24",
+   "slug": "formula-para-calcular-el-salario-diario",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/formula-para-calcular-el-salario-diario/",
+   "titulo": "¿Cómo calcular el salario diario en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 4168,
+   "date": "2025-07-23",
+   "slug": "terminacion-contrato-por-dimision-del-trabajador-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/terminacion-contrato-por-dimision-del-trabajador-en-republica-dominicana/",
+   "titulo": "¿En qué consiste la terminación del contrato por dimisión del trabajador en República Dominicana?",
+   "categoria": 31
+  },
+  {
+   "id": 4150,
+   "date": "2025-07-22",
+   "slug": "retribuciones-complementarias-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/retribuciones-complementarias-en-republica-dominicana/",
+   "titulo": "Retribuciones complementarias en República Dominicana: Definición, requisitos e impuesto sustitutivo",
+   "categoria": 31
+  },
+  {
+   "id": 2981,
+   "date": "2025-07-21",
+   "slug": "resolucion-informativa-de-multiplicadores-y-ajustes",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/resolucion-informativa-de-multiplicadores-y-ajustes/",
+   "titulo": "DGII publicó multiplicadores y ajustes para el cierre fiscal junio 2025: Inflación y tasa de cambio",
+   "categoria": 1
+  },
+  {
+   "id": 4130,
+   "date": "2025-07-17",
+   "slug": "incentivos-fiscales-para-energias-renovables",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/incentivos-fiscales-para-energias-renovables/",
+   "titulo": "Incentivos fiscales para energías renovables en República Dominicana: Lo que debes saber de la Ley 57-07",
+   "categoria": 1
+  },
+  {
+   "id": 4119,
+   "date": "2025-07-17",
+   "slug": "nia-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/nia-en-republica-dominicana/",
+   "titulo": "Normas Internacionales de Auditoría: ¿Qué son las NIA en República Dominicana y por qué son importantes?",
+   "categoria": 19
+  },
+  {
+   "id": 4112,
+   "date": "2025-07-16",
+   "slug": "metodos-de-valuacion-de-inventarios",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/metodos-de-valuacion-de-inventarios/",
+   "titulo": "Métodos de valuación de inventarios: PEPS, UEPS y promedio ponderado",
+   "categoria": 19
+  },
+  {
+   "id": 4090,
+   "date": "2025-07-15",
+   "slug": "creditos-del-itbis-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/creditos-del-itbis-en-republica-dominicana/",
+   "titulo": "Créditos del ITBIS en República Dominicana: Guía completa",
+   "categoria": 1
+  },
+  {
+   "id": 4078,
+   "date": "2025-07-10",
+   "slug": "como-calcular-el-isr-de-un-empleado",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/como-calcular-el-isr-de-un-empleado/",
+   "titulo": "¿Cómo calcular el ISR de un empleado en República Dominicana? Guía paso a paso",
+   "categoria": 31
+  },
+  {
+   "id": 4073,
+   "date": "2025-07-09",
+   "slug": "facturacion-y-entrega-de-pedidos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/facturacion-y-entrega-de-pedidos/",
+   "titulo": "Facturación y entrega de pedidos: 5 errores comunes y cómo solucionarlos",
+   "categoria": 19
+  },
+  {
+   "id": 4069,
+   "date": "2025-07-09",
+   "slug": "gestion-de-cuentas-incobrables",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/gestion-de-cuentas-incobrables/",
+   "titulo": "Gestión de cuentas incobrables en República Dominicana: Contabilización y mejores prácticas",
+   "categoria": 20
+  },
+  {
+   "id": 4035,
+   "date": "2025-07-08",
+   "slug": "estados-del-comprobante-fiscal-electronico",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/estados-del-comprobante-fiscal-electronico/",
+   "titulo": "Estados del Comprobante Fiscal Electrónico (e-CF): ¿Qué significa cada uno?",
+   "categoria": 19
+  },
+  {
+   "id": 4030,
+   "date": "2025-07-07",
+   "slug": "documentos-por-pagar-en-contabilidad",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/documentos-por-pagar-en-contabilidad/",
+   "titulo": "¿Qué son documentos por pagar en contabilidad y cómo se registran?",
+   "categoria": 19
+  },
+  {
+   "id": 4019,
+   "date": "2025-07-03",
+   "slug": "inteligencia-artificial-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/inteligencia-artificial-en-republica-dominicana/",
+   "titulo": "¿Cómo aprovechar la inteligencia artificial en República Dominicana para optimizar la gestión de impuestos?",
+   "categoria": 1
+  },
+  {
+   "id": 4014,
+   "date": "2025-07-02",
+   "slug": "clasificacion-gastos-en-el-formato-606",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/clasificacion-gastos-en-el-formato-606/",
+   "titulo": "¿Cómo se clasifican los costos y gastos en el formato 606 de la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 3979,
+   "date": "2025-07-01",
+   "slug": "conciliacion-bancaria-con-inteligencia-artificial",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/conciliacion-bancaria-con-inteligencia-artificial/",
+   "titulo": "Conciliación bancaria con Inteligencia Artificial (IA): ¿Qué debes saber para empezar hoy?",
+   "categoria": 19
+  },
+  {
+   "id": 3968,
+   "date": "2025-06-30",
+   "slug": "ley-155-17-contra-el-lavado-de-activos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/ley-155-17-contra-el-lavado-de-activos/",
+   "titulo": "Obligaciones del contador bajo la Ley 155-17 contra el lavado de activos en República Dominicana",
+   "categoria": 19
+  },
+  {
+   "id": 3957,
+   "date": "2025-06-26",
+   "slug": "programa-de-auditoria-para-nomina",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/programa-de-auditoria-para-nomina/",
+   "titulo": "¿Cómo agilizar los reportes a la TSS? 5 recomendaciones aplicables al programa de auditoría para nómina",
+   "categoria": 31
+  },
+  {
+   "id": 3947,
+   "date": "2025-06-25",
+   "slug": "analisis-horizontal-y-vertical",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/analisis-horizontal-y-vertical/",
+   "titulo": "ABC del análisis horizontal y vertical para la evaluación de información financiera",
+   "categoria": 20
+  },
+  {
+   "id": 3938,
+   "date": "2025-06-24",
+   "slug": "retencion-del-2-del-itbis-pagos-con-tarjeta",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-del-2-del-itbis-pagos-con-tarjeta/",
+   "titulo": "Retención del 2 % del ITBIS en pagos con tarjeta: Esto aclaró la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3927,
+   "date": "2025-06-23",
+   "slug": "verifone-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/verifone-en-republica-dominicana/",
+   "titulo": "Uso del Verifone en República Dominicana: Podrías estar acumulando una deuda con la DGII sin saberlo",
+   "categoria": 1
+  },
+  {
+   "id": 3924,
+   "date": "2025-06-18",
+   "slug": "ia-en-transacciones-contables",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/ia-en-transacciones-contables/",
+   "titulo": "5 funcionalidades de IA en transacciones contables del día a día",
+   "categoria": 19
+  },
+  {
+   "id": 3920,
+   "date": "2025-06-18",
+   "slug": "estados-financieros-de-una-pyme",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/estados-financieros-de-una-pyme/",
+   "titulo": "Estados financieros de una PYME: ¿Qué son y cómo entenderlos?",
+   "categoria": 19
+  },
+  {
+   "id": 3917,
+   "date": "2025-06-17",
+   "slug": "prescripcion-de-deudas-con-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/prescripcion-de-deudas-con-la-dgii/",
+   "titulo": "Prescripción de deudas con la DGII: ¿Cuándo y cómo realizar la solicitud?",
+   "categoria": 1
+  },
+  {
+   "id": 3910,
+   "date": "2025-06-16",
+   "slug": "certificado-de-credito-fiscal-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/certificado-de-credito-fiscal-dgii/",
+   "titulo": "Certificado de crédito fiscal DGII por facturas electrónicas voluntarias: ¿En qué declaraciones aplica?",
+   "categoria": 1
+  },
+  {
+   "id": 3902,
+   "date": "2025-06-12",
+   "slug": "digitalizacion-de-la-contabilidad",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/digitalizacion-de-la-contabilidad/",
+   "titulo": "Digitalización de la contabilidad: De la facturación electrónica a la IA en la práctica contable",
+   "categoria": 19
+  },
+  {
+   "id": 3899,
+   "date": "2025-06-10",
+   "slug": "como-manejar-los-gastos-administrativos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/como-manejar-los-gastos-administrativos/",
+   "titulo": "¿Cómo manejar los gastos administrativos?: Indicadores clave, optimización y contabilidad",
+   "categoria": 19
+  },
+  {
+   "id": 3896,
+   "date": "2025-06-09",
+   "slug": "contabilizacion-de-costos-operativos",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/contabilizacion-de-costos-operativos/",
+   "titulo": "Contabilización de costos operativos en República Dominicana: Guía bajo NIIF y Normativa Fiscal",
+   "categoria": 19
+  },
+  {
+   "id": 3893,
+   "date": "2025-06-06",
+   "slug": "obligaciones-fiscales-de-las-sociedades",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-fiscales-de-las-sociedades/",
+   "titulo": "Obligaciones fiscales de las sociedades en República Dominicana: Guía práctica para contadores",
+   "categoria": 1
+  },
+  {
+   "id": 3883,
+   "date": "2025-06-05",
+   "slug": "pago-del-itbis-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pago-del-itbis-en-republica-dominicana/",
+   "titulo": "¿Cómo optimizar el pago del ITBIS en República Dominicana? 5 consejos prácticos",
+   "categoria": 1
+  },
+  {
+   "id": 3877,
+   "date": "2025-06-03",
+   "slug": "dgii-y-el-impuesto-del-0-15",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-y-el-impuesto-del-0-15/",
+   "titulo": "DGII y el impuesto del 0.15 %: ¿Son realmente privadas las transferencias de mis clientes?",
+   "categoria": 1
+  },
+  {
+   "id": 3865,
+   "date": "2025-06-02",
+   "slug": "prompts-de-ia-para-contadores",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/prompts-de-ia-para-contadores/",
+   "titulo": "10 Prompts de IA para contadores en República Dominicana: transforma tu práctica contable",
+   "categoria": 19
+  },
+  {
+   "id": 3857,
+   "date": "2025-05-27",
+   "slug": "comprobante-fiscal-e41-compras-proveedores-informales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/comprobante-fiscal-e41-compras-proveedores-informales/",
+   "titulo": "Comprobante fiscal E41 para compras a proveedores informales: Importancia, requisitos y ejemplo",
+   "categoria": 1
+  },
+  {
+   "id": 3839,
+   "date": "2025-05-22",
+   "slug": "concurso-pide-tu-factura-electronica-y-gana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/concurso-pide-tu-factura-electronica-y-gana/",
+   "titulo": "Concurso “Pide tu Factura Electrónica y Gana”: Lo que todo contador debe saber",
+   "categoria": 1
+  },
+  {
+   "id": 3837,
+   "date": "2025-05-21",
+   "slug": "ventajas-del-rst-para-personas-fisicas-y-juridicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ventajas-del-rst-para-personas-fisicas-y-juridicas/",
+   "titulo": "Ventajas del RST para personas físicas y jurídicas: ¿Cómo se calcula el impuesto en cada modalidad?",
+   "categoria": 1
+  },
+  {
+   "id": 3834,
+   "date": "2025-05-21",
+   "slug": "obligaciones-del-itbis-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-del-itbis-en-republica-dominicana/",
+   "titulo": "3 reglas de oro para estar al día con el ITBIS en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 3827,
+   "date": "2025-05-14",
+   "slug": "derechos-y-deberes-del-contribuyente-durante-la-auditoria-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/derechos-y-deberes-del-contribuyente-durante-la-auditoria-de-la-dgii/",
+   "titulo": "Derechos y deberes del contribuyente durante la auditoría de la DGII: Esto es lo que debes conocer",
+   "categoria": 1
+  },
+  {
+   "id": 3818,
+   "date": "2025-05-08",
+   "slug": "fiscalizacion-tributaria",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/fiscalizacion-tributaria/",
+   "titulo": "Procedimiento de fiscalización tributaria: paso a paso",
+   "categoria": 1
+  },
+  {
+   "id": 3814,
+   "date": "2025-05-07",
+   "slug": "pasos-para-acogerse-al-regimen-de-descarga-patrimonial",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pasos-para-acogerse-al-regimen-de-descarga-patrimonial/",
+   "titulo": "Pasos para acogerse al régimen de descarga patrimonial transitorio",
+   "categoria": 1
+  },
+  {
+   "id": 3812,
+   "date": "2025-05-06",
+   "slug": "ventajas-y-riesgos-de-acogerse-al-regimen-de-descarga-patrimonial",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/ventajas-y-riesgos-de-acogerse-al-regimen-de-descarga-patrimonial/",
+   "titulo": "Ventajas y riesgos de acogerse (o no) al régimen de descarga patrimonial",
+   "categoria": 1
+  },
+  {
+   "id": 3806,
+   "date": "2025-05-06",
+   "slug": "beneficio-transitorio-de-descarga-patrimonial",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/beneficio-transitorio-de-descarga-patrimonial/",
+   "titulo": "Beneficio transitorio de descarga patrimonial en República Dominicana: No deje pasar esta oportunidad",
+   "categoria": 1
+  },
+  {
+   "id": 3799,
+   "date": "2025-05-01",
+   "slug": "auditorias-tributarias-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/auditorias-tributarias-de-la-dgii/",
+   "titulo": "Auditorías tributarias de la DGII: Tipos, normativa y consejos para evitar contratiempos",
+   "categoria": 1
+  },
+  {
+   "id": 3803,
+   "date": "2025-04-29",
+   "slug": "errores-comunes-en-la-gestion-de-nomina",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/errores-comunes-en-la-gestion-de-nomina/",
+   "titulo": "Errores comunes en la gestión de nómina (y cómo evitarlos)",
+   "categoria": 31
+  },
+  {
+   "id": 3791,
+   "date": "2025-04-28",
+   "slug": "gestion-de-nominas-y-seguridad-social",
+   "url": "https://siemprealdia.co/republica-dominicana/derecho-laboral/gestion-de-nominas-y-seguridad-social/",
+   "titulo": "Gestión de nóminas y seguridad social (TSS) en República Dominicana: Registro, reportes y ejemplos prácticos",
+   "categoria": 31
+  },
+  {
+   "id": 3787,
+   "date": "2025-04-24",
+   "slug": "niif-para-pymes-en-sectores-clave",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/niif-para-pymes-en-sectores-clave/",
+   "titulo": "NIIF para PYMEs en sectores clave de la economía en República Dominicana",
+   "categoria": 19
+  },
+  {
+   "id": 3785,
+   "date": "2025-04-24",
+   "slug": "aplicacion-de-las-niif-para-pymes",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/aplicacion-de-las-niif-para-pymes/",
+   "titulo": "Aplicación de las NIIF para PYMEs en República Dominicana: Estrategias de implementación y cumplimiento",
+   "categoria": 19
+  },
+  {
+   "id": 3783,
+   "date": "2025-04-23",
+   "slug": "implicaciones-de-emitir-facturas-sin-comprobante-fiscal-valido",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/implicaciones-de-emitir-facturas-sin-comprobante-fiscal-valido/",
+   "titulo": "Implicaciones contables y fiscales de emitir facturas sin comprobante fiscal válido",
+   "categoria": 1
+  },
+  {
+   "id": 3777,
+   "date": "2025-04-22",
+   "slug": "retencion-del-10-de-isr-en-servicios-profesionales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retencion-del-10-de-isr-en-servicios-profesionales/",
+   "titulo": "Retención del ISR en servicios profesionales: Nueva tasa del 15 % con la Ley 30-26",
+   "categoria": 1
+  },
+  {
+   "id": 3774,
+   "date": "2025-04-15",
+   "slug": "impacto-de-la-inteligencia-artificial-en-la-contabilidad-y-auditoria",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/impacto-de-la-inteligencia-artificial-en-la-contabilidad-y-auditoria/",
+   "titulo": "Impacto de la inteligencia artificial en la contabilidad y auditoría en República Dominicana",
+   "categoria": 19
+  },
+  {
+   "id": 3770,
+   "date": "2025-04-10",
+   "slug": "obligaciones-fiscales-para-empresas-de-zonas-francas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-fiscales-para-empresas-de-zonas-francas/",
+   "titulo": "Obligaciones fiscales para empresas de Zonas Francas en 2025: Declaraciones, retenciones y exenciones",
+   "categoria": 1
+  },
+  {
+   "id": 3767,
+   "date": "2025-04-09",
+   "slug": "obligaciones-fiscales-para-asociaciones-sin-fines-de-lucro",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-fiscales-para-asociaciones-sin-fines-de-lucro/",
+   "titulo": "Obligaciones fiscales para ONGS o Asociaciones sin Fines de Lucro en 2025: declaración jurada, reporte de operaciones mensuales y más",
+   "categoria": 1
+  },
+  {
+   "id": 3760,
+   "date": "2025-04-08",
+   "slug": "responsabilidades-tributarias-para-pymes",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/responsabilidades-tributarias-para-pymes/",
+   "titulo": "Responsabilidades tributarias para PYMEs: Fechas clave e impuestos",
+   "categoria": 1
+  },
+  {
+   "id": 3758,
+   "date": "2025-04-07",
+   "slug": "vencimiento-para-la-presentacion-de-la-declaracion-jurada-anual-del-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/vencimiento-para-la-presentacion-de-la-declaracion-jurada-anual-del-isr/",
+   "titulo": "Declaración jurada anual del ISR: Cumple a tiempo con su presentación antes del 30 de abril ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3750,
+   "date": "2025-04-02",
+   "slug": "calcular-la-variacion-del-capital-social-autorizado",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/calcular-la-variacion-del-capital-social-autorizado/",
+   "titulo": "¿Cómo calcular el impuesto por variación del capital social autorizado?",
+   "categoria": 1
+  },
+  {
+   "id": 3752,
+   "date": "2025-04-01",
+   "slug": "errores-comunes-que-pueden-causar-sanciones",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/errores-comunes-que-pueden-causar-sanciones/",
+   "titulo": "5 errores comunes que pueden causar sanciones: tips para evitarlos a tiempo",
+   "categoria": 1
+  },
+  {
+   "id": 3748,
+   "date": "2025-03-31",
+   "slug": "dgii-anuncia-apertura-de-foro-digital",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-anuncia-apertura-de-foro-digital/",
+   "titulo": "DGII anuncia apertura de foro digital para la discusión de norma general",
+   "categoria": 1
+  },
+  {
+   "id": 3746,
+   "date": "2025-03-27",
+   "slug": "elegir-un-unico-agente-de-retencion",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/elegir-un-unico-agente-de-retencion/",
+   "titulo": "Proceso para elegir un único agente de retención: puntos clave a tener en cuenta",
+   "categoria": 1
+  },
+  {
+   "id": 3744,
+   "date": "2025-03-27",
+   "slug": "diferencia-evasion-tributaria-y-defraudacion-tributaria",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/diferencia-evasion-tributaria-y-defraudacion-tributaria/",
+   "titulo": "Diferencias clave entre evasión tributaria y defraudación tributaria",
+   "categoria": 1
+  },
+  {
+   "id": 3741,
+   "date": "2025-03-26",
+   "slug": "clasificacion-de-los-comprobantes-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/clasificacion-de-los-comprobantes-fiscales/",
+   "titulo": "Lo que debes saber de la clasificación de los comprobantes fiscales y los nuevos códigos electrónicos",
+   "categoria": 1
+  },
+  {
+   "id": 3738,
+   "date": "2025-03-26",
+   "slug": "exencion-de-impuestos-asociaciones-sin-fines-de-lucro",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exencion-de-impuestos-asociaciones-sin-fines-de-lucro/",
+   "titulo": "Asociaciones sin fines de lucro: requisitos para la exención de impuestos",
+   "categoria": 1
+  },
+  {
+   "id": 3734,
+   "date": "2025-03-25",
+   "slug": "presentacion-de-la-declaracion-jurada",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/presentacion-de-la-declaracion-jurada/",
+   "titulo": "Presentación de la declaración jurada: todo lo que debe conocer para su cumplimiento en 2025",
+   "categoria": 1
+  },
+  {
+   "id": 3730,
+   "date": "2025-03-24",
+   "slug": "exenciones-del-isr-para-zonas-francas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exenciones-del-isr-para-zonas-francas/",
+   "titulo": "Exenciones del ISR para Zonas Francas en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 3719,
+   "date": "2025-03-19",
+   "slug": "impuesto-a-las-transferencias-inmobiliarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-a-las-transferencias-inmobiliarias/",
+   "titulo": "Impuesto a las transferencias inmobiliarias: ¿Qué implicaciones tiene?",
+   "categoria": 1
+  },
+  {
+   "id": 3715,
+   "date": "2025-03-17",
+   "slug": "auditoria-externa-vs-auditoria-interna",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/auditoria-externa-vs-auditoria-interna/",
+   "titulo": "Auditoría externa vs. auditoría interna en contabilidad: ¿Cuáles son las diferencias?",
+   "categoria": 19
+  },
+  {
+   "id": 3711,
+   "date": "2025-03-14",
+   "slug": "herramientas-esenciales-para-contadores",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/herramientas-esenciales-para-contadores/",
+   "titulo": "Potencia tus procesos contables: herramientas esenciales para contadores en 2025",
+   "categoria": 19
+  },
+  {
+   "id": 3709,
+   "date": "2025-03-14",
+   "slug": "actualizacion-del-rnc",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/actualizacion-del-rnc/",
+   "titulo": "Actualización del RNC: ¿Cómo prepararse para las visitas de la DGII?",
+   "categoria": 1
+  },
+  {
+   "id": 3707,
+   "date": "2025-03-13",
+   "slug": "planeacion-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/planeacion-fiscal/",
+   "titulo": "Planeación fiscal: 3 puntos clave para todo contador",
+   "categoria": 1
+  },
+  {
+   "id": 2948,
+   "date": "2025-03-12",
+   "slug": "reporte-maestro",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/reporte-maestro/",
+   "titulo": "Reporte maestro: ¿Quiénes deben presentarlo y en qué plazos?",
+   "categoria": 1
+  },
+  {
+   "id": 3038,
+   "date": "2025-03-11",
+   "slug": "conservacion-de-documentos-para-efectos-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/conservacion-de-documentos-para-efectos-fiscales/",
+   "titulo": "Esto debes saber sobre la conservación de documentos para efectos fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3683,
+   "date": "2025-03-10",
+   "slug": "diferencia-falta-tributaria-y-delito-tributario",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/diferencia-falta-tributaria-y-delito-tributario/",
+   "titulo": "¿Cuál es la diferencia entre falta tributaria y delito tributario?",
+   "categoria": 1
+  },
+  {
+   "id": 3680,
+   "date": "2025-03-07",
+   "slug": "inscripcion-al-rnc-asociaciones-sin-fines-de-lucro",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/inscripcion-al-rnc-asociaciones-sin-fines-de-lucro/",
+   "titulo": "Inscripción al RNC para las asociaciones sin fines de lucro: puntos a tener en cuenta",
+   "categoria": 1
+  },
+  {
+   "id": 3674,
+   "date": "2025-03-06",
+   "slug": "anexo-r9c-dom",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/anexo-r9c-dom/",
+   "titulo": "Anexo R9C: ¿Qué es y en qué casos se emplea?",
+   "categoria": 1
+  },
+  {
+   "id": 3672,
+   "date": "2025-03-05",
+   "slug": "base-imponible-del-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/base-imponible-del-itbis/",
+   "titulo": "Base imponible del ITBIS para servicios",
+   "categoria": 1
+  },
+  {
+   "id": 3668,
+   "date": "2025-03-04",
+   "slug": "norma-general-03-25-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/norma-general-03-25-dgii/",
+   "titulo": "Norma General 03-25 de la DGII: ¿Cómo afecta a empresas y contribuyentes?",
+   "categoria": 1
+  },
+  {
+   "id": 3661,
+   "date": "2025-03-03",
+   "slug": "eliminar-una-declaracion-jurada",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/eliminar-una-declaracion-jurada/",
+   "titulo": "¿Cómo eliminar una declaración jurada? Puntos a tener en cuenta",
+   "categoria": 1
+  },
+  {
+   "id": 3658,
+   "date": "2025-02-28",
+   "slug": "como-hacer-mapas-conceptuales",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/como-hacer-mapas-conceptuales/",
+   "titulo": "¿Cómo hacer mapas conceptuales de manera correcta? Guía para estudiantes de contaduría",
+   "categoria": 33
+  },
+  {
+   "id": 3650,
+   "date": "2025-02-26",
+   "slug": "aviso-dgii-medios-de-pago-en-transferencias-inmobiliarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/aviso-dgii-medios-de-pago-en-transferencias-inmobiliarias/",
+   "titulo": "DGII exigirá información sobre medios de pago en transferencias inmobiliarias desde mayo 2025",
+   "categoria": 1
+  },
+  {
+   "id": 3645,
+   "date": "2025-02-26",
+   "slug": "servicios-exentos-del-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/servicios-exentos-del-itbis/",
+   "titulo": "Servicios exentos del ITBIS: ¿Cuáles son?",
+   "categoria": 1
+  },
+  {
+   "id": 3643,
+   "date": "2025-02-25",
+   "slug": "proyecto-de-actualizacion-y-regularizacion-del-rnc",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/proyecto-de-actualizacion-y-regularizacion-del-rnc/",
+   "titulo": "DGII anuncia proyecto de actualización y regularización del RNC",
+   "categoria": 1
+  },
+  {
+   "id": 3641,
+   "date": "2025-02-25",
+   "slug": "indicadores-fiscales-para-2025",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/indicadores-fiscales-para-2025/",
+   "titulo": "Principales indicadores fiscales para 2025 que todo contador debe conocer",
+   "categoria": 1
+  },
+  {
+   "id": 3631,
+   "date": "2025-02-21",
+   "slug": "presentar-declaracion-jurada-ir-17",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/presentar-declaracion-jurada-ir-17/",
+   "titulo": "Otras retenciones y retribuciones complementarias: ¿Cómo presentar la declaración jurada IR-17?",
+   "categoria": 1
+  },
+  {
+   "id": 3629,
+   "date": "2025-02-20",
+   "slug": "retenciones-en-el-rst",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retenciones-en-el-rst/",
+   "titulo": "Retenciones en el RST: conoce su correcta aplicación",
+   "categoria": 1
+  },
+  {
+   "id": 3626,
+   "date": "2025-02-20",
+   "slug": "potencia-tu-perfil-de-linkedin",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/potencia-tu-perfil-de-linkedin/",
+   "titulo": "Potencia tu perfil de LinkedIn: tips para destacar en el mercado laboral",
+   "categoria": 33
+  },
+  {
+   "id": 3619,
+   "date": "2025-02-18",
+   "slug": "remitir-los-formatos-de-envio-de-datos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/remitir-los-formatos-de-envio-de-datos/",
+   "titulo": "¿Cómo remitir los formatos de envío de datos a la DGII? Guía completa para contadores en 2025",
+   "categoria": 1
+  },
+  {
+   "id": 3616,
+   "date": "2025-02-18",
+   "slug": "auditoria-fiscal-en-dom",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/auditoria-fiscal-en-dom/",
+   "titulo": "Auditoría fiscal en República Dominicana: optimiza tu cumplimiento tributario",
+   "categoria": 1
+  },
+  {
+   "id": 3606,
+   "date": "2025-02-14",
+   "slug": "gestion-contable-con-alegra",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/gestion-contable-con-alegra/",
+   "titulo": "Más eficiencia, menos errores: mejora tu gestión contable con Alegra",
+   "categoria": 19
+  },
+  {
+   "id": 3601,
+   "date": "2025-02-13",
+   "slug": "herramienta-de-pre-validacion",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/herramienta-de-pre-validacion/",
+   "titulo": "Herramienta de pre-validación para los formatos de envío de datos: ¿qué es y cómo funciona?",
+   "categoria": 1
+  },
+  {
+   "id": 3592,
+   "date": "2025-02-13",
+   "slug": "aviso-dgii-sujetos-obligados-no-financieros",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/aviso-dgii-sujetos-obligados-no-financieros/",
+   "titulo": "DGII publica aviso sobre la supervisión de sujetos obligados no financieros bajo la Ley 155-17",
+   "categoria": 1
+  },
+  {
+   "id": 3590,
+   "date": "2025-02-12",
+   "slug": "deberes-formales-al-formalizar-un-negocio",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/deberes-formales-al-formalizar-un-negocio/",
+   "titulo": "Obligaciones y deberes formales al formalizar un negocio",
+   "categoria": 1
+  },
+  {
+   "id": 3587,
+   "date": "2025-02-12",
+   "slug": "certificacion-como-emisor-electronico",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/certificacion-como-emisor-electronico/",
+   "titulo": "Certificación como emisor electrónico en República Dominicana: proceso, beneficios y métodos",
+   "categoria": 1
+  },
+  {
+   "id": 3585,
+   "date": "2025-02-11",
+   "slug": "incentivo-fiscal-para-grandes-contribuyentes",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/incentivo-fiscal-para-grandes-contribuyentes/",
+   "titulo": "Incentivo fiscal para grandes contribuyentes nacionales por adopción voluntaria de la facturación electrónica",
+   "categoria": 1
+  },
+  {
+   "id": 3582,
+   "date": "2025-02-11",
+   "slug": "disolucion-de-sociedades",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/disolucion-de-sociedades/",
+   "titulo": "Disolución de sociedades en República Dominicana: ¿cuáles son los requisitos? ",
+   "categoria": 1
+  },
+  {
+   "id": 3578,
+   "date": "2025-02-07",
+   "slug": "obligaciones-de-los-emisores-electronicos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-de-los-emisores-electronicos/",
+   "titulo": "¿Cuáles son las obligaciones de los emisores electrónicos y cómo cumplirlas?",
+   "categoria": 1
+  },
+  {
+   "id": 3570,
+   "date": "2025-02-05",
+   "slug": "libros-de-ventas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/libros-de-ventas/",
+   "titulo": "Validación y remisión de los libros de ventas de soluciones fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3559,
+   "date": "2025-02-04",
+   "slug": "perfil-de-riesgo-tributario",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/perfil-de-riesgo-tributario/",
+   "titulo": "Todo lo que necesitas saber sobre el perfil de riesgo tributario y su impacto fiscal",
+   "categoria": 1
+  },
+  {
+   "id": 3556,
+   "date": "2025-02-03",
+   "slug": "inconsistencias-en-la-declaracion-jurada-it-1",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/inconsistencias-en-la-declaracion-jurada-it-1/",
+   "titulo": "Inconsistencias en la declaración jurada IT-1: ¿cómo corregirlas?",
+   "categoria": 1
+  },
+  {
+   "id": 3535,
+   "date": "2025-01-22",
+   "slug": "declaracion-interactiva-ofv",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/declaracion-interactiva-ofv/",
+   "titulo": "Declaración interactiva a través de la OFV: 7 pasos para un proceso exitoso",
+   "categoria": 1
+  },
+  {
+   "id": 3533,
+   "date": "2025-01-21",
+   "slug": "sanciones-a-sujetos-obligados-no-financieros",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/sanciones-a-sujetos-obligados-no-financieros/",
+   "titulo": "Sanciones a sujetos obligados no financieros supervisados por la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3531,
+   "date": "2025-01-20",
+   "slug": "cese-temporal-de-operaciones",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cese-temporal-de-operaciones/",
+   "titulo": "Cese temporal de operaciones: ¿qué es y cómo solicitarlo?",
+   "categoria": 1
+  },
+  {
+   "id": 3505,
+   "date": "2025-01-17",
+   "slug": "que-es-el-burnout",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/que-es-el-burnout/",
+   "titulo": "¿Qué es el burnout académico y cómo prevenirlo?",
+   "categoria": 33
+  },
+  {
+   "id": 3523,
+   "date": "2025-01-16",
+   "slug": "optimizacion-de-la-gestion-contable",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/optimizacion-de-la-gestion-contable/",
+   "titulo": "Optimización de la gestión contable en 2025: Claves para mejorar la eficiencia en los procesos diarios",
+   "categoria": 19
+  },
+  {
+   "id": 3519,
+   "date": "2025-01-15",
+   "slug": "multiplicadores-y-ajustes-para-el-cierre-fiscal-2024-y-ejercicio-2025",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/multiplicadores-y-ajustes-para-el-cierre-fiscal-2024-y-ejercicio-2025/",
+   "titulo": "Multiplicadores y ajustes para el cierre fiscal 2024 y ejercicio 2025: lo que necesitas saber de la nueva resolución",
+   "categoria": 1
+  },
+  {
+   "id": 3509,
+   "date": "2025-01-14",
+   "slug": "obligaciones-de-contribuyentes-acogidos-al-rst",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-de-contribuyentes-acogidos-al-rst/",
+   "titulo": "Obligaciones de contribuyentes acogidos al RST que no deben pasar desapercibidas",
+   "categoria": 1
+  },
+  {
+   "id": 3507,
+   "date": "2025-01-13",
+   "slug": "optimizacion-de-la-facturacion-electronica",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/optimizacion-de-la-facturacion-electronica/",
+   "titulo": "Optimización de la facturación electrónica: avanza obligatoriedad en 2025",
+   "categoria": 1
+  },
+  {
+   "id": 3494,
+   "date": "2025-01-08",
+   "slug": "precios-de-transferencia",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/precios-de-transferencia/",
+   "titulo": "Esto debes saber de los precios de transferencia cuando se hacen operaciones con partes relacionadas",
+   "categoria": 1
+  },
+  {
+   "id": 3491,
+   "date": "2025-01-07",
+   "slug": "formulario-ir-18",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formulario-ir-18/",
+   "titulo": "Impuesto sobre la renta para asalariados se presenta a través del formulario IR-18",
+   "categoria": 1
+  },
+  {
+   "id": 2843,
+   "date": "2025-01-02",
+   "slug": "prorroga-de-reporte-pais-por-pais-del-periodo-fiscal-2022",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/prorroga-de-reporte-pais-por-pais-del-periodo-fiscal-2022/",
+   "titulo": "Prórroga de reporte país por país para los períodos fiscales 2022 y 2023",
+   "categoria": 1
+  },
+  {
+   "id": 3473,
+   "date": "2024-12-23",
+   "slug": "temas-que-todo-contador-debe-saber",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/temas-que-todo-contador-debe-saber/",
+   "titulo": "Top 5 de los temas que todo contador debe saber para 2025",
+   "categoria": 1
+  },
+  {
+   "id": 3459,
+   "date": "2024-12-18",
+   "slug": "impuesto-de-donaciones",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-de-donaciones/",
+   "titulo": "Impuesto de donaciones: todo lo que necesitas saber",
+   "categoria": 1
+  },
+  {
+   "id": 3462,
+   "date": "2024-12-17",
+   "slug": "vencimiento-de-las-secuencias-de-comprobantes-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/vencimiento-de-las-secuencias-de-comprobantes-fiscales/",
+   "titulo": "Vencimiento de las secuencias de comprobantes fiscales autorizadas en 2023",
+   "categoria": 1
+  },
+  {
+   "id": 3456,
+   "date": "2024-12-16",
+   "slug": "metodos-para-determinar-el-precio-de-libre-competencia",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/metodos-para-determinar-el-precio-de-libre-competencia/",
+   "titulo": "Métodos para determinar el precio de libre competencia en operaciones entre partes relacionadas",
+   "categoria": 1
+  },
+  {
+   "id": 3448,
+   "date": "2024-12-12",
+   "slug": "requisitos-para-ingresar-al-rst",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/requisitos-para-ingresar-al-rst/",
+   "titulo": "Requisitos para ingresar al RST: asegúrate de cumplir con todos",
+   "categoria": 1
+  },
+  {
+   "id": 3443,
+   "date": "2024-12-09",
+   "slug": "impuesto-sobre-sucesiones",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-sobre-sucesiones/",
+   "titulo": "Tips para la correcta declaración y pago del impuesto sobre sucesiones",
+   "categoria": 1
+  },
+  {
+   "id": 3439,
+   "date": "2024-12-05",
+   "slug": "deudas-tributarias-con-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/deudas-tributarias-con-la-dgii/",
+   "titulo": "¿Tienes deudas tributarias con la DGII? Estas serán publicadas en la página web de la entidad",
+   "categoria": 1
+  },
+  {
+   "id": 3418,
+   "date": "2024-12-02",
+   "slug": "requisitos-para-facturar-electronicamente",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/requisitos-para-facturar-electronicamente/",
+   "titulo": "Esto debes saber sobre los requisitos para facturar electrónicamente",
+   "categoria": 1
+  },
+  {
+   "id": 3427,
+   "date": "2024-11-29",
+   "slug": "descargo-de-inmuebles",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/descargo-de-inmuebles/",
+   "titulo": "Nueva norma general amplió el alcance sobre el descargo de inmuebles",
+   "categoria": 1
+  },
+  {
+   "id": 3415,
+   "date": "2024-11-29",
+   "slug": "inteligencia-emocional",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/inteligencia-emocional/",
+   "titulo": "El papel de la inteligencia emocional en el éxito profesional",
+   "categoria": 33
+  },
+  {
+   "id": 3387,
+   "date": "2024-11-25",
+   "slug": "retenciones-de-impuesto-sobre-la-renta",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retenciones-de-impuesto-sobre-la-renta/",
+   "titulo": "Retenciones de impuesto sobre la renta: ¡Asegúrate de practicarlas adecuadamente!",
+   "categoria": 1
+  },
+  {
+   "id": 3401,
+   "date": "2024-11-22",
+   "slug": "apps-para-estudiantes",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/apps-para-estudiantes/",
+   "titulo": "5 apps para estudiantes que debes conocer",
+   "categoria": 33
+  },
+  {
+   "id": 3404,
+   "date": "2024-11-21",
+   "slug": "indicadores-de-endeudamiento",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/indicadores-de-endeudamiento/",
+   "titulo": "Indicadores de endeudamiento y autonomía financiera: cálculo e interpretación",
+   "categoria": 20
+  },
+  {
+   "id": 3369,
+   "date": "2024-11-15",
+   "slug": "como-subrayar-apuntes",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/como-subrayar-apuntes/",
+   "titulo": "¿Cómo subrayar apuntes? Conoce 5 tips que te ayudarán a estudiar mejor",
+   "categoria": 33
+  },
+  {
+   "id": 3364,
+   "date": "2024-11-13",
+   "slug": "itbis-a-productos-carnicos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/itbis-a-productos-carnicos/",
+   "titulo": "Se suspende aplicación de ITBIS a productos cárnicos",
+   "categoria": 1
+  },
+  {
+   "id": 3355,
+   "date": "2024-11-12",
+   "slug": "exenciones-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/exenciones-fiscales/",
+   "titulo": "Incentivos y exenciones fiscales: estos son los principales que debes conocer",
+   "categoria": 1
+  },
+  {
+   "id": 3338,
+   "date": "2024-11-11",
+   "slug": "registro-unico-de-ingresos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/registro-unico-de-ingresos/",
+   "titulo": "Emisión del registro único de ingresos finalizará con implementación de la facturación electrónica",
+   "categoria": 1
+  },
+  {
+   "id": 3352,
+   "date": "2024-11-08",
+   "slug": "ejercicios-para-mejorar-la-memoria",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/ejercicios-para-mejorar-la-memoria/",
+   "titulo": "Ejercicios para mejorar la memoria ¡5 tips fundamentales para estudiantes de contaduría!",
+   "categoria": 33
+  },
+  {
+   "id": 3349,
+   "date": "2024-11-07",
+   "slug": "diferencia-entre-costo-y-gasto",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/diferencia-entre-costo-y-gasto/",
+   "titulo": "¿Cuál es la diferencia entre costo y gasto?",
+   "categoria": 19
+  },
+  {
+   "id": 3345,
+   "date": "2024-11-06",
+   "slug": "aplicacion-dgii-movil",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/aplicacion-dgii-movil/",
+   "titulo": "Cambios en la aplicación DGII móvil: más opciones para que los usuarios realicen sus trámites",
+   "categoria": 1
+  },
+  {
+   "id": 3331,
+   "date": "2024-11-01",
+   "slug": "tipos-de-liderazgos",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/tipos-de-liderazgos/",
+   "titulo": "Tipos de liderazgos en el ámbito profesional ¡Descubre con cuál te identificas más!",
+   "categoria": 33
+  },
+  {
+   "id": 3324,
+   "date": "2024-10-28",
+   "slug": "delitos-tributarios-y-sus-sanciones",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/delitos-tributarios-y-sus-sanciones/",
+   "titulo": "Delitos tributarios y sus sanciones: estos son los que existen según la normatividad dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 3316,
+   "date": "2024-10-25",
+   "slug": "rnc-de-sociedades",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/rnc-de-sociedades/",
+   "titulo": "DGII anuncia novedades en solicitudes de inscripción o actualización de RNC de sociedades",
+   "categoria": 1
+  },
+  {
+   "id": 3311,
+   "date": "2024-10-24",
+   "slug": "lucha-contra-la-evasion-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/lucha-contra-la-evasion-fiscal/",
+   "titulo": "DGII intensifica lucha contra la evasión fiscal",
+   "categoria": 1
+  },
+  {
+   "id": 3303,
+   "date": "2024-10-21",
+   "slug": "retiran-reforma-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/retiran-reforma-fiscal/",
+   "titulo": "Ante poco consenso de la población retiran reforma fiscal",
+   "categoria": 1
+  },
+  {
+   "id": 3247,
+   "date": "2024-10-15",
+   "slug": "prorroga-de-isr-y-sucesiones",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/prorroga-de-isr-y-sucesiones/",
+   "titulo": "Esto debes tener en cuenta para la solicitud de prórroga de ISR y sucesiones",
+   "categoria": 1
+  },
+  {
+   "id": 3239,
+   "date": "2024-10-14",
+   "slug": "impuesto-de-cheques-y-transferencias-electronicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-de-cheques-y-transferencias-electronicas/",
+   "titulo": "5 consideraciones clave del impuesto de cheques y transferencias electrónicas",
+   "categoria": 1
+  },
+  {
+   "id": 3266,
+   "date": "2024-10-11",
+   "slug": "indicadores-de-liquidez-y-solvencia",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/indicadores-de-liquidez-y-solvencia/",
+   "titulo": "Indicadores de liquidez y solvencia: fórmulas, análisis y recomendaciones",
+   "categoria": 20
+  },
+  {
+   "id": 3252,
+   "date": "2024-10-10",
+   "slug": "reforma-fiscal-2024",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/reforma-fiscal-2024/",
+   "titulo": "Estas son las novedades que contiene la propuesta de reforma fiscal 2024 presentada por el Gobierno",
+   "categoria": 1
+  },
+  {
+   "id": 3233,
+   "date": "2024-10-08",
+   "slug": "impuesto-por-constitucion-de-companias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/impuesto-por-constitucion-de-companias/",
+   "titulo": "Impuesto por constitución de compañías: un punto esencial en la creación o formalización de empresas",
+   "categoria": 1
+  },
+  {
+   "id": 3235,
+   "date": "2024-10-07",
+   "slug": "sujetos-obligados-no-financieros",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/sujetos-obligados-no-financieros/",
+   "titulo": "Obligaciones de los sujetos obligados no financieros supervisados por la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3226,
+   "date": "2024-10-04",
+   "slug": "por-que-es-importante-aprender-un-idioma",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/por-que-es-importante-aprender-un-idioma/",
+   "titulo": "¿Por qué es importante aprender un idioma? Descubre su valor en tu futuro",
+   "categoria": 33
+  },
+  {
+   "id": 3221,
+   "date": "2024-10-02",
+   "slug": "indicadores-de-rentabilidad-crecimiento-en-ventas",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/indicadores-de-rentabilidad-crecimiento-en-ventas/",
+   "titulo": "Indicadores de rentabilidad y crecimiento en ventas: análisis, fórmulas y recomendaciones",
+   "categoria": 20
+  },
+  {
+   "id": 3217,
+   "date": "2024-10-02",
+   "slug": "analisis-financiero",
+   "url": "https://siemprealdia.co/republica-dominicana/finanzas/analisis-financiero/",
+   "titulo": "Análisis financiero: recomendaciones para iniciar un proceso exitoso",
+   "categoria": 20
+  },
+  {
+   "id": 3200,
+   "date": "2024-10-02",
+   "slug": "formato-623",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/formato-623/",
+   "titulo": "Obligación de remitir el formato 623 si se realizaron operaciones con el Estado Dominicano",
+   "categoria": 1
+  },
+  {
+   "id": 3189,
+   "date": "2024-09-27",
+   "slug": "que-es-el-habito-de-lectura",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/que-es-el-habito-de-lectura/",
+   "titulo": "¿Qué es el hábito de lectura? ¡Te damos 4 tips para implementarlo!",
+   "categoria": 33
+  },
+  {
+   "id": 3193,
+   "date": "2024-09-26",
+   "slug": "procesos-solicitudes-proyectos-inmobiliarios",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/procesos-solicitudes-proyectos-inmobiliarios/",
+   "titulo": "DGII hace cambios en los procesos de solicitudes sobre proyectos inmobiliarios",
+   "categoria": 1
+  },
+  {
+   "id": 3172,
+   "date": "2024-09-25",
+   "slug": "determinacion-de-la-obligacion-tributaria-por-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/determinacion-de-la-obligacion-tributaria-por-la-dgii/",
+   "titulo": "Determinación de la obligación tributaria ante omisiones o inconsistencias en las declaraciones",
+   "categoria": 1
+  },
+  {
+   "id": 3173,
+   "date": "2024-09-23",
+   "slug": "4-datos-sobre-los-libros-de-venta-de-las-soluciones-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/4-datos-sobre-los-libros-de-venta-de-las-soluciones-fiscales/",
+   "titulo": "4 datos que debes saber sobre los libros de venta de las soluciones fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3171,
+   "date": "2024-09-20",
+   "slug": "dgii-realiza-actividades-de-fiscalizacion-por-posibles-delitos-tributarios",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-realiza-actividades-de-fiscalizacion-por-posibles-delitos-tributarios/",
+   "titulo": "DGII y DGA realizan actividades de fiscalización por posibles delitos tributarios y aduaneros",
+   "categoria": 1
+  },
+  {
+   "id": 3163,
+   "date": "2024-09-17",
+   "slug": "principales-beneficios-del-rst-que-debes-conocer",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/principales-beneficios-del-rst-que-debes-conocer/",
+   "titulo": "Principales beneficios del RST que debes conocer",
+   "categoria": 1
+  },
+  {
+   "id": 3147,
+   "date": "2024-09-13",
+   "slug": "como-escribir-un-ensayo",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/como-escribir-un-ensayo/",
+   "titulo": "¿Cómo escribir un ensayo? Conoce 5 tips que te ayudarán",
+   "categoria": 33
+  },
+  {
+   "id": 3129,
+   "date": "2024-09-11",
+   "slug": "regimenes-especiales-de-tributacion",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/regimenes-especiales-de-tributacion/",
+   "titulo": "Regímenes especiales de tributación: una alternativa para acceder a beneficios fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3127,
+   "date": "2024-09-10",
+   "slug": "cuando-nace-la-obligacion-tributaria-del-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/cuando-nace-la-obligacion-tributaria-del-itbis/",
+   "titulo": "¿Cuándo nace la obligación tributaria del ITBIS?: estos son los momentos a tener en cuenta",
+   "categoria": 1
+  },
+  {
+   "id": 3119,
+   "date": "2024-09-09",
+   "slug": "puntos-cruciales-que-debes-saber-de-las-soluciones-fiscales",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/puntos-cruciales-que-debes-saber-de-las-soluciones-fiscales/",
+   "titulo": "Puntos cruciales que no puedes pasar por alto de las soluciones fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3124,
+   "date": "2024-09-06",
+   "slug": "tecnicas-para-hablar-en-publico-sin-miedo",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/tecnicas-para-hablar-en-publico-sin-miedo/",
+   "titulo": "Técnicas para hablar en público sin miedo",
+   "categoria": 33
+  },
+  {
+   "id": 3115,
+   "date": "2024-09-04",
+   "slug": "3-aspectos-clave-del-impuesto-a-los-hidrocarburos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/3-aspectos-clave-del-impuesto-a-los-hidrocarburos/",
+   "titulo": "3 aspectos clave del impuesto a los hidrocarburos que debes conocer",
+   "categoria": 1
+  },
+  {
+   "id": 3113,
+   "date": "2024-09-03",
+   "slug": "acuerdos-de-pago-ante-la-dgii-sobre-obligaciones-tributarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/acuerdos-de-pago-ante-la-dgii-sobre-obligaciones-tributarias/",
+   "titulo": "Obligaciones tributarias sobre las cuales se puede o no solicitar acuerdos de pago ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3094,
+   "date": "2024-08-28",
+   "slug": "correcciones-al-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/correcciones-al-e-cf/",
+   "titulo": "Ajustes o correcciones al e-CF: ¿Cuáles pueden hacerse mediante nota débito o crédito electrónica?",
+   "categoria": 1
+  },
+  {
+   "id": 3091,
+   "date": "2024-08-26",
+   "slug": "obligados-a-inscribirse-al-rnc",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligados-a-inscribirse-al-rnc/",
+   "titulo": "¿Quiénes están obligados a inscribirse al RNC y cómo pueden realizar este proceso?",
+   "categoria": 1
+  },
+  {
+   "id": 3080,
+   "date": "2024-08-21",
+   "slug": "explorando-las-4-facultades-de-la-dgii-segun-el-codigo-tributario",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/explorando-las-4-facultades-de-la-dgii-segun-el-codigo-tributario/",
+   "titulo": "Explorando las 4 facultades de la DGII según el Código Tributario",
+   "categoria": 1
+  },
+  {
+   "id": 3075,
+   "date": "2024-08-20",
+   "slug": "esto-debes-saber-sobre-el-rst-basado-en-ingresos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/esto-debes-saber-sobre-el-rst-basado-en-ingresos/",
+   "titulo": "Esto debes saber sobre el RST basado en ingresos",
+   "categoria": 1
+  },
+  {
+   "id": 3078,
+   "date": "2024-08-19",
+   "slug": "aspectos-a-considerar-para-el-reporte-pais-por-pais",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/aspectos-a-considerar-para-el-reporte-pais-por-pais/",
+   "titulo": "Aspectos fundamentales a considerar sobre el reporte país por país",
+   "categoria": 1
+  },
+  {
+   "id": 3071,
+   "date": "2024-08-16",
+   "slug": "especializaciones-en-contaduria",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/especializaciones-en-contaduria/",
+   "titulo": "¿Cuáles son las especializaciones en contaduría?",
+   "categoria": 33
+  },
+  {
+   "id": 3067,
+   "date": "2024-08-14",
+   "slug": "conociendo-los-diferentes-tipos-de-contribuyentes",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/conociendo-los-diferentes-tipos-de-contribuyentes/",
+   "titulo": "Conociendo los diferentes tipos de contribuyentes para efectos fiscales",
+   "categoria": 1
+  },
+  {
+   "id": 3064,
+   "date": "2024-08-13",
+   "slug": "guia-sobre-declaraciones-en-cero-o-informativas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/guia-sobre-declaraciones-en-cero-o-informativas/",
+   "titulo": "Guía sobre declaraciones en cero o informativas que deben presentarse ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 3061,
+   "date": "2024-08-12",
+   "slug": "caracteristicas-del-impuesto-selectivo-al-consumo",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/caracteristicas-del-impuesto-selectivo-al-consumo/",
+   "titulo": "Identificando las características principales del impuesto selectivo al consumo —ISC—",
+   "categoria": 1
+  },
+  {
+   "id": 3057,
+   "date": "2024-08-09",
+   "slug": "apps-para-hacer-listas-de-tareas",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/apps-para-hacer-listas-de-tareas/",
+   "titulo": "Las 5 mejores apps para gestionar tus listas de tareas: ¡mantén todo bajo control!",
+   "categoria": 33
+  },
+  {
+   "id": 3054,
+   "date": "2024-08-08",
+   "slug": "conciliacion-bancaria-contabilidad",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/conciliacion-bancaria-contabilidad/",
+   "titulo": "Conoce todo sobre la conciliación bancaria",
+   "categoria": 19
+  },
+  {
+   "id": 3045,
+   "date": "2024-08-07",
+   "slug": "tratamiento-de-saldo-a-favor-en-anticipo-de-isr",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/tratamiento-de-saldo-a-favor-en-anticipo-de-isr/",
+   "titulo": "Alternativas y condiciones para el tratamiento del saldo a favor en anticipo de ISR",
+   "categoria": 1
+  },
+  {
+   "id": 3050,
+   "date": "2024-08-05",
+   "slug": "responsabilidad-solidaria-de-la-obligacion-tributaria",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/responsabilidad-solidaria-de-la-obligacion-tributaria/",
+   "titulo": "Modifican el Código Tributario respecto de la responsabilidad solidaria de la obligación tributaria",
+   "categoria": 1
+  },
+  {
+   "id": 3030,
+   "date": "2024-08-02",
+   "slug": "tecnicas-de-concentracion",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/tecnicas-de-concentracion/",
+   "titulo": "8 técnicas de concentración para estudiar mejor ¡Dile adiós a las distracciones!",
+   "categoria": 33
+  },
+  {
+   "id": 3032,
+   "date": "2024-08-01",
+   "slug": "terminos-tributarios-contabilidad",
+   "url": "https://siemprealdia.co/republica-dominicana/estudiantes/terminos-tributarios-contabilidad/",
+   "titulo": "Los 12 términos tributarios más empleados en contaduría",
+   "categoria": 33
+  },
+  {
+   "id": 3023,
+   "date": "2024-07-30",
+   "slug": "censo-del-contribuyente-de-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/censo-del-contribuyente-de-la-dgii/",
+   "titulo": "Inicia censo del contribuyente de la DGII: medida para reducir la evasión fiscal",
+   "categoria": 1
+  },
+  {
+   "id": 3009,
+   "date": "2024-07-26",
+   "slug": "propuestas-del-crees-para-la-reforma-fiscal-2024",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/propuestas-del-crees-para-la-reforma-fiscal-2024/",
+   "titulo": "Propuestas del CREES para la reforma tributaria 2024 disminuirían el ITBIS y el ISR",
+   "categoria": 1
+  },
+  {
+   "id": 2991,
+   "date": "2024-07-24",
+   "slug": "presentacion-de-la-declaracion-dior-ante-la-dgii",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/presentacion-de-la-declaracion-dior-ante-la-dgii/",
+   "titulo": "¿Quiénes deben presentar la declaración DIOR ante la DGII y en qué plazos?",
+   "categoria": 1
+  },
+  {
+   "id": 2989,
+   "date": "2024-07-23",
+   "slug": "pago-de-contribucion-y-coprocesamiento-de-residuos-solidos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/pago-de-contribucion-y-coprocesamiento-de-residuos-solidos/",
+   "titulo": "Características de la declaración y pago de la contribución y coprocesamiento de residuos sólidos",
+   "categoria": 1
+  },
+  {
+   "id": 2987,
+   "date": "2024-07-22",
+   "slug": "obligaciones-fiscales-de-las-asociaciones-sin-fines-de-lucro",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligaciones-fiscales-de-las-asociaciones-sin-fines-de-lucro/",
+   "titulo": "Identificando los deberes formales y obligaciones tributarias de las asociaciones sin fines de lucro",
+   "categoria": 1
+  },
+  {
+   "id": 2977,
+   "date": "2024-07-17",
+   "slug": "obligados-a-presentar-estudio-de-precios-de-transferencia",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/obligados-a-presentar-estudio-de-precios-de-transferencia/",
+   "titulo": "Reporte local o estudio de precios de transferencia: obligados y plazos para presentarlo",
+   "categoria": 1
+  },
+  {
+   "id": 2970,
+   "date": "2024-07-16",
+   "slug": "conoce-los-puntos-clave-en-la-presentacion-del-formato-647",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/conoce-los-puntos-clave-en-la-presentacion-del-formato-647/",
+   "titulo": "Conoce los puntos clave en la presentación del formato 647 por los sujetos obligados no financieros",
+   "categoria": 1
+  },
+  {
+   "id": 2959,
+   "date": "2024-07-15",
+   "slug": "desglosando-los-aspectos-fundamentales-del-itbis",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/desglosando-los-aspectos-fundamentales-del-itbis/",
+   "titulo": "Desglosando los aspectos fundamentales del ITBIS",
+   "categoria": 1
+  },
+  {
+   "id": 2966,
+   "date": "2024-07-10",
+   "slug": "dgii-lanzara-compilado-de-consultas-tecnicas-2006-2023",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-lanzara-compilado-de-consultas-tecnicas-2006-2023/",
+   "titulo": "DGII anuncia que ya está disponible compilado de consultas técnicas 2006-2023",
+   "categoria": 1
+  },
+  {
+   "id": 2963,
+   "date": "2024-07-10",
+   "slug": "dgii-presenta-su-herramienta-scoring-tributario",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-presenta-su-herramienta-scoring-tributario/",
+   "titulo": "Contribuyentes pueden consultar su nivel de cumplimiento en la nueva herramienta Scoring Tributario",
+   "categoria": 1
+  },
+  {
+   "id": 2957,
+   "date": "2024-07-09",
+   "slug": "llega-el-primer-entre-contadores-a-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/llega-el-primer-entre-contadores-a-republica-dominicana/",
+   "titulo": "¡Entre Contadores llega por primera vez a Santo Domingo! Un evento exclusivo de Alegra",
+   "categoria": 19
+  },
+  {
+   "id": 2941,
+   "date": "2024-07-09",
+   "slug": "5-puntos-del-impuesto-sobre-retribuciones-complementarias",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/5-puntos-del-impuesto-sobre-retribuciones-complementarias/",
+   "titulo": "5 puntos clave del impuesto sustitutivo sobre retribuciones complementarias",
+   "categoria": 1
+  },
+  {
+   "id": 2946,
+   "date": "2024-07-08",
+   "slug": "ciberseguridad-en-republica-dominicana",
+   "url": "https://siemprealdia.co/republica-dominicana/contabilidad/ciberseguridad-en-republica-dominicana/",
+   "titulo": "Ciberseguridad en República Dominicana: recomendaciones en la gestión y documentación contable",
+   "categoria": 19
+  },
+  {
+   "id": 2930,
+   "date": "2024-07-03",
+   "slug": "recomendaciones-para-presentar-declaraciones-rectificativas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/recomendaciones-para-presentar-declaraciones-rectificativas/",
+   "titulo": "Recomendaciones generales para la presentación de declaraciones rectificativas",
+   "categoria": 1
+  },
+  {
+   "id": 2928,
+   "date": "2024-07-02",
+   "slug": "medios-o-mecanismos-para-declaracion-y-pago-de-impuestos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/medios-o-mecanismos-para-declaracion-y-pago-de-impuestos/",
+   "titulo": "Medios o mecanismos para cumplir con la declaración y pago de impuestos ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 2932,
+   "date": "2024-06-27",
+   "slug": "licencias-relacionadas-con-isc-de-alcoholes-y-tabaco",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/licencias-relacionadas-con-isc-de-alcoholes-y-tabaco/",
+   "titulo": "Publican listados actualizados de licencias oficiales relacionadas con ISC de alcoholes y tabaco",
+   "categoria": 1
+  },
+  {
+   "id": 2923,
+   "date": "2024-06-25",
+   "slug": "dgii-hace-llamado-sobre-facturacion-electronica-obligatoria",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-hace-llamado-sobre-facturacion-electronica-obligatoria/",
+   "titulo": "DGII hace llamado sobre facturación electrónica obligatoria",
+   "categoria": 1
+  },
+  {
+   "id": 2913,
+   "date": "2024-06-24",
+   "slug": "rst-basado-en-compras",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/rst-basado-en-compras/",
+   "titulo": "RST basado en compras: 4 puntos esenciales que no puedes ignorar",
+   "categoria": 1
+  },
+  {
+   "id": 2892,
+   "date": "2024-06-18",
+   "slug": "estas-son-las-obligaciones-tributarias-en-julio-2024",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/estas-son-las-obligaciones-tributarias-en-julio-2024/",
+   "titulo": "Obligaciones tributarias en julio 2024: estas son las fechas que no puedes olvidar",
+   "categoria": 1
+  },
+  {
+   "id": 2883,
+   "date": "2024-06-12",
+   "slug": "montos-especificos-para-isc-de-cigarrillos-y-alcoholes",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/montos-especificos-para-isc-de-cigarrillos-y-alcoholes/",
+   "titulo": "Montos específicos para ISC que aplicarán entre enero y marzo de 2025",
+   "categoria": 1
+  },
+  {
+   "id": 2866,
+   "date": "2024-06-12",
+   "slug": "declaraciones-juradas-de-personas-fisicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/declaraciones-juradas-de-personas-fisicas/",
+   "titulo": "Declaraciones juradas de personas físicas: identifica y evita incumplimientos ante la DGII",
+   "categoria": 1
+  },
+  {
+   "id": 2850,
+   "date": "2024-06-05",
+   "slug": "tres-metodos-para-facturar-electronicamente-o-emitir-e-cf",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/tres-metodos-para-facturar-electronicamente-o-emitir-e-cf/",
+   "titulo": "Tres son los métodos para facturar electrónicamente o emitir comprobantes fiscales electrónicos",
+   "categoria": 1
+  },
+  {
+   "id": 2840,
+   "date": "2024-05-31",
+   "slug": "lo-que-se-ha-dicho-recientemente-sobre-la-reforma-fiscal",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/lo-que-se-ha-dicho-recientemente-sobre-la-reforma-fiscal/",
+   "titulo": "Lo que se ha dicho sobre la reforma fiscal en estos últimos días",
+   "categoria": 1
+  },
+  {
+   "id": 2836,
+   "date": "2024-05-29",
+   "slug": "identifica-las-declaraciones-juradas-de-personas-juridicas",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/identifica-las-declaraciones-juradas-de-personas-juridicas/",
+   "titulo": "Declaraciones juradas de personas jurídicas: ¿Cuáles podrían aplicar a estos contribuyentes?",
+   "categoria": 1
+  },
+  {
+   "id": 2833,
+   "date": "2024-05-27",
+   "slug": "acuerdo-con-panama-sobre-prevencion-de-lavado-de-activos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/acuerdo-con-panama-sobre-prevencion-de-lavado-de-activos/",
+   "titulo": "Se firma acuerdo entre República Dominicana y Panamá sobre prevención de lavado de activos",
+   "categoria": 1
+  },
+  {
+   "id": 2801,
+   "date": "2024-05-23",
+   "slug": "dgii-publico-aviso-sobre-baja-administrativa-en-rnc",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/dgii-publico-aviso-sobre-baja-administrativa-en-rnc/",
+   "titulo": "DGII publica aviso informativo sobre baja administrativa de personas jurídicas en el RNC",
+   "categoria": 1
+  },
+  {
+   "id": 2793,
+   "date": "2024-05-22",
+   "slug": "comprende-las-etapas-del-ciclo-de-la-vida-del-contribuyente",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/comprende-las-etapas-del-ciclo-de-la-vida-del-contribuyente/",
+   "titulo": "Comprende las etapas del ciclo de la vida del contribuyente en República Dominicana",
+   "categoria": 1
+  },
+  {
+   "id": 2776,
+   "date": "2024-05-20",
+   "slug": "actividades-eventuales-del-ciclo-del-contribuyente",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/actividades-eventuales-del-ciclo-del-contribuyente/",
+   "titulo": "Actividades eventuales u ocasionales ante la DGII que forman parte del ciclo del contribuyente",
+   "categoria": 1
+  },
+  {
+   "id": 2767,
+   "date": "2024-05-16",
+   "slug": "solicitud-de-exclusion-temporal-del-impuesto-sobre-activos",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/solicitud-de-exclusion-temporal-del-impuesto-sobre-activos/",
+   "titulo": "¿Cuándo y cómo solicitar una exención o exclusión temporal del impuesto sobre activos?",
+   "categoria": 1
+  },
+  {
+   "id": 2751,
+   "date": "2024-05-15",
+   "slug": "sistema-tributario-dominicano",
+   "url": "https://siemprealdia.co/republica-dominicana/impuestos/sistema-tributario-dominicano/",
+   "titulo": "¿Qué es el sistema tributario dominicano y cómo es su estructura?",
+   "categoria": 1
+  }
+ ]
+}
