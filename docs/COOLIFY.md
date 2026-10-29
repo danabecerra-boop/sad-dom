@@ -115,7 +115,12 @@ deja las últimas líneas de `/tmp/jobs.log`.
 
 ## 7. Cerrar el cron viejo
 
-Si el pipeline sigue corriendo además en el VPS, hay **dos productores** escribiendo en el mismo
-WordPress: dos piezas del mismo tema compitiendo, que es exactamente la canibalización que el plan
-evita. Antes de dar el deploy por bueno, desactivar los jobs en el host anterior
-(`hermes cron pause <nombre>` o quitarlos del instalador del VPS).
+**Comprobado el 29-10-2026: no hay cron viejo que apagar.** El pipeline nunca corrió en el VPS —`/opt`
+tiene `comunidades-alegra`, `growth-radar`, `sad-social` y `social-radar`, y el cron del sistema no
+tiene nada de SAD DOM— ni está programado en la PC. Hasta hoy el pipeline solo se ejecutó a mano, así
+que el contenedor es el primer lugar donde va a correr solo.
+
+La advertencia sigue valiendo para el futuro: si algún día conviven el contenedor y otro host con los
+mismos jobs, hay **dos productores** escribiendo en el mismo WordPress y dos piezas del mismo tema
+compitiendo. Antes de dar un deploy por bueno en esa situación, pausar el otro (`hermes cron pause
+<nombre>`).

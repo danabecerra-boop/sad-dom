@@ -75,6 +75,25 @@ def guardar(d):
     json.dump(d, open(MARCA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 
+def publicadas_por_el_agente():
+    """IDs que el pipeline registró como publicados hoy.
+
+    Una publicación del equipo editorial no es una publicación del agente. Contarlas juntas haría
+    que la garantía diaria diera el día por cubierto cuando el agente no produjo nada: medido el
+    29-10-2026, el portal tenía dos piezas publicadas por el equipo y el pipeline ninguna.
+    """
+    ruta = os.path.join(HOME, "data", "estado.json")
+    hoy = datetime.now(TZ_SITIO).strftime("%Y-%m-%d")
+    ids = set()
+    try:
+        for p in json.load(open(ruta, encoding="utf-8")).get("publicaciones", []):
+            if str(p.get("fecha", "")).startswith(hoy):
+                ids.add(p.get("wp_post_id"))
+    except Exception:
+        pass
+    return ids
+
+
 def hubo_aviso_hoy():
     """¿Ya salió un mensaje al canal hoy? Lo escribe notificar.enviar en cada envío real."""
     ruta = os.path.join(HOME, "data", "avisos_enviados.jsonl")
@@ -154,26 +173,34 @@ def main():
         d["aviso_enviado"] = True       # el pipeline ya avisó al publicar
         guardar(d)
 
-    if hoy:
+    propias = publicadas_por_el_agente()
+    del_agente = [p for p in hoy if p.get("id") in propias]
+    del_equipo = [p for p in hoy if p.get("id") not in propias]
+    if del_agente:
+        print(f"hoy el agente publicó {len(del_agente)} pieza(s)"
+              + (f" · el equipo publicó {len(del_equipo)}" if del_equipo else ""))
+    elif del_equipo:
+        print(f"hoy publicó el equipo ({len(del_equipo)}), no el agente: la pieza del agente sigue pendiente")
+
+    if del_agente:
         if not d["aviso_enviado"] and not revisar:
             lineas = ["✅ *SAD DOM — pieza del día publicada*", ""]
-            for p in hoy[:3]:
+            for p in del_agente[:3]:
                 titulo = (p.get("title") or {}).get("rendered", "")
                 lineas.append(f"· {titulo}")
                 lineas.append(f"  {p.get('link')}")
             lineas.append("")
-            lineas.append(f"_{len(hoy)} publicación(es) con fecha de hoy._")
+            lineas.append(f"_{len(del_agente)} publicación(es) del agente hoy._")
             avisar("\n".join(lineas))
             d["aviso_enviado"] = True
-            d["publicado"] = [p.get("id") for p in hoy]
+            d["publicado"] = [p.get("id") for p in del_agente]
             guardar(d)
             print(f"aviso enviado: {len(hoy)} publicación(es) hoy")
         else:
-            print(f"hoy hay {len(hoy)} publicación(es)"
-                  + (" · modo revisión: no se avisa" if revisar else " · el aviso ya salió"))
+            print("modo revisión: no se avisa" if revisar else "el aviso ya salió")
         return 0
 
-    # No hay publicación hoy.
+    # No hay publicación DEL AGENTE hoy (las del equipo no cuentan como propias).
     listos = borradores_listos()
     print(f"sin publicación hoy · borradores con compuertas en verde: {len(listos)}")
     margen = datetime.now(TZ_SITIO).hour * 60 + datetime.now(TZ_SITIO).minute
