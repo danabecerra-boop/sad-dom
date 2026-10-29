@@ -21,7 +21,8 @@ Uso:
 import json, os, sys, time, base64, subprocess, tempfile, argparse, urllib.request, urllib.parse
 
 HOME = os.environ.get("SAD_DOM_HOME") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CRED = os.path.expanduser("~/ga4-credentials.json")
+CRED = (os.environ.get("GA4_CREDENTIALS_PATH")
+        or os.path.expanduser("~/ga4-credentials.json"))
 TOKEN_CACHE = os.path.join(HOME, "data", ".gsc_token.json")
 API = "https://searchconsole.googleapis.com/webmasters/v3"
 # Un solo token para las dos APIs: el service account lo es también de GA4, así que se piden

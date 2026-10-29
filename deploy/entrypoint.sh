@@ -22,12 +22,11 @@ log() { printf '[sad-dom] %s\n' "$*"; }
 # sin reconstruir la imagen. Se listan solo las claves que el pipeline lee.
 ENV_FILE="$SAD_DOM_HOME/.env"
 : > "$ENV_FILE.chunks"
-for k in WP_USER WP_APP_PASSWORD WP_BASE_URL WP_AUTH_HEADER \
+for k in WP_USER WP_APP_PASSWORD WP_SITE_URL WP_AUTH_HEADER \
          GCHAT_WEBHOOK_SADDOM \
-         LITELLM_API_KEY LITELLM_BASE_URL SAD_DOM_MODEL \
-         SAD_DOM_AUTOPUBLICAR_HASTA SAD_DOM_ESPERA_VERIFICACION \
-         GA4_CREDENTIALS_PATH GOOGLE_APPLICATION_CREDENTIALS \
-         GSC_SITE GSC_PREFIX; do
+         LITELLM_API_KEY LITELLM_BASE_URL \
+         SAD_DOM_AUTOPUBLICAR_HASTA \
+         GA4_CREDENTIALS_PATH GSC_SITE GSC_PREFIX; do
     eval "v=\${$k:-}"
     [ -n "$v" ] && printf '%s=%s\n' "$k" "$v" >> "$ENV_FILE.chunks"
 done
@@ -41,6 +40,23 @@ for k in WP_USER WP_APP_PASSWORD GCHAT_WEBHOOK_SADDOM LITELLM_API_KEY; do
     eval "v=\${$k:-}"
     [ -z "$v" ] && log "AVISO: $k sin valor — esa función no va a operar"
 done
+
+# Hermes vive en /opt/data: ahí van su .env y su config de modelo. Solo se escribe lo que falta,
+# para no pisar una configuración hecha desde el panel.
+mkdir -p /opt/data
+if [ -n "${LITELLM_API_KEY:-}" ]; then
+    grep -q '^LITELLM_API_KEY=' /opt/data/.env 2>/dev/null || \
+        printf 'LITELLM_API_KEY=%s\n' "$LITELLM_API_KEY" >> /opt/data/.env
+fi
+if [ ! -f /opt/data/config.yaml ]; then
+    cat > /opt/data/config.yaml <<YAML
+model:
+  default: "${SAD_DOM_MODEL:-deepseek/deepseek-v4-flash}"
+  provider: "custom"
+  base_url: "${LITELLM_BASE_URL:-https://alegra-litellm.alegra.com/v1}"
+YAML
+    log "config de modelo creada (primer arranque)"
+fi
 
 # --- 2. Estado de trabajo ------------------------------------------------------------------
 mkdir -p "$SAD_DOM_HOME/data/inbox" "$SAD_DOM_HOME/data/drafts" "$SAD_DOM_HOME/data/auditoria" \
