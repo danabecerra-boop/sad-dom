@@ -1,0 +1,32 @@
+# --- Lo que NUNCA entra en la imagen -------------------------------------------------------
+# Un .env ignorado por git entra igual a la imagen si un COPY lo alcanza, y ahí queda en una capa
+# que cualquiera con acceso al registro puede leer. Esto es el candado del build, no el de git.
+.env
+.env.*
+!.env.example
+*-credentials.json
+*service-account*.json
+ga4-credentials.json
+
+# --- Estado y salidas que se regeneran ------------------------------------------------------
+.git
+.gitignore
+.githooks
+logs/
+data/drafts/
+data/investigacion/tmp/
+data/investigacion/*.pdf
+data/investigacion/*.txt
+data/imagenes/
+data/auditoria/*.json
+data/estado.json
+data/plan_editorial.json
+data/plan_del_dia.json
+data/reclamos/
+tmp/
+__pycache__/
+*.pyc
+_vivo_check.html
+_chk*.html
+docs/
+sad-dom-work/

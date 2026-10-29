@@ -106,6 +106,12 @@ git config core.hooksPath .githooks  # candado de secretos (no se hereda: hay qu
 Los secretos viven en `.env` (ver `.env.example`). `git config core.hooksPath .githooks` es
 obligatorio en cada clon: sin eso el hook existe pero nadie lo ejecuta.
 
+## Despliegue
+
+En contenedor (Coolify): ver `docs/COOLIFY.md`. El `Dockerfile` se apoya en la imagen oficial de
+Hermes y `deploy/entrypoint.sh` reconstruye el `.env` desde las variables del panel, siembra el estado
+y registra los jobs en el primer arranque.
+
 ## Regla de oro
 
 El agente no se autoaprueba: las compuertas no se relajan y una cifra en `datos_por_verificar` no

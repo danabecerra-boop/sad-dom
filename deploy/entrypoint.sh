@@ -1,0 +1,74 @@
+#!/bin/sh
+# Arranque de SAD DOM en contenedor.
+#
+# Hace tres cosas antes de cederle el control a s6:
+#   1. Reconstruye /opt/sad-dom/.env desde las variables de entorno (los secretos viven en Coolify,
+#      no en la imagen ni en el repo).
+#   2. Siembra el estado de trabajo que el pipeline espera encontrar (data/ y data/inbox/).
+#   3. Instala las skills y registra los jobs de cron, una sola vez: `hermes cron create` escribe en
+#      /opt/data, que es volumen, así que sobreviven a los redeploys.
+#
+# Todo es idempotente: si el contenedor se reinicia, no duplica nada.
+
+set -eu
+
+SAD_DOM_HOME="${SAD_DOM_HOME:-/opt/sad-dom}"
+export SAD_DOM_HOME
+
+log() { printf '[sad-dom] %s\n' "$*"; }
+
+# --- 1. .env desde el entorno --------------------------------------------------------------
+# Se escribe completo cada arranque: así, si una variable cambia en Coolify, el contenedor la toma
+# sin reconstruir la imagen. Se listan solo las claves que el pipeline lee.
+ENV_FILE="$SAD_DOM_HOME/.env"
+: > "$ENV_FILE.chunks"
+for k in WP_USER WP_APP_PASSWORD WP_BASE_URL WP_AUTH_HEADER \
+         GCHAT_WEBHOOK_SADDOM \
+         LITELLM_API_KEY LITELLM_BASE_URL SAD_DOM_MODEL \
+         SAD_DOM_AUTOPUBLICAR_HASTA SAD_DOM_ESPERA_VERIFICACION \
+         GA4_CREDENTIALS_PATH GOOGLE_APPLICATION_CREDENTIALS \
+         GSC_SITE GSC_PREFIX; do
+    eval "v=\${$k:-}"
+    [ -n "$v" ] && printf '%s=%s\n' "$k" "$v" >> "$ENV_FILE.chunks"
+done
+mv "$ENV_FILE.chunks" "$ENV_FILE"
+chmod 600 "$ENV_FILE"
+log "variables escritas en .env: $(grep -c '=' "$ENV_FILE" || true)"
+
+# Aviso explícito de lo que falta: un pipeline sin webhook no avisa, y eso no se nota hasta que
+# nadie se entera de nada.
+for k in WP_USER WP_APP_PASSWORD GCHAT_WEBHOOK_SADDOM LITELLM_API_KEY; do
+    eval "v=\${$k:-}"
+    [ -z "$v" ] && log "AVISO: $k sin valor — esa función no va a operar"
+done
+
+# --- 2. Estado de trabajo ------------------------------------------------------------------
+mkdir -p "$SAD_DOM_HOME/data/inbox" "$SAD_DOM_HOME/data/drafts" "$SAD_DOM_HOME/data/auditoria" \
+         "$SAD_DOM_HOME/data/investigacion" "$SAD_DOM_HOME/data/radar" "$SAD_DOM_HOME/logs"
+[ -f "$SAD_DOM_HOME/data/estado.json" ] || echo '{"publicaciones": []}' > "$SAD_DOM_HOME/data/estado.json"
+log "estado de trabajo en $SAD_DOM_HOME/data"
+
+# --- 3. Skills y jobs ----------------------------------------------------------------------
+# Las skills del repo viven en /opt/data/skills (volumen), que es donde Hermes las busca.
+for s in sad-dom-blog sad-dom-auditor; do
+    if [ -d "$SAD_DOM_HOME/skills/$s" ]; then
+        mkdir -p "/opt/data/skills/alegra"
+        cp -r "$SAD_DOM_HOME/skills/$s" "/opt/data/skills/alegra/" 2>/dev/null || \
+            log "no se pudo copiar la skill $s"
+    fi
+done
+
+if command -v hermes >/dev/null 2>&1; then
+    if sh "$SAD_DOM_HOME/deploy/instalar_jobs.sh" >/tmp/jobs.log 2>&1; then
+        log "jobs verificados: $(grep -c '^  +' /tmp/jobs.log || true) nuevo(s), $(grep -c '^  =' /tmp/jobs.log || true) ya existían"
+    else
+        log "AVISO: el instalador de jobs falló — revisar /tmp/jobs.log"
+        tail -5 /tmp/jobs.log 2>/dev/null || true
+    fi
+else
+    log "AVISO: no encuentro el CLI de Hermes; los jobs no se registran"
+fi
+
+# --- 4. s6 ---------------------------------------------------------------------------------
+log "arrancando el árbol de supervisión"
+exec /init /opt/hermes/docker/main-wrapper.sh "$@"
