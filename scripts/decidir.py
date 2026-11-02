@@ -882,10 +882,15 @@ def decidir():
     # Cada tarea trae campos que el productor NO usa y que pesan: `evidencia` (las señales crudas
     # de GSC/keywords) y `razones` (la explicación de por qué se eligió). Se recortan: para decidir
     # y escribir alcanza con esto. Baja el digest a la mitad otra vez.
+    # `wp_post_id`, `url_canonica` y `categoria_id` no son adorno: sin ellos el productor no sabe
+    # sobre qué URL trabajar y una ACTUALIZAR termina creando `<slug>-revision`, la URL duplicada
+    # que ya costó una pieza. Se perdían al adelgazar el plan para el digest.
     CAMPOS_QUE_SIRVEN = (
         "task_id", "cola", "origen", "accion", "accion_especifica", "urgencia", "slug",
         "slug_sugerido", "titulo", "keyword_principal", "contexto", "brief", "tipo",
         "con_plazo", "al_frente", "peso", "impacto", "orden_seo", "prioridad",
+        "wp_post_id", "url_canonica", "url", "categoria_id", "palabras_original", "gsc",
+        "potencial_clics_mes", "razones",
     )
 
     def _adelgazar(t):

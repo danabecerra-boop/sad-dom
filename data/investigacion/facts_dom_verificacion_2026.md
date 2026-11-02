@@ -134,3 +134,25 @@ aquí con su cita literal. Corpus descargado en `C:/Users/danaa/sad-dom/data/inv
    PDF escaneado leído por OCR, y cifras de zonas francas/hoteles de fuente secundaria).
 3. Las citas de tablas o de páginas con salto de página se escriben por tramos literales unidos con `…`,
    nunca como una frase inventada que suene a la norma.
+
+---
+
+## Añadido 2026-11-02 — guía del Código de Trabajo (borrador dom-cola2-032)
+
+Cotejo de la pieza `dom-cola2-032` contra el PDF oficial del Código de Trabajo y su Reglamento en
+`mt.gob.do`. Ocho hechos nuevos, dos de ellos desbloquean cálculos que hasta ahora se dejaban fuera
+de los artículos por falta de fuente.
+
+| tema | dato | estado | fuente (cita literal) |
+|---|---|---|---|
+| Laboral | **Divisor del salario diario: mensual ÷ 23,83 · quincenal ÷ 11,91 · semanal ÷ 5,5.** No es práctica contable: está en el Reglamento 258-93, arts. 14 y 32 (mod. Decreto 565-99) | CONFIRMADO | «Cuando la remuneración del trabajador es valorada por mes, se dividirá el importe total de los salarios devengados durante el último año o fracción de año anterior a la terminación del contrato, entre el número de meses trabajados y el cuociente se dividirá a su vez entre veintitrés punto ochenta y tres (23.83)» |
+| Laboral | **Bonificación legal: 10 %** de las utilidades netas anuales; tope individual **45 días** (< 3 años) y **60 días** (≥ 3 años); pago **entre 90 y 120 días** del cierre | CONFIRMADO | «Es obligatorio para toda empresa otorgar una participación equivalente al diez por ciento de las utilidades o beneficios netos anuales… cuarenta y cinco días de salario ordinario para aquellos que hayan prestado servicios por menos de tres años, y de sesenta días…» (art. 223) |
+| Laboral | Exentos de la bonificación: agrícolas, agrícola-industriales, industriales, forestales y mineras en sus **primeros tres años**; agrícolas con capital ≤ RD$1.000.000; **zonas francas** | CONFIRMADO | «Quedan exceptuados de pagar el salario de participación en los beneficios: 1. Las empresas agrícolas… durante sus primeros tres años… 3. Las empresas de zonas francas.» (art. 226) |
+| Laboral | **Descanso semanal: la opción es del trabajador**, no de la empresa | CONFIRMADO | «Si el trabajador presta servicio en el período de su descanso semanal, **puede optar** entre recibir su salario ordinario aumentado en un ciento por ciento o disfrutar… de un descanso compensatorio» (art. 164) |
+| Laboral | Regalía pascual: no gravable, **no embargable**, y la exención aplica aunque supere los 5 salarios mínimos | CONFIRMADO | «El salario de Navidad no es susceptible de gravamen, embargo, cesión o venta, ni está sujeto al impuesto sobre la renta… Esta disposición se aplica aunque el monto pagado sea mayor de los cinco (5) salarios mínimos» (art. 222 y párrafo, Ley 204-97) |
+| ⛔ | **Tope en pesos de la regalía**: el Código dice «cinco salarios mínimos» sin decir cuál (TSS, tabla por tamaño de empresa o sectorial). **No publicar un monto** | NO VERIFICABLE | «en ningún caso el salario de Navidad será mayor del monto de cinco salarios mínimos legalmente establecido» (art. 219) |
+| ⛔ | **Tabla de riesgo del SRL por actividad**: el Catálogo de Riesgos lo actualiza el MIT (Decreto 287-26, categorías I a IV, CNAE-2019) y no está publicado. Se afirma 1 % + 0,1 %-0,3 % según rama; **no** la tasa de una actividad concreta | NO VERIFICABLE | «Categoría de Riesgo I: Aquel en el cual su gravedad potencial es la de generar lesiones que solo requieren de primeros auxilios; generalmente aplica a oficinas…» (Decreto 287-26, art. 18) |
+| ⛔ | **Estado de la reforma al 15-10-2026**: el registro de Diputados la muestra en comisión con prórroga al 13-05-2026; la prensa de agosto reporta perención y reintroducción el 27-08-2026. Seguro: **Ley 16-92 vigente**, sin ley nueva promulgada | NO VERIFICABLE | «14.1 Proyecto de ley orgánica que modifica la Ley núm.16-92… Aprobada la extensión de plazo a la Comisión Permanente de Trabajo en la sesión No.19, Ordinaria, del 13/05/2026» |
+
+**Corrección pendiente en el borrador**: la tabla de recargos decía que «la empresa elige» entre el
+100 % y el descanso compensatorio. El art. 164 da la opción al trabajador.

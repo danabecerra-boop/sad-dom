@@ -137,3 +137,28 @@ host manda: el VPS está en `America/Santo_Domingo` (UTC-4 fijo), no en hora de 
 - **El aviso dice «publicado» y el post sigue en draft** → el notificador está decidiendo por
   `accion` en vez de por el estado confirmado. Es el peor error posible: el dueño deja de revisar
   justo lo que le dijeron que ya estaba al aire.
+
+## pipeline.py no escribe: compuerta y publica
+
+`python scripts/pipeline.py --tarea <id>` **no produce el artículo**. Espera el borrador en
+`data/drafts/<id>.json` y si no existe termina en EST 3 con «no existe el borrador». El artículo lo
+escribe el agente del job (`sad-dom-producir`, con este skill y el prompt maestro); el script corre
+después las tres compuertas, aplica sobre la URL existente y avisa al canal.
+
+Corolario: para producir a mano hay que hacer los dos pasos en ese orden — escribir el JSON con el
+esquema de `data/drafts/task_001.json` y solo entonces llamar al pipeline. Y el JSON tiene que traer
+`wp_post_id` y `url_canonica`: sin ellos una ACTUALIZAR crea `<slug>-revision`.
+
+## Trampas de las compuertas (medidas el 02-11-2026)
+
+- **`hechos.py` contaba las citas como cifras.** «artículo 80» o «artículo 113-J» salían como
+  «afirmación sin fuente» y bloqueaban piezas correctas. El filtro `SOLO_CITA` las excluye: una cita
+  se comprueba auditando el acto, no contra el archivo de cifras.
+- **`sin_respaldo` es un conteo, no una lista.** El detalle está en `detalle_sin_respaldo`; tratarlo
+  como lista rompía el paso con «object of type int has no len()» y el chequeo se saltaba con un
+  aviso, sin bloquear nada.
+- **Un `datos_por_verificar` no vacío topa el semáforo en AMARILLO**, aunque el artículo no afirme
+  esas cifras. Si la pieza las declara como omisión, es decisión del dueño publicar en AMARILLO; si
+  no, hay que verificarlas y vaciar la lista.
+- **`. ./.env` no sirve:** la contraseña de aplicación de WordPress lleva espacios y el shell
+  intenta ejecutar la segunda palabra. Se lee `clave=valor` línea por línea.

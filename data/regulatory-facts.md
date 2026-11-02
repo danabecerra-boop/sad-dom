@@ -536,3 +536,16 @@ Estos son errores que un artículo de este blog **no puede cometer**:
 9. ❌ Inventar un dígito verificador del RNC, una ley del Registro Industrial o una «Ley 31-23» societaria.
 10. ❌ Usar terminología de Costa Rica (`TRIBU-CR`, `D-104`, `D-150`, `CCSS`, `MTSS`, `FODESAF`, `IVM`, `SEM`, colones) ni de otro país.
 
+### Verificado el 02-11-2026 contra el Código de Trabajo (PDF del Ministerio de Trabajo)
+
+| Dato | Valor | Marca | Fuente |
+|---|---|---|---|
+| Divisor del salario diario (Reglamento 258-93, art. 32) | **23,83** mensual · **11,91** quincenal · **5,5** semanal | ✅ | Reglamento para la aplicación del Código de Trabajo, art. 32, literales c y d (mod. Decreto 565-99) |
+| Preaviso (art. 76) | **7 días** (3-6 meses) · **14 días** (6 meses-1 año) · **28 días** (más de 1 año) | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), art. 76 |
+| Cesantía (art. 80) | **6 días** (3-6 meses) · **13 días** (6 meses-1 año) · **21 días por año** (1-5 años) · **23 días por año** (5 años o más); fracción mayor de 3 meses se paga como 6 o 13 días | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), art. 80 |
+| Cesantía de años anteriores al Código | **15 días** de salario ordinario por año | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), art. 80, último párrafo |
+| Vacaciones (art. 177) | **14 días** laborables (1-5 años) · **18 días** (5 años o más) | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), art. 177 |
+| Salario de Navidad (art. 219) | Duodécima parte del salario ordinario devengado en el año; **tope de 5 salarios mínimos**; excluye horas extras y participación en beneficios | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), art. 219 |
+| Bonificación legal (art. 223) | **10 %** de las utilidades netas anuales; tope individual **45 días** de salario (menos de 3 años) y **60 días** (3 años o más); pago entre **90 y 120 días** tras el cierre | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), arts. 223 y 224 |
+| Salario diario del ejemplo (cálculo) | RD$45.000,00 ÷ 23,83 = RD$1.888,38 | ✅ derivado | Reglamento 258-93, art. 32, literal d, aplicado al salario del ejemplo |
+| Liquidación del ejemplo (cálculo) | 125 días × RD$1.888,38 = RD$236.047,00 | ✅ derivado | 125 días = 28 de preaviso (art. 76) + 84 + 13 de cesantía (art. 80) |
