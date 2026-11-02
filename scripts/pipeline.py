@@ -256,6 +256,17 @@ def estaciones_4_y_5(nombre, publicar=True, espera=45, hasta_qa=False):
     # en NUNCA) reemplazaba igual el artículo vivo: el umbral no protegía nada en las
     # actualizaciones, solo en los artículos nuevos. Si no alcanza, se deja la revisión
     # como borrador para que la owner la revise antes de que toque el vivo.
+    # --- Artículos que el equipo mantiene a mano -------------------------------------------
+    try:
+        _nt = json.load(open(os.path.join(HOME, "data", "no_tocar.json"), encoding="utf-8"))
+        _ids = {int(x["wp_post_id"]) for x in _nt.get("posts", []) if x.get("wp_post_id")}
+        _slugs = {str(x["slug"]) for x in _nt.get("posts", []) if x.get("slug")}
+        if draft.get("wp_post_id") in _ids or str(draft.get("slug") or "") in _slugs:
+            log("EST 5", "✗ NO se publica: el artículo está en data/no_tocar.json (lo mantiene el equipo).")
+            return 7
+    except FileNotFoundError:
+        pass
+
     # --- Compuerta de enfriamiento editorial ------------------------------------------------
     # Un artículo que el equipo actualizó hace pocas semanas no se reescribe: se perdería su
     # revisión y le cambiaría la fecha sin necesidad (pasó el 02-11-2026 con una pieza tocada
