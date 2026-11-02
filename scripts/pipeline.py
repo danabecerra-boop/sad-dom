@@ -256,6 +256,34 @@ def estaciones_4_y_5(nombre, publicar=True, espera=45, hasta_qa=False):
     # en NUNCA) reemplazaba igual el artículo vivo: el umbral no protegía nada en las
     # actualizaciones, solo en los artículos nuevos. Si no alcanza, se deja la revisión
     # como borrador para que la owner la revise antes de que toque el vivo.
+    # --- Compuerta de enfriamiento editorial ------------------------------------------------
+    # Un artículo que el equipo actualizó hace pocas semanas no se reescribe: se perdería su
+    # revisión y le cambiaría la fecha sin necesidad (pasó el 02-11-2026 con una pieza tocada
+    # la semana anterior). Solo una novedad normativa lo justifica, y el productor la declara
+    # con `novedad_normativa: true`.
+    if destino and not draft.get("novedad_normativa"):
+        try:
+            sys.path.insert(0, SCRIPTS)
+            import wp_publish, decidir
+            _e = wp_publish.load_env(os.path.join(HOME, ".env"))
+            _wp = wp_publish.WordPress(_e.get("WP_SITE_URL", ""), _e.get("WP_USER", ""),
+                                       wp_publish.normalize_password(_e.get("WP_USER", ""),
+                                                                     _e.get("WP_APP_PASSWORD", "")))
+            _st, _post = _wp.get_post(int(destino))
+            _mod = (_post or {}).get("modified") if isinstance(_post, dict) else None
+            _dias = decidir.dias_desde(_mod) if _mod else None
+            _min = int(os.environ.get("SAD_DOM_ENFRIAMIENTO_DIAS", "21"))
+            if _dias is not None and _dias < _min:
+                log("EST 5", f"✗ NO se publica: el artículo se actualizó hace {_dias} días "
+                             f"(enfriamiento: {_min}). El equipo lo tocó hace poco.")
+                texto = notificar.mensaje(None, draft, informe, leer("data/estado.json"), "error",
+                                          f"El artículo {destino} se actualizó hace {_dias} días. "
+                                          f"No se reescribe hasta que pasen {_min}, salvo novedad normativa.")
+                notificar.enviar(texto, env, dry=False)
+                return 6
+        except Exception as e:
+            log("EST 5", f"⚠ no se pudo comprobar la fecha del artículo ({e}); se sigue.")
+
     if accion in ("actualizar", "actualiza", "refresh") and destino and estado == "publish":
         log("EST 5", f"la tarea dice ACTUALIZAR: el contenido va al post {destino} "
                      f"({draft.get('url_canonica') or 'URL existente'}), no a uno nuevo.")

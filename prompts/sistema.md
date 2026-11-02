@@ -613,3 +613,12 @@ Ejemplo de objeto:
 
 Si el plan y este prompt se contradicen en algo verificable (categoría, longitud, URL), manda el
 plan; si se contradicen en una cifra o una norma, manda `data/regulatory-facts.md`.
+
+## Enfriamiento editorial (regla dura)
+
+Un artículo que el equipo actualizó en las **últimas tres semanas** no se vuelve a escribir: se
+perdería su revisión y cambiaría la fecha sin necesidad. El planificador los excluye (marca
+`enfriamiento`) y la compuerta de publicación los detiene antes de tocar WordPress (salida 6).
+
+La única excepción es una **novedad normativa** declarada con `novedad_normativa: true`.
+Parámetro: `SAD_DOM_ENFRIAMIENTO_DIAS` (por defecto 21).
