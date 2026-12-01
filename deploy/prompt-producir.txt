@@ -156,3 +156,13 @@ tema de la pieza: H2 que pregunta cómo ayuda, un pedido copiable y el enlace al
 4. El modulo lleva `id="sad-dom-agente-<clave>"`, `data-pais` y `data-articulo` (lo exige el QA).
 5. Deja claro que la determinacion tributaria y la validacion de cifras siguen siendo del contador.
 6. Una vez por articulo, antes de «Articulos relacionados». El QA lo exige como critico.
+
+(ENLACES A HERRAMIENTAS Y DESCARGABLES · OBLIGATORIO) Todo artículo lleva, dentro del texto, al
+menos **un enlace a una herramienta de Alegra** y **uno a un descargable del portal**, con anchor
+descriptivo: el texto del enlace dice qué se obtiene («la guía PRO de cierre contable y fiscal 2026
+(PDF)», «el software contable para tu despacho»). Prohibido «clic aquí», «descargar» o «ver más».
+El catálogo con las URLs verificadas está en `data/recursos.json`: elige la herramienta y el
+descargable que correspondan al tema del artículo, no los pegues al azar ni todos juntos.
+El enlace a la herramienta lleva la UTM (`utm_source=siempre_al_dia`, `utm_medium=referral`,
+`utm_campaign=<país>-herramienta-contable`, `utm_term=enlace-herramienta`, `utm_content=abierta-click`).
+El QA lo exige como crítico: sin herramienta y sin descargable con anchor, la pieza no se publica.

@@ -15,6 +15,10 @@ import os, sys, re, copy
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("SAD_DOM_HOME", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import qa
+# Enlaces del estándar (herramienta + descargable con anchor descriptivo): el fixture los lleva
+# porque el QA los exige como crítico desde el 01-12-2026.
+_ENLACES = ('<p>Para aplicarlo, revisa <a href="https://www.alegra.com/rdominicana/contabilidad/?utm_source=siempre_al_dia&utm_medium=referral&utm_campaign=dom-herramienta-contable&utm_term=enlace-herramienta&utm_content=abierta-click" target="_blank" rel="noopener">el software contable para tu despacho</a> y descarga <a href="https://siemprealdia.co/republica-dominicana/wp-content/uploads/sites/5/2026/11/Ebook-SAD-Cierre-Contable-y-Fiscal-2026-Republica-Dominicana.pptx.pdf" target="_blank" rel="noopener">el ebook de cierre contable y fiscal 2026 (PDF)</a>.</p>')
+
 
 BASE = "https://siemprealdia.co/republica-dominicana"
 SLUG = "costo-de-un-empleado-en-republica-dominicana"
@@ -203,7 +207,7 @@ DRAFT = {
 
 def correr(h, **kw):
     d = copy.deepcopy(DRAFT)
-    d["html"] = h
+    d["html"] = h + _ENLACES
     d.update(kw)
     return qa.revisar(d)
 

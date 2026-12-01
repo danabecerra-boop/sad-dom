@@ -1,0 +1,65 @@
+{
+  "herramientas": [
+    {
+      "nombre": "Alegra Contabilidad",
+      "url": "https://www.alegra.com/rdominicana/contabilidad/?utm_source=siempre_al_dia&utm_medium=referral&utm_campaign=dom-herramienta-contable&utm_term=enlace-herramienta&utm_content=abierta-click",
+      "anchor": "el software contable para tu despacho",
+      "cuando": "registros, conciliaciones y reportes"
+    },
+    {
+      "nombre": "Alegra para contadores",
+      "url": "https://www.alegra.com/rdominicana/contadores/?utm_source=siempre_al_dia&utm_medium=referral&utm_campaign=dom-herramienta-contable&utm_term=enlace-herramienta&utm_content=abierta-click",
+      "anchor": "Alegra para despachos con varios RNC",
+      "cuando": "gestión de varios clientes"
+    },
+    {
+      "nombre": "Alegra Bot",
+      "url": "https://www.alegra.com/rdominicana/ia/agente/?utm_source=siempre_al_dia&utm_medium=referral&utm_campaign=dom_allpmkt-agente-ia-alegra-global_agente&utm_term=bloque-agente&utm_content=abierta-click",
+      "anchor": "el asistente de IA para contadores",
+      "cuando": "siempre, en el bloque de Alegra Bot"
+    }
+  ],
+  "descargables": [
+    {
+      "nombre": "Ebook cierre contable y fiscal 2026 RD",
+      "tema": [
+        "cierre",
+        "conciliacion"
+      ],
+      "anchor": "el ebook de cierre contable y fiscal 2026 (PDF)",
+      "url": "https://siemprealdia.co/republica-dominicana/wp-content/uploads/sites/5/2026/11/Ebook-SAD-Cierre-Contable-y-Fiscal-2026-Republica-Dominicana.pptx.pdf"
+    },
+    {
+      "nombre": "Guía Ley 30-26",
+      "tema": [
+        "ley 30-26",
+        "facturacion",
+        "ncf"
+      ],
+      "anchor": "la guía de la Ley 30-26 (PDF)",
+      "url": "https://siemprealdia.co/republica-dominicana/wp-content/uploads/sites/5/2026/08/Guia-Ley-30-26-siempre-al-dia-Alegra.pdf"
+    },
+    {
+      "nombre": "Guía IR-2 personas jurídicas 2026",
+      "tema": [
+        "ir-2",
+        "renta",
+        "personas juridicas"
+      ],
+      "anchor": "la guía del IR-2 de personas jurídicas 2026 (PDF)",
+      "url": "https://siemprealdia.co/republica-dominicana/wp-content/uploads/sites/5/2026/04/Guia_IR2_Personas_Juridicas_RD_2026.pdf"
+    },
+    {
+      "nombre": "Guía de facturación electrónica RD",
+      "tema": [
+        "facturacion",
+        "ecf",
+        "dgii"
+      ],
+      "anchor": "la guía de facturación electrónica de la DGII (PDF)",
+      "url": "https://siemprealdia.co/republica-dominicana/wp-content/uploads/sites/5/2026/09/Guia-Facturacion-Electronica-Republica-Dominicana-SiempreAlDia-Alegra.pdf"
+    }
+  ],
+  "actualizado": "2026-12-01",
+  "nota": "Catalogo de enlaces verificados (HTTP 200) para el bloque de herramientas y descargables. El articulo enlaza al menos UNA herramienta y UN descargable del tema, con anchor descriptivo."
+}
