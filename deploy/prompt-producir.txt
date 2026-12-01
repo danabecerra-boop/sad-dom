@@ -142,3 +142,17 @@ plazos, topes, cálculos con cifras vigentes, ejemplos numéricos, qué pasa si 
 corrige. Si son 6.000 u 8.000 palabras, se escriben: el QA ya no tiene máximo y no se pierde por
 extensión. Lo que sí se castiga es el relleno: párrafo que no aporta un dato, un ejemplo, una regla
 o una advertencia se borra. Prohibido cortar un tema a medias para «quedar dentro del rango».
+
+(BLOQUE ALEGRA BOT · OBLIGATORIO) Todo articulo lleva un bloque que ENSEÑA a usar Alegra Bot en el
+tema de la pieza: H2 que pregunta cómo ayuda, un pedido copiable y el enlace al agente.
+1. Generalo con el script, no a mano: `bin/py scripts/bloque_alegra_bot.py --pais dom
+   --articulo <slug> --h2 "¿Cómo puede ayudarte Alegra Bot a <lo de ESTE articulo>?"
+   --headline "<pregunta corta>" --prompt "<pedido real>"`.
+2. El pedido se pega tal cual en Alegra Bot: analizar reportes del periodo, comparar contra el
+   periodo anterior, devolver tabla de hallazgos y NO determinar el tratamiento tributario.
+3. El CTA lleva la UTM del bloque: utm_source=siempre_al_dia · utm_medium=referral ·
+   utm_campaign=dom_allpmkt-agente-ia-alegra-global_agente · utm_term=bloque-agente ·
+   utm_content=abierta-click.
+4. El modulo lleva `id="sad-dom-agente-<clave>"`, `data-pais` y `data-articulo` (lo exige el QA).
+5. Deja claro que la determinacion tributaria y la validacion de cifras siguen siendo del contador.
+6. Una vez por articulo, antes de «Articulos relacionados». El QA lo exige como critico.
