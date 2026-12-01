@@ -150,7 +150,7 @@ COMPONENTES = {
     "faq_details":  [r"<details", r"<!--\s*wp:details"],
     "lista":        [r"<!--\s*wp:list", r"<ul[^>]*wp-block-list"],
     "cierre_tip":   [r'class="[^"]*tip-entrada'],
-    "wrapper":      [r"\.sad-[a-z0-9]+\{", r'class="[^"]*\bsad-[a-z0-9]+\b'],
+    "wrapper":      [r"\.sad-[a-z0-9]+\{", r'class="[^"]*\bsad-(?!agente)[a-z0-9]+\b'],
 }
 
 def componentes_presentes(h):
@@ -317,6 +317,26 @@ def revisar(draft, ruta_qa=None):
     C(comp["wrapper"], "no declara el wrapper visual `sad-<clave>` con su bloque <style>")
     C(not re.search(r"<iframe|onclick=", h, re.I),
       "incluye iframe o handler inline: prohibido en el portal")
+
+    # --- 10c. bloque de Alegra Bot (promoción con uso real) ----------------------------
+    # Estándar medido en el portal (30-11-2026): los artículos enseñan a usar Alegra Bot con un
+    # pedido copiable y enlazan al agente con la UTM del bloque del país. Aquí el HTML crudo está
+    # en `h` (en este bundle `html` es el módulo de la librería estándar).
+    pais = (draft.get("pais") or os.environ.get("SAD_PAIS") or "dom").lower()[:3]
+    prefijo = {"col": "col", "mex": "mex", "dom": "dom"}.get(pais, pais)
+    h_utm = h.replace("&amp;", "&")
+    C(bool(re.search(r"(?is)<h2[^>]*>(?:(?!</h2>).)*alegra\s*bot(?:(?!</h2>).)*</h2>", h)),
+      "falta el bloque de Alegra Bot: el estándar pide enseñar al usuario a usarlo, "
+      "con un H2 que pregunte cómo le ayuda en este tema")
+    C(f"utm_campaign={prefijo}_allpmkt-agente-ia-alegra-global_agente" in h_utm,
+      f"el enlace a Alegra Bot no lleva la UTM del bloque de agente "
+      f"({prefijo}_allpmkt-agente-ia-alegra-global_agente)")
+    C("utm_term=bloque-agente" in h_utm, "la UTM del bloque no lleva utm_term=bloque-agente")
+    C("sad-agente-modulo" in h, "falta el módulo `sad-agente-modulo` (tarjeta con pedido copiable y CTA)")
+    I("sad-agente-prompt" in h or "Prueba este pedido" in h,
+      "el módulo no trae un pedido de ejemplo que el usuario pueda copiar")
+    C("responsabilidad del contador" in bajo,
+      "el bloque no deja claro que la determinación tributaria sigue siendo del contador")
 
     # --- 10. Cifras exigidas SOLO si el artículo toca el tema.
     # Solo se exige la tasa si el ITBIS es EL TEMA: en el título/keyword o en un H2.

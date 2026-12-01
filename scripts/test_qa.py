@@ -149,6 +149,14 @@ def articulo():
              "<details><summary>¿Dónde se remiten los aportes?</summary><p>Por el portal de la Tesorería de la "
              "Seguridad Social.</p></details></div>\n<!-- /wp:html -->")
 
+    # Bloque de Alegra Bot (estándar del portal, 30-11-2026): se genera con el mismo script que
+    # usa el productor.
+    import bloque_alegra_bot as _bot
+    h.append(_bot.generar("dom", "obligaciones-tributarias",
+        "¿Cómo puede ayudarte Alegra Bot a organizar el cumplimiento del periodo?",
+        "¿Tienes el cierre del mes bajo control?",
+        "Analiza mis reportes contables del periodo y señala las partidas que debo revisar antes "
+        "de declarar. No determines el tratamiento tributario: indícame qué requiere validación."))
     h.append("<!-- wp:heading -->\n<h2 class=\"wp-block-heading\" id=\"fuentes-oficiales\">Fuentes oficiales</h2>\n<!-- /wp:heading -->")
     h.append("<!-- wp:list -->\n<ul class=\"wp-block-list\">"
              "<li><a href=\"https://tss.gob.do\" target=\"_blank\" rel=\"noopener\">TSS: topes y porcentajes de cotización.</a></li>"
