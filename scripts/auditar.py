@@ -167,7 +167,7 @@ def auditar(html_pagina, url, draft=None, fuente="html", html_indice=None, fecha
         m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html_pagina, re.S)
         titulo = hechos.texto_visible(m_h1.group(1)) if m_h1 else url
 
-    anios_titulo = [int(y) for y in re.findall(r"(20\d{2})", titulo)]
+    anios_titulo = [int(y) for y in re.findall(r"\b(20\d{2})\b", titulo)]
     if anios_titulo and RE_TITULAR_CALENDARIO.search(titulo) and max(anios_titulo) < hoy:
         C(False, f"pieza de calendario de {max(anios_titulo)} publicada como vigente: "
                  f"los plazos que da ya pasaron")

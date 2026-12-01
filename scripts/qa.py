@@ -421,7 +421,7 @@ def revisar(draft, ruta_qa=None):
     # aritméticamente falsas (el rango correcto, sin FSS, es 15,29 %-15,49 % y 16,29 %-16,49 %).
     C(not re.search(r"16[.,]19\s*%|17[.,]19\s*%", txt),
       "usa 16,19 % o 17,19 % como carga patronal: son cifras falsas (el FSS no se suma aparte)")
-    if re.search(r"FSS|Fondo de Solidaridad", txt, re.I):
+    if re.search(r"\bFSS\b|Fondo de Solidaridad", txt, re.I):
         C(bool(re.search(r"dentro|incluid|comprendid|no\s+es\s+adicional|9[.,]97", txt, re.I)),
           "menciona el FSS sin aclarar que va DENTRO del 9,97 % del SVDS: presentarlo como "
           "aporte adicional del empleador infla todos los importes")
@@ -444,8 +444,8 @@ def revisar(draft, ruta_qa=None):
     # --- 10d. HTML inválido: el archivo vivo arrastra atributos duplicados en los encabezados
     # (85 de 105 H2 llevan `class` dos veces). El navegador descarta el segundo, así que el estilo
     # de la copia nunca se aplica y el defecto se propaga de artículo en artículo.
-    dup = re.findall(r'<(h[1-6]|p|div|span|table)((?:[^>"]|"[^"]*")*)>', h, re.I)
-    malos = [m for m in dup if len(re.findall(r'class\s*=', m[1])) > 1]
+    dup = re.findall(r'<(h[1-6]|p|div|span|table)\b((?:[^>"]|"[^"]*")*)>', h, re.I)
+    malos = [m for m in dup if len(re.findall(r'\bclass\s*=', m[1])) > 1]
     C(not malos, f"{len(malos)} etiqueta(s) con el atributo class duplicado: HTML inválido, el "
                  f"navegador descarta el segundo y el estilo no se aplica")
 

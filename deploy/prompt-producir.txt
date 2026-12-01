@@ -112,3 +112,15 @@ Devuelve maximo 15 lineas: tarea, cola de origen, keyword, semaforo QA, afirmaci
     Con: el numero o nombre de la norma, si quedo PUBLICADA (con el enlace) o EN BORRADOR, el semaforo, y si quedo en borrador, por que — en una linea. Maximo 6 lineas.
 
   · Si la tarea era de Cola 0, Cola 2 o Cola 3 (paretos, refrescos, huecos de keyword): NO mandes nada. Es trabajo de rutina y Dana ya pidio no recibir un aviso por cada pieza.
+
+(TEMPORADA Y ACTUALIDAD · PRIORIDAD) La tarea puede traer `temporada: true` y `motivo_temporada`.
+Esas piezas se atienden PRIMERO: es lo que el cliente está buscando este mes (cierre contable y
+fiscal, calendario tributario, vencimientos del mes en curso y del siguiente). Si la tarea trae
+`obsoleta_por_fecha: true`, NO se produce: habla de un mes que ya pasó; se retoma cuando vuelva la
+temporada.
+
+(AÑO VENCIDO EN EL TÍTULO) Si el título dice un año anterior al actual, la pieza se reescribe
+COMPLETA para el año en curso: título y meta con el año nuevo, tasas, topes, formularios, plazos y
+normativa vigentes, ejemplos recalculados con las cifras del año. El slug NO se toca (una URL que
+ya rankea no se cambia): se conserva el ID y la canónica. Cambiar solo el año del título y dejar el
+cuerpo con las cifras viejas es un error grave: la pieza quedaría falsa.
