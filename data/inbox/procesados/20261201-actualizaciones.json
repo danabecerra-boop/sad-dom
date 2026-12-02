@@ -1,0 +1,27 @@
+{
+  "origen": "owner",
+  "pais": "dom",
+  "detectado": "2026-12-01T12:00:00-04:00",
+  "tareas": [
+    {
+      "titulo": "Calendario de facturación electrónica: nuevos plazos en el primer trimestre de 2027",
+      "norma": "DGII, comunicación del 30 de noviembre de 2026",
+      "url_fuente": "https://siemprealdia.co/republica-dominicana/impuestos/nuevos-plazos-de-facturacion-electronica/",
+      "fecha_norma": "2026-11-30",
+      "accion_sugerida": "actualizar",
+      "urgencia": "ALTA",
+      "url_objetivo": "https://siemprealdia.co/republica-dominicana/impuestos/calendario-de-implementacion-de-facturacion-electronica/",
+      "resumen": "El calendario sigue diciendo que las condiciones se conocerian el 30-nov. Ya hay nota nueva: la DGII definira los plazos en el 1T-2027 para colmados, pequenas y microempresas y no clasificados; la obligacion sigue vigente y no hay sanciones por ahora. Actualizar el calendario y enlazarlo a la nota nueva."
+    },
+    {
+      "titulo": "Ganancia de capital en venta de inmuebles: el borrador de norma de la DGII (Aviso 18-26)",
+      "norma": "DGII, Aviso 18-26 (borrador de Norma General, art. 296-1 CT)",
+      "url_fuente": "https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Documents/2026/18-26.pdf",
+      "fecha_norma": "2026-11-13",
+      "accion_sugerida": "actualizar",
+      "urgencia": "ALTA",
+      "url_objetivo": "https://siemprealdia.co/republica-dominicana/impuestos/ganancia-de-capital-en-venta-de-inmuebles/",
+      "resumen": "La nota no menciona el borrador de Norma General. El Aviso 18-26 abrio el foro publico del 13-nov-2026 al 19-ene-2027 sobre el procedimiento de determinacion, declaracion y pago de la ganancia de capital inmobiliaria. La tasa del 10 % y el plazo de seis meses no cambian: es un borrador. Anadir la seccion y la fecha limite para comentar."
+    }
+  ]
+}

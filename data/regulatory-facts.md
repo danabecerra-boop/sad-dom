@@ -549,3 +549,17 @@ Estos son errores que un artículo de este blog **no puede cometer**:
 | Bonificación legal (art. 223) | **10 %** de las utilidades netas anuales; tope individual **45 días** de salario (menos de 3 años) y **60 días** (3 años o más); pago entre **90 y 120 días** tras el cierre | ✅ | Código de Trabajo (Ley 16-92), texto del Ministerio de Trabajo (mt.gob.do), arts. 223 y 224 |
 | Salario diario del ejemplo (cálculo) | RD$45.000,00 ÷ 23,83 = RD$1.888,38 | ✅ derivado | Reglamento 258-93, art. 32, literal d, aplicado al salario del ejemplo |
 | Liquidación del ejemplo (cálculo) | 125 días × RD$1.888,38 = RD$236.047,00 | ✅ derivado | 125 días = 28 de preaviso (art. 76) + 84 + 13 de cesantía (art. 80) |
+
+---
+
+## Actualizaciones verificadas — 01-12-2026
+
+- ✅ **Facturación electrónica, nuevos plazos:** la DGII comunicó el **30 de noviembre de 2026** que
+  definirá nuevos plazos **durante el primer trimestre de 2027** para colmados, pequeñas empresas,
+  microempresas y no clasificados. **No hay fechas definitivas publicadas**, la obligación sigue
+  vigente y no se aplican sanciones ni bloqueos por ahora. Fuente: DGII, comunicación del 30-11-2026.
+- ✅ **Ganancia de capital inmobiliaria (Ley 30-26, art. 296-1 CT):** la DGII abrió el **Aviso 18-26**,
+  foro público sobre el **borrador de Norma General** que fijará el procedimiento de determinación,
+  declaración y pago. El foro está abierto del **13 de noviembre de 2026 al 19 de enero de 2027**.
+  La tasa del 10 % y el plazo de seis meses siguen siendo la regla aplicable; el borrador no la
+  cambia. Fuente: DGII, Aviso 18-26 (PDF oficial).
